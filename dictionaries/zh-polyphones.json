@@ -1,0 +1,13520 @@
+{
+ "_source": "phrase-pinyin-data (MIT, mozillazg) readings; jieba dict.txt (MIT) frequencies; OpenCC t2s character merges",
+ "_chars": "为乐仆传假兴别卜参发只吁合同哄哗噜壳差干恶扎挨数旋曾朝杆杠查率症省种累纤纥背脏荷著薄藏行觉调转载辗还重量钻长阙降颇鹘",
+ "_settings": {
+  "min_freq": 100,
+  "min_share": 0.0,
+  "max_rules": 5000,
+  "dropped_for_cap": 0
+ },
+ "items": [
+  {
+   "key": "发展",
+   "value": "fa1 zhan3"
+  },
+  {
+   "key": "發展",
+   "value": "fa1 zhan3"
+  },
+  {
+   "key": "进行",
+   "value": "jin4 xing2"
+  },
+  {
+   "key": "進行",
+   "value": "jin4 xing2"
+  },
+  {
+   "key": "这种",
+   "value": "zhe4 zhong3"
+  },
+  {
+   "key": "這種",
+   "value": "zhe4 zhong3"
+  },
+  {
+   "key": "重要",
+   "value": "zhong4 yao4"
+  },
+  {
+   "key": "成为",
+   "value": "cheng2 wei2"
+  },
+  {
+   "key": "成為",
+   "value": "cheng2 wei2"
+  },
+  {
+   "key": "因为",
+   "value": "yin1 wei4"
+  },
+  {
+   "key": "因為",
+   "value": "yin1 wei4"
+  },
+  {
+   "key": "一种",
+   "value": "yi1 zhong3"
+  },
+  {
+   "key": "一種",
+   "value": "yi1 zhong3"
+  },
+  {
+   "key": "同时",
+   "value": "tong2 shi2"
+  },
+  {
+   "key": "同時",
+   "value": "tong2 shi2"
+  },
+  {
+   "key": "认为",
+   "value": "ren4 wei2"
+  },
+  {
+   "key": "認為",
+   "value": "ren4 wei2"
+  },
+  {
+   "key": "作为",
+   "value": "zuo4 wei2"
+  },
+  {
+   "key": "作為",
+   "value": "zuo4 wei2"
+  },
+  {
+   "key": "发现",
+   "value": "fa1 xian4"
+  },
+  {
+   "key": "發現",
+   "value": "fa1 xian4"
+  },
+  {
+   "key": "发生",
+   "value": "fa1 sheng1"
+  },
+  {
+   "key": "發生",
+   "value": "fa1 sheng1"
+  },
+  {
+   "key": "参加",
+   "value": "can1 jia1"
+  },
+  {
+   "key": "參加",
+   "value": "can1 jia1"
+  },
+  {
+   "key": "各种",
+   "value": "ge4 zhong3"
+  },
+  {
+   "key": "各種",
+   "value": "ge4 zhong3"
+  },
+  {
+   "key": "行政",
+   "value": "xing2 zheng4"
+  },
+  {
+   "key": "增长",
+   "value": "zeng1 zhang3"
+  },
+  {
+   "key": "增長",
+   "value": "zeng1 zhang3"
+  },
+  {
+   "key": "特别",
+   "value": "te4 bie2"
+  },
+  {
+   "key": "特別",
+   "value": "te4 bie2"
+  },
+  {
+   "key": "长江",
+   "value": "chang2 jiang1"
+  },
+  {
+   "key": "長江",
+   "value": "chang2 jiang1"
+  },
+  {
+   "key": "湖北省",
+   "value": "hu2 bei3 sheng3"
+  },
+  {
+   "key": "举行",
+   "value": "ju3 xing2"
+  },
+  {
+   "key": "舉行",
+   "value": "ju3 xing2"
+  },
+  {
+   "key": "分别",
+   "value": "fen1 bie2"
+  },
+  {
+   "key": "分別",
+   "value": "fen1 bie2"
+  },
+  {
+   "key": "实行",
+   "value": "shi2 xing2"
+  },
+  {
+   "key": "實行",
+   "value": "shi2 xing2"
+  },
+  {
+   "key": "执行",
+   "value": "zhi2 xing2"
+  },
+  {
+   "key": "執行",
+   "value": "zhi2 xing2"
+  },
+  {
+   "key": "称为",
+   "value": "cheng1 wei2"
+  },
+  {
+   "key": "稱為",
+   "value": "cheng1 wei2"
+  },
+  {
+   "key": "合作",
+   "value": "he2 zuo4"
+  },
+  {
+   "key": "全省",
+   "value": "quan2 sheng3"
+  },
+  {
+   "key": "重点",
+   "value": "zhong4 dian3"
+  },
+  {
+   "key": "重點",
+   "value": "zhong4 dian3"
+  },
+  {
+   "key": "重大",
+   "value": "zhong4 da4"
+  },
+  {
+   "key": "为主",
+   "value": "wei2 zhu3"
+  },
+  {
+   "key": "為主",
+   "value": "wei2 zhu3"
+  },
+  {
+   "key": "传统",
+   "value": "chuan2 tong3"
+  },
+  {
+   "key": "傳統",
+   "value": "chuan2 tong3"
+  },
+  {
+   "key": "大量",
+   "value": "da4 liang4"
+  },
+  {
+   "key": "严重",
+   "value": "yan2 zhong4"
+  },
+  {
+   "key": "嚴重",
+   "value": "yan2 zhong4"
+  },
+  {
+   "key": "发言人",
+   "value": "fa1 yan2 ren2"
+  },
+  {
+   "key": "發言人",
+   "value": "fa1 yan2 ren2"
+  },
+  {
+   "key": "力量",
+   "value": "li4 liang4"
+  },
+  {
+   "key": "开发",
+   "value": "kai1 fa1"
+  },
+  {
+   "key": "開發",
+   "value": "kai1 fa1"
+  },
+  {
+   "key": "干部",
+   "value": "gan4 bu4"
+  },
+  {
+   "key": "幹部",
+   "value": "gan4 bu4"
+  },
+  {
+   "key": "为什么",
+   "value": "wei4 shen2 me5"
+  },
+  {
+   "key": "為什麼",
+   "value": "wei4 shen2 me5"
+  },
+  {
+   "key": "相同",
+   "value": "xiang1 tong2"
+  },
+  {
+   "key": "著名",
+   "value": "zhu4 ming2"
+  },
+  {
+   "key": "行动",
+   "value": "xing2 dong4"
+  },
+  {
+   "key": "行動",
+   "value": "xing2 dong4"
+  },
+  {
+   "key": "同志",
+   "value": "tong2 zhi4"
+  },
+  {
+   "key": "行为",
+   "value": "xing2 wei2"
+  },
+  {
+   "key": "行為",
+   "value": "xing2 wei2"
+  },
+  {
+   "key": "人数",
+   "value": "ren2 shu4"
+  },
+  {
+   "key": "人數",
+   "value": "ren2 shu4"
+  },
+  {
+   "key": "市长",
+   "value": "shi4 zhang3"
+  },
+  {
+   "key": "市長",
+   "value": "shi4 zhang3"
+  },
+  {
+   "key": "长期",
+   "value": "chang2 qi1"
+  },
+  {
+   "key": "長期",
+   "value": "chang2 qi1"
+  },
+  {
+   "key": "调整",
+   "value": "tiao2 zheng3"
+  },
+  {
+   "key": "調整",
+   "value": "tiao2 zheng3"
+  },
+  {
+   "key": "联合",
+   "value": "lian2 he2"
+  },
+  {
+   "key": "聯合",
+   "value": "lian2 he2"
+  },
+  {
+   "key": "结合",
+   "value": "jie2 he2"
+  },
+  {
+   "key": "結合",
+   "value": "jie2 he2"
+  },
+  {
+   "key": "调查",
+   "value": "diao4 cha2"
+  },
+  {
+   "key": "調查",
+   "value": "diao4 cha2"
+  },
+  {
+   "key": "重新",
+   "value": "chong2 xin1"
+  },
+  {
+   "key": "分为",
+   "value": "fen1 wei2"
+  },
+  {
+   "key": "分為",
+   "value": "fen1 wei2"
+  },
+  {
+   "key": "别人",
+   "value": "bie2 ren2"
+  },
+  {
+   "key": "別人",
+   "value": "bie2 ren2"
+  },
+  {
+   "key": "综合",
+   "value": "zong1 he2"
+  },
+  {
+   "key": "綜合",
+   "value": "zong1 he2"
+  },
+  {
+   "key": "行业",
+   "value": "hang2 ye4"
+  },
+  {
+   "key": "行業",
+   "value": "hang2 ye4"
+  },
+  {
+   "key": "发表",
+   "value": "fa1 biao3"
+  },
+  {
+   "key": "發表",
+   "value": "fa1 biao3"
+  },
+  {
+   "key": "质量",
+   "value": "zhi4 liang4"
+  },
+  {
+   "key": "質量",
+   "value": "zhi4 liang4"
+  },
+  {
+   "key": "发布",
+   "value": "fa1 bu4"
+  },
+  {
+   "key": "發佈",
+   "value": "fa1 bu4"
+  },
+  {
+   "key": "感觉",
+   "value": "gan3 jue2"
+  },
+  {
+   "key": "感覺",
+   "value": "gan3 jue2"
+  },
+  {
+   "key": "同样",
+   "value": "tong2 yang4"
+  },
+  {
+   "key": "同樣",
+   "value": "tong2 yang4"
+  },
+  {
+   "key": "银行",
+   "value": "yin2 hang2"
+  },
+  {
+   "key": "銀行",
+   "value": "yin2 hang2"
+  },
+  {
+   "key": "多种",
+   "value": "duo1 zhong3"
+  },
+  {
+   "key": "多種",
+   "value": "duo1 zhong3"
+  },
+  {
+   "key": "参与",
+   "value": "can1 yu4"
+  },
+  {
+   "key": "參與",
+   "value": "can1 yu4"
+  },
+  {
+   "key": "生长",
+   "value": "sheng1 zhang3"
+  },
+  {
+   "key": "生長",
+   "value": "sheng1 zhang3"
+  },
+  {
+   "key": "数量",
+   "value": "shu4 liang4"
+  },
+  {
+   "key": "數量",
+   "value": "shu4 liang4"
+  },
+  {
+   "key": "一只",
+   "value": "yi1 zhi1"
+  },
+  {
+   "key": "一隻",
+   "value": "yi1 zhi1"
+  },
+  {
+   "key": "若干",
+   "value": "ruo4 gan1"
+  },
+  {
+   "key": "院长",
+   "value": "yuan4 zhang3"
+  },
+  {
+   "key": "院長",
+   "value": "yuan4 zhang3"
+  },
+  {
+   "key": "曾经",
+   "value": "ceng2 jing1"
+  },
+  {
+   "key": "曾經",
+   "value": "ceng2 jing1"
+  },
+  {
+   "key": "强调",
+   "value": "qiang2 diao4"
+  },
+  {
+   "key": "強調",
+   "value": "qiang2 diao4"
+  },
+  {
+   "key": "音乐",
+   "value": "yin1 yue4"
+  },
+  {
+   "key": "音樂",
+   "value": "yin1 yue4"
+  },
+  {
+   "key": "以为",
+   "value": "yi3 wei2"
+  },
+  {
+   "key": "以為",
+   "value": "yi3 wei2"
+  },
+  {
+   "key": "重视",
+   "value": "zhong4 shi4"
+  },
+  {
+   "key": "重視",
+   "value": "zhong4 shi4"
+  },
+  {
+   "key": "数学",
+   "value": "shu4 xue2"
+  },
+  {
+   "key": "數學",
+   "value": "shu4 xue2"
+  },
+  {
+   "key": "发挥",
+   "value": "fa1 hui1"
+  },
+  {
+   "key": "發揮",
+   "value": "fa1 hui1"
+  },
+  {
+   "key": "秘书长",
+   "value": "mi4 shu1 zhang3"
+  },
+  {
+   "key": "秘書長",
+   "value": "mi4 shu1 zhang3"
+  },
+  {
+   "key": "部长",
+   "value": "bu4 zhang3"
+  },
+  {
+   "key": "部長",
+   "value": "bu4 zhang3"
+  },
+  {
+   "key": "发出",
+   "value": "fa1 chu1"
+  },
+  {
+   "key": "發出",
+   "value": "fa1 chu1"
+  },
+  {
+   "key": "省级",
+   "value": "sheng3 ji2"
+  },
+  {
+   "key": "省級",
+   "value": "sheng3 ji2"
+  },
+  {
+   "key": "发达",
+   "value": "fa1 da2"
+  },
+  {
+   "key": "發達",
+   "value": "fa1 da2"
+  },
+  {
+   "key": "品种",
+   "value": "pin3 zhong3"
+  },
+  {
+   "key": "品種",
+   "value": "pin3 zhong3"
+  },
+  {
+   "key": "行使",
+   "value": "xing2 shi3"
+  },
+  {
+   "key": "检查",
+   "value": "jian3 cha2"
+  },
+  {
+   "key": "檢查",
+   "value": "jian3 cha2"
+  },
+  {
+   "key": "成长",
+   "value": "cheng2 zhang3"
+  },
+  {
+   "key": "成長",
+   "value": "cheng2 zhang3"
+  },
+  {
+   "key": "高兴",
+   "value": "gao1 xing4"
+  },
+  {
+   "key": "高興",
+   "value": "gao1 xing4"
+  },
+  {
+   "key": "产量",
+   "value": "chan3 liang4"
+  },
+  {
+   "key": "產量",
+   "value": "chan3 liang4"
+  },
+  {
+   "key": "长安",
+   "value": "chang2 an1"
+  },
+  {
+   "key": "長安",
+   "value": "chang2 an1"
+  },
+  {
+   "key": "同意",
+   "value": "tong2 yi4"
+  },
+  {
+   "key": "发动",
+   "value": "fa1 dong4"
+  },
+  {
+   "key": "發動",
+   "value": "fa1 dong4"
+  },
+  {
+   "key": "数据",
+   "value": "shu4 ju4"
+  },
+  {
+   "key": "數據",
+   "value": "shu4 ju4"
+  },
+  {
+   "key": "朝廷",
+   "value": "chao2 ting2"
+  },
+  {
+   "key": "委员长",
+   "value": "wei3 yuan2 zhang3"
+  },
+  {
+   "key": "委員長",
+   "value": "wei3 yuan2 zhang3"
+  },
+  {
+   "key": "行政区划",
+   "value": "xing2 zheng4 qu1 hua4"
+  },
+  {
+   "key": "行政區劃",
+   "value": "xing2 zheng4 qu1 hua4"
+  },
+  {
+   "key": "种类",
+   "value": "zhong3 lei4"
+  },
+  {
+   "key": "種類",
+   "value": "zhong3 lei4"
+  },
+  {
+   "key": "列为",
+   "value": "lie4 wei2"
+  },
+  {
+   "key": "列為",
+   "value": "lie4 wei2"
+  },
+  {
+   "key": "下降",
+   "value": "xia4 jiang4"
+  },
+  {
+   "key": "记载",
+   "value": "ji4 zai3"
+  },
+  {
+   "key": "記載",
+   "value": "ji4 zai3"
+  },
+  {
+   "key": "宣传",
+   "value": "xuan1 chuan2"
+  },
+  {
+   "key": "宣傳",
+   "value": "xuan1 chuan2"
+  },
+  {
+   "key": "检察长",
+   "value": "jian3 cha2 chang2"
+  },
+  {
+   "key": "檢察長",
+   "value": "jian3 cha2 chang2"
+  },
+  {
+   "key": "数字",
+   "value": "shu4 zi4"
+  },
+  {
+   "key": "數字",
+   "value": "shu4 zi4"
+  },
+  {
+   "key": "发射",
+   "value": "fa1 she4"
+  },
+  {
+   "key": "發射",
+   "value": "fa1 she4"
+  },
+  {
+   "key": "朝鲜",
+   "value": "chao2 xian3"
+  },
+  {
+   "key": "朝鮮",
+   "value": "chao2 xian3"
+  },
+  {
+   "key": "多数",
+   "value": "duo1 shu4"
+  },
+  {
+   "key": "多數",
+   "value": "duo1 shu4"
+  },
+  {
+   "key": "降低",
+   "value": "jiang4 di1"
+  },
+  {
+   "key": "符合",
+   "value": "fu2 he2"
+  },
+  {
+   "key": "发布会",
+   "value": "fa1 bu4 hui4"
+  },
+  {
+   "key": "發佈會",
+   "value": "fa1 bu4 hui4"
+  },
+  {
+   "key": "同学",
+   "value": "tong2 xue2"
+  },
+  {
+   "key": "同學",
+   "value": "tong2 xue2"
+  },
+  {
+   "key": "那种",
+   "value": "na4 zhong3"
+  },
+  {
+   "key": "那種",
+   "value": "na4 zhong3"
+  },
+  {
+   "key": "率领",
+   "value": "shuai4 ling3"
+  },
+  {
+   "key": "率領",
+   "value": "shuai4 ling3"
+  },
+  {
+   "key": "配合",
+   "value": "pei4 he2"
+  },
+  {
+   "key": "改为",
+   "value": "gai3 wei2"
+  },
+  {
+   "key": "改為",
+   "value": "gai3 wei2"
+  },
+  {
+   "key": "少数",
+   "value": "shao3 shu4"
+  },
+  {
+   "key": "少數",
+   "value": "shao3 shu4"
+  },
+  {
+   "key": "爆发",
+   "value": "bao4 fa1"
+  },
+  {
+   "key": "爆發",
+   "value": "bao4 fa1"
+  },
+  {
+   "key": "飞行",
+   "value": "fei1 xing2"
+  },
+  {
+   "key": "飛行",
+   "value": "fei1 xing2"
+  },
+  {
+   "key": "行者",
+   "value": "xing2 zhe3"
+  },
+  {
+   "key": "协调",
+   "value": "xie2 tiao2"
+  },
+  {
+   "key": "協調",
+   "value": "xie2 tiao2"
+  },
+  {
+   "key": "发育",
+   "value": "fa1 yu4"
+  },
+  {
+   "key": "發育",
+   "value": "fa1 yu4"
+  },
+  {
+   "key": "游行",
+   "value": "you2 xing2"
+  },
+  {
+   "key": "遊行",
+   "value": "you2 xing2"
+  },
+  {
+   "key": "兴趣",
+   "value": "xing4 qu4"
+  },
+  {
+   "key": "興趣",
+   "value": "xing4 qu4"
+  },
+  {
+   "key": "转移",
+   "value": "zhuan3 yi2"
+  },
+  {
+   "key": "轉移",
+   "value": "zhuan3 yi2"
+  },
+  {
+   "key": "省长",
+   "value": "sheng3 zhang3"
+  },
+  {
+   "key": "省長",
+   "value": "sheng3 zhang3"
+  },
+  {
+   "key": "出发",
+   "value": "chu1 fa1"
+  },
+  {
+   "key": "出發",
+   "value": "chu1 fa1"
+  },
+  {
+   "key": "传播",
+   "value": "chuan2 bo1"
+  },
+  {
+   "key": "傳播",
+   "value": "chuan2 bo1"
+  },
+  {
+   "key": "合理",
+   "value": "he2 li3"
+  },
+  {
+   "key": "明朝",
+   "value": "ming2 chao2"
+  },
+  {
+   "key": "适合",
+   "value": "shi4 he2"
+  },
+  {
+   "key": "適合",
+   "value": "shi4 he2"
+  },
+  {
+   "key": "王朝",
+   "value": "wang2 chao2"
+  },
+  {
+   "key": "校长",
+   "value": "xiao4 zhang3"
+  },
+  {
+   "key": "校長",
+   "value": "xiao4 zhang3"
+  },
+  {
+   "key": "区别",
+   "value": "qu1 bie2"
+  },
+  {
+   "key": "區別",
+   "value": "qu1 bie2"
+  },
+  {
+   "key": "转化",
+   "value": "zhuan3 hua4"
+  },
+  {
+   "key": "轉化",
+   "value": "zhuan3 hua4"
+  },
+  {
+   "key": "开发区",
+   "value": "kai1 fa1 qu1"
+  },
+  {
+   "key": "開發區",
+   "value": "kai1 fa1 qu1"
+  },
+  {
+   "key": "大多数",
+   "value": "da4 duo1 shu4"
+  },
+  {
+   "key": "大多數",
+   "value": "da4 duo1 shu4"
+  },
+  {
+   "key": "合同",
+   "value": "he2 tong2"
+  },
+  {
+   "key": "重庆",
+   "value": "chong2 qing4"
+  },
+  {
+   "key": "重慶",
+   "value": "chong2 qing4"
+  },
+  {
+   "key": "转变",
+   "value": "zhuan3 bian4"
+  },
+  {
+   "key": "轉變",
+   "value": "zhuan3 bian4"
+  },
+  {
+   "key": "发行",
+   "value": "fa1 xing2"
+  },
+  {
+   "key": "發行",
+   "value": "fa1 xing2"
+  },
+  {
+   "key": "重建",
+   "value": "chong2 jian4"
+  },
+  {
+   "key": "审查",
+   "value": "shen3 cha2"
+  },
+  {
+   "key": "審查",
+   "value": "shen3 cha2"
+  },
+  {
+   "key": "累计",
+   "value": "lei3 ji4"
+  },
+  {
+   "key": "累計",
+   "value": "lei3 ji4"
+  },
+  {
+   "key": "著作",
+   "value": "zhu4 zuo4"
+  },
+  {
+   "key": "运行",
+   "value": "yun4 xing2"
+  },
+  {
+   "key": "運行",
+   "value": "yun4 xing2"
+  },
+  {
+   "key": "传说",
+   "value": "chuan2 shuo1"
+  },
+  {
+   "key": "傳說",
+   "value": "chuan2 shuo1"
+  },
+  {
+   "key": "少数民族",
+   "value": "shao3 shu4 min2 zu2"
+  },
+  {
+   "key": "少數民族",
+   "value": "shao3 shu4 min2 zu2"
+  },
+  {
+   "key": "行情",
+   "value": "hang2 qing2"
+  },
+  {
+   "key": "某种",
+   "value": "mou3 zhong3"
+  },
+  {
+   "key": "某種",
+   "value": "mou3 zhong3"
+  },
+  {
+   "key": "背景",
+   "value": "bei4 jing3"
+  },
+  {
+   "key": "原种",
+   "value": "yuan2 zhong3"
+  },
+  {
+   "key": "原種",
+   "value": "yuan2 zhong3"
+  },
+  {
+   "key": "同一",
+   "value": "tong2 yi1"
+  },
+  {
+   "key": "转身",
+   "value": "zhuan3 shen1"
+  },
+  {
+   "key": "轉身",
+   "value": "zhuan3 shen1"
+  },
+  {
+   "key": "同年",
+   "value": "tong2 nian2"
+  },
+  {
+   "key": "个别",
+   "value": "ge4 bie2"
+  },
+  {
+   "key": "個別",
+   "value": "ge4 bie2"
+  },
+  {
+   "key": "永乐",
+   "value": "yong3 le4"
+  },
+  {
+   "key": "永樂",
+   "value": "yong3 le4"
+  },
+  {
+   "key": "头发",
+   "value": "tou2 fa4"
+  },
+  {
+   "key": "頭髮",
+   "value": "tou2 fa4"
+  },
+  {
+   "key": "投降",
+   "value": "tou2 xiang2"
+  },
+  {
+   "key": "种植",
+   "value": "zhong4 zhi2"
+  },
+  {
+   "key": "種植",
+   "value": "zhong4 zhi2"
+  },
+  {
+   "key": "流行",
+   "value": "liu2 xing2"
+  },
+  {
+   "key": "合法",
+   "value": "he2 fa3"
+  },
+  {
+   "key": "家长",
+   "value": "jia1 zhang3"
+  },
+  {
+   "key": "家長",
+   "value": "jia1 zhang3"
+  },
+  {
+   "key": "联合国",
+   "value": "lian2 he2 guo2"
+  },
+  {
+   "key": "聯合國",
+   "value": "lian2 he2 guo2"
+  },
+  {
+   "key": "含量",
+   "value": "han2 liang4"
+  },
+  {
+   "key": "合并",
+   "value": "he2 bing4"
+  },
+  {
+   "key": "合併",
+   "value": "he2 bing4"
+  },
+  {
+   "key": "注重",
+   "value": "zhu4 zhong4"
+  },
+  {
+   "key": "次数",
+   "value": "ci4 shu4"
+  },
+  {
+   "key": "次數",
+   "value": "ci4 shu4"
+  },
+  {
+   "key": "省内",
+   "value": "sheng3 nei4"
+  },
+  {
+   "key": "省內",
+   "value": "sheng3 nei4"
+  },
+  {
+   "key": "积累",
+   "value": "ji1 lei3"
+  },
+  {
+   "key": "積累",
+   "value": "ji1 lei3"
+  },
+  {
+   "key": "发明",
+   "value": "fa1 ming2"
+  },
+  {
+   "key": "發明",
+   "value": "fa1 ming2"
+  },
+  {
+   "key": "县长",
+   "value": "xian4 zhang3"
+  },
+  {
+   "key": "縣長",
+   "value": "xian4 zhang3"
+  },
+  {
+   "key": "显著",
+   "value": "xian3 zhu4"
+  },
+  {
+   "key": "顯著",
+   "value": "xian3 zhu4"
+  },
+  {
+   "key": "长沙",
+   "value": "chang2 sha1"
+  },
+  {
+   "key": "長沙",
+   "value": "chang2 sha1"
+  },
+  {
+   "key": "商量",
+   "value": "shang1 liang2"
+  },
+  {
+   "key": "降水量",
+   "value": "jiang4 shui3 liang4"
+  },
+  {
+   "key": "函数",
+   "value": "han2 shu4"
+  },
+  {
+   "key": "函數",
+   "value": "han2 shu4"
+  },
+  {
+   "key": "储量",
+   "value": "chu3 liang4"
+  },
+  {
+   "key": "儲量",
+   "value": "chu3 liang4"
+  },
+  {
+   "key": "调节",
+   "value": "tiao2 jie2"
+  },
+  {
+   "key": "調節",
+   "value": "tiao2 jie2"
+  },
+  {
+   "key": "组合",
+   "value": "zu3 he2"
+  },
+  {
+   "key": "組合",
+   "value": "zu3 he2"
+  },
+  {
+   "key": "参考",
+   "value": "can1 kao3"
+  },
+  {
+   "key": "參考",
+   "value": "can1 kao3"
+  },
+  {
+   "key": "西藏",
+   "value": "xi1 zang4"
+  },
+  {
+   "key": "测量",
+   "value": "ce4 liang2"
+  },
+  {
+   "key": "測量",
+   "value": "ce4 liang2"
+  },
+  {
+   "key": "发动机",
+   "value": "fa1 dong4 ji1"
+  },
+  {
+   "key": "發動機",
+   "value": "fa1 dong4 ji1"
+  },
+  {
+   "key": "兴奋",
+   "value": "xing1 fen4"
+  },
+  {
+   "key": "興奮",
+   "value": "xing1 fen4"
+  },
+  {
+   "key": "差不多",
+   "value": "cha4 bu5 duo1"
+  },
+  {
+   "key": "症状",
+   "value": "zheng4 zhuang4"
+  },
+  {
+   "key": "症狀",
+   "value": "zheng4 zhuang4"
+  },
+  {
+   "key": "快乐",
+   "value": "kuai4 le4"
+  },
+  {
+   "key": "快樂",
+   "value": "kuai4 le4"
+  },
+  {
+   "key": "效率",
+   "value": "xiao4 lv4"
+  },
+  {
+   "key": "沉重",
+   "value": "chen2 zhong4"
+  },
+  {
+   "key": "合适",
+   "value": "he2 shi4"
+  },
+  {
+   "key": "合適",
+   "value": "he2 shi4"
+  },
+  {
+   "key": "无数",
+   "value": "wu2 shu4"
+  },
+  {
+   "key": "無數",
+   "value": "wu2 shu4"
+  },
+  {
+   "key": "尊重",
+   "value": "zun1 zhong4"
+  },
+  {
+   "key": "差别",
+   "value": "cha1 bie2"
+  },
+  {
+   "key": "差別",
+   "value": "cha1 bie2"
+  },
+  {
+   "key": "行政区",
+   "value": "xing2 zheng4 qu1"
+  },
+  {
+   "key": "行政區",
+   "value": "xing2 zheng4 qu1"
+  },
+  {
+   "key": "频率",
+   "value": "pin2 lv4"
+  },
+  {
+   "key": "頻率",
+   "value": "pin2 lv4"
+  },
+  {
+   "key": "传来",
+   "value": "chuan2 lai2"
+  },
+  {
+   "key": "傳來",
+   "value": "chuan2 lai2"
+  },
+  {
+   "key": "荷兰",
+   "value": "he2 lan2"
+  },
+  {
+   "key": "荷蘭",
+   "value": "he2 lan2"
+  },
+  {
+   "key": "自行",
+   "value": "zi4 xing2"
+  },
+  {
+   "key": "指数",
+   "value": "zhi3 shu4"
+  },
+  {
+   "key": "指數",
+   "value": "zhi3 shu4"
+  },
+  {
+   "key": "如同",
+   "value": "ru2 tong2"
+  },
+  {
+   "key": "与此同时",
+   "value": "yu3 ci3 tong2 shi2"
+  },
+  {
+   "key": "與此同時",
+   "value": "yu3 ci3 tong2 shi2"
+  },
+  {
+   "key": "混合",
+   "value": "hun4 he2"
+  },
+  {
+   "key": "合成",
+   "value": "he2 cheng2"
+  },
+  {
+   "key": "长老",
+   "value": "zhang3 lao3"
+  },
+  {
+   "key": "長老",
+   "value": "zhang3 lao3"
+  },
+  {
+   "key": "同事",
+   "value": "tong2 shi4"
+  },
+  {
+   "key": "旅行社",
+   "value": "lv3 xing2 she4"
+  },
+  {
+   "key": "为何",
+   "value": "wei4 he2"
+  },
+  {
+   "key": "為何",
+   "value": "wei4 he2"
+  },
+  {
+   "key": "差异",
+   "value": "cha1 yi4"
+  },
+  {
+   "key": "差異",
+   "value": "cha1 yi4"
+  },
+  {
+   "key": "只不过",
+   "value": "zhi3 bu4 guo4"
+  },
+  {
+   "key": "只不過",
+   "value": "zhi3 bu4 guo4"
+  },
+  {
+   "key": "尽量",
+   "value": "jin3 liang4"
+  },
+  {
+   "key": "儘量",
+   "value": "jin3 liang4"
+  },
+  {
+   "key": "普查",
+   "value": "pu3 cha2"
+  },
+  {
+   "key": "局长",
+   "value": "ju2 zhang3"
+  },
+  {
+   "key": "局長",
+   "value": "ju2 zhang3"
+  },
+  {
+   "key": "兴建",
+   "value": "xing1 jian4"
+  },
+  {
+   "key": "興建",
+   "value": "xing1 jian4"
+  },
+  {
+   "key": "同比",
+   "value": "tong2 bi3"
+  },
+  {
+   "key": "发起",
+   "value": "fa1 qi3"
+  },
+  {
+   "key": "發起",
+   "value": "fa1 qi3"
+  },
+  {
+   "key": "长剑",
+   "value": "chang2 jian4"
+  },
+  {
+   "key": "長劍",
+   "value": "chang2 jian4"
+  },
+  {
+   "key": "种子",
+   "value": "zhong3 zi5"
+  },
+  {
+   "key": "種子",
+   "value": "zhong3 zi5"
+  },
+  {
+   "key": "干涉",
+   "value": "gan1 she4"
+  },
+  {
+   "key": "为首",
+   "value": "wei2 shou3"
+  },
+  {
+   "key": "為首",
+   "value": "wei2 shou3"
+  },
+  {
+   "key": "评为",
+   "value": "ping2 wei2"
+  },
+  {
+   "key": "評為",
+   "value": "ping2 wei2"
+  },
+  {
+   "key": "场合",
+   "value": "chang3 he2"
+  },
+  {
+   "key": "場合",
+   "value": "chang3 he2"
+  },
+  {
+   "key": "参观",
+   "value": "can1 guan1"
+  },
+  {
+   "key": "參觀",
+   "value": "can1 guan1"
+  },
+  {
+   "key": "研发",
+   "value": "yan2 fa1"
+  },
+  {
+   "key": "研發",
+   "value": "yan2 fa1"
+  },
+  {
+   "key": "俱乐部",
+   "value": "ju4 le4 bu4"
+  },
+  {
+   "key": "俱樂部",
+   "value": "ju4 le4 bu4"
+  },
+  {
+   "key": "集合",
+   "value": "ji2 he2"
+  },
+  {
+   "key": "全长",
+   "value": "quan2 chang2"
+  },
+  {
+   "key": "全長",
+   "value": "quan2 chang2"
+  },
+  {
+   "key": "兴起",
+   "value": "xing1 qi3"
+  },
+  {
+   "key": "興起",
+   "value": "xing1 qi3"
+  },
+  {
+   "key": "州长",
+   "value": "zhou1 zhang3"
+  },
+  {
+   "key": "州長",
+   "value": "zhou1 zhang3"
+  },
+  {
+   "key": "为止",
+   "value": "wei2 zhi3"
+  },
+  {
+   "key": "為止",
+   "value": "wei2 zhi3"
+  },
+  {
+   "key": "推行",
+   "value": "tui1 xing2"
+  },
+  {
+   "key": "视为",
+   "value": "shi4 wei2"
+  },
+  {
+   "key": "視為",
+   "value": "shi4 wei2"
+  },
+  {
+   "key": "清朝",
+   "value": "qing1 chao2"
+  },
+  {
+   "key": "藏族",
+   "value": "zang4 zu2"
+  },
+  {
+   "key": "纤维",
+   "value": "xian1 wei2"
+  },
+  {
+   "key": "纖維",
+   "value": "xian1 wei2"
+  },
+  {
+   "key": "湖南省",
+   "value": "hu2 nan2 sheng3"
+  },
+  {
+   "key": "省委",
+   "value": "sheng3 wei3"
+  },
+  {
+   "key": "干净",
+   "value": "gan1 jing4"
+  },
+  {
+   "key": "乾淨",
+   "value": "gan1 jing4"
+  },
+  {
+   "key": "武装力量",
+   "value": "wu3 zhuang1 li4 liang4"
+  },
+  {
+   "key": "武裝力量",
+   "value": "wu3 zhuang1 li4 liang4"
+  },
+  {
+   "key": "人为",
+   "value": "ren2 wei2"
+  },
+  {
+   "key": "人為",
+   "value": "ren2 wei2"
+  },
+  {
+   "key": "重复",
+   "value": "chong2 fu4"
+  },
+  {
+   "key": "重複",
+   "value": "chong2 fu4"
+  },
+  {
+   "key": "行省",
+   "value": "xing2 sheng3"
+  },
+  {
+   "key": "比重",
+   "value": "bi3 zhong4"
+  },
+  {
+   "key": "自觉",
+   "value": "zi4 jue2"
+  },
+  {
+   "key": "自覺",
+   "value": "zi4 jue2"
+  },
+  {
+   "key": "查看",
+   "value": "cha2 kan4"
+  },
+  {
+   "key": "胡同",
+   "value": "hu2 tong4"
+  },
+  {
+   "key": "衚衕",
+   "value": "hu2 tong4"
+  },
+  {
+   "key": "差距",
+   "value": "cha1 ju4"
+  },
+  {
+   "key": "施行",
+   "value": "shi1 xing2"
+  },
+  {
+   "key": "几种",
+   "value": "ji3 zhong3"
+  },
+  {
+   "key": "幾種",
+   "value": "ji3 zhong3"
+  },
+  {
+   "key": "睡觉",
+   "value": "shui4 jiao4"
+  },
+  {
+   "key": "睡覺",
+   "value": "shui4 jiao4"
+  },
+  {
+   "key": "传递",
+   "value": "chuan2 di4"
+  },
+  {
+   "key": "傳遞",
+   "value": "chuan2 di4"
+  },
+  {
+   "key": "团长",
+   "value": "tuan2 zhang3"
+  },
+  {
+   "key": "團長",
+   "value": "tuan2 zhang3"
+  },
+  {
+   "key": "引发",
+   "value": "yin3 fa1"
+  },
+  {
+   "key": "引發",
+   "value": "yin3 fa1"
+  },
+  {
+   "key": "队长",
+   "value": "dui4 zhang3"
+  },
+  {
+   "key": "隊長",
+   "value": "dui4 zhang3"
+  },
+  {
+   "key": "称之为",
+   "value": "cheng1 zhi1 wei2"
+  },
+  {
+   "key": "稱之為",
+   "value": "cheng1 zhi1 wei2"
+  },
+  {
+   "key": "履行",
+   "value": "lv3 xing2"
+  },
+  {
+   "key": "化合物",
+   "value": "hua4 he2 wu4"
+  },
+  {
+   "key": "参数",
+   "value": "can1 shu4"
+  },
+  {
+   "key": "參數",
+   "value": "can1 shu4"
+  },
+  {
+   "key": "区长",
+   "value": "qu1 zhang3"
+  },
+  {
+   "key": "區長",
+   "value": "qu1 zhang3"
+  },
+  {
+   "key": "合格",
+   "value": "he2 ge2"
+  },
+  {
+   "key": "娱乐",
+   "value": "yu2 le4"
+  },
+  {
+   "key": "娛樂",
+   "value": "yu2 le4"
+  },
+  {
+   "key": "变为",
+   "value": "bian4 wei2"
+  },
+  {
+   "key": "變為",
+   "value": "bian4 wei2"
+  },
+  {
+   "key": "行政区域",
+   "value": "xing2 zheng4 qu1 yu4"
+  },
+  {
+   "key": "行政區域",
+   "value": "xing2 zheng4 qu1 yu4"
+  },
+  {
+   "key": "流传",
+   "value": "liu2 chuan2"
+  },
+  {
+   "key": "流傳",
+   "value": "liu2 chuan2"
+  },
+  {
+   "key": "转换",
+   "value": "zhuan3 huan4"
+  },
+  {
+   "key": "轉換",
+   "value": "zhuan3 huan4"
+  },
+  {
+   "key": "总产量",
+   "value": "zong3 chan3 liang4"
+  },
+  {
+   "key": "總產量",
+   "value": "zong3 chan3 liang4"
+  },
+  {
+   "key": "数目",
+   "value": "shu4 mu4"
+  },
+  {
+   "key": "數目",
+   "value": "shu4 mu4"
+  },
+  {
+   "key": "同期",
+   "value": "tong2 qi1"
+  },
+  {
+   "key": "重量",
+   "value": "zhong4 liang4"
+  },
+  {
+   "key": "现行",
+   "value": "xian4 xing2"
+  },
+  {
+   "key": "現行",
+   "value": "xian4 xing2"
+  },
+  {
+   "key": "人口数",
+   "value": "ren2 kou3 shu4"
+  },
+  {
+   "key": "人口數",
+   "value": "ren2 kou3 shu4"
+  },
+  {
+   "key": "发掘",
+   "value": "fa1 jue2"
+  },
+  {
+   "key": "發掘",
+   "value": "fa1 jue2"
+  },
+  {
+   "key": "鱼种",
+   "value": "yu2 zhong3"
+  },
+  {
+   "key": "魚種",
+   "value": "yu2 zhong3"
+  },
+  {
+   "key": "干扰",
+   "value": "gan1 rao3"
+  },
+  {
+   "key": "干擾",
+   "value": "gan1 rao3"
+  },
+  {
+   "key": "长城",
+   "value": "chang2 cheng2"
+  },
+  {
+   "key": "長城",
+   "value": "chang2 cheng2"
+  },
+  {
+   "key": "大为",
+   "value": "da4 wei2"
+  },
+  {
+   "key": "大為",
+   "value": "da4 wei2"
+  },
+  {
+   "key": "誉为",
+   "value": "yu4 wei2"
+  },
+  {
+   "key": "譽為",
+   "value": "yu4 wei2"
+  },
+  {
+   "key": "长度",
+   "value": "chang2 du4"
+  },
+  {
+   "key": "長度",
+   "value": "chang2 du4"
+  },
+  {
+   "key": "综合性",
+   "value": "zong1 he2 xing4"
+  },
+  {
+   "key": "綜合性",
+   "value": "zong1 he2 xing4"
+  },
+  {
+   "key": "发言",
+   "value": "fa1 yan2"
+  },
+  {
+   "key": "發言",
+   "value": "fa1 yan2"
+  },
+  {
+   "key": "省会",
+   "value": "sheng3 hui4"
+  },
+  {
+   "key": "省會",
+   "value": "sheng3 hui4"
+  },
+  {
+   "key": "重伤",
+   "value": "zhong4 shang1"
+  },
+  {
+   "key": "重傷",
+   "value": "zhong4 shang1"
+  },
+  {
+   "key": "流量",
+   "value": "liu2 liang4"
+  },
+  {
+   "key": "长大",
+   "value": "zhang3 da4"
+  },
+  {
+   "key": "長大",
+   "value": "zhang3 da4"
+  },
+  {
+   "key": "转头",
+   "value": "zhuan3 tou2"
+  },
+  {
+   "key": "轉頭",
+   "value": "zhuan3 tou2"
+  },
+  {
+   "key": "利率",
+   "value": "li4 lv4"
+  },
+  {
+   "key": "同胞",
+   "value": "tong2 bao1"
+  },
+  {
+   "key": "三种",
+   "value": "san1 zhong3"
+  },
+  {
+   "key": "三種",
+   "value": "san1 zhong3"
+  },
+  {
+   "key": "别说",
+   "value": "bie2 shuo1"
+  },
+  {
+   "key": "別說",
+   "value": "bie2 shuo1"
+  },
+  {
+   "key": "调动",
+   "value": "diao4 dong4"
+  },
+  {
+   "key": "調動",
+   "value": "diao4 dong4"
+  },
+  {
+   "key": "发放",
+   "value": "fa1 fang4"
+  },
+  {
+   "key": "發放",
+   "value": "fa1 fang4"
+  },
+  {
+   "key": "颁发",
+   "value": "ban1 fa1"
+  },
+  {
+   "key": "頒發",
+   "value": "ban1 fa1"
+  },
+  {
+   "key": "融合",
+   "value": "rong2 he2"
+  },
+  {
+   "key": "船长",
+   "value": "chuan2 zhang3"
+  },
+  {
+   "key": "船長",
+   "value": "chuan2 zhang3"
+  },
+  {
+   "key": "假定",
+   "value": "jia3 ding4"
+  },
+  {
+   "key": "发达国家",
+   "value": "fa1 da2 guo2 jia1"
+  },
+  {
+   "key": "發達國家",
+   "value": "fa1 da2 guo2 jia1"
+  },
+  {
+   "key": "特种",
+   "value": "te4 zhong3"
+  },
+  {
+   "key": "特種",
+   "value": "te4 zhong3"
+  },
+  {
+   "key": "处长",
+   "value": "chu4 zhang3"
+  },
+  {
+   "key": "處長",
+   "value": "chu4 zhang3"
+  },
+  {
+   "key": "假如",
+   "value": "jia3 ru2"
+  },
+  {
+   "key": "心脏",
+   "value": "xin1 zang4"
+  },
+  {
+   "key": "心臟",
+   "value": "xin1 zang4"
+  },
+  {
+   "key": "联合会",
+   "value": "lian2 he2 hui4"
+  },
+  {
+   "key": "聯合會",
+   "value": "lian2 he2 hui4"
+  },
+  {
+   "key": "挣扎",
+   "value": "zheng1 zha2"
+  },
+  {
+   "key": "掙扎",
+   "value": "zheng1 zha2"
+  },
+  {
+   "key": "三藏",
+   "value": "san1 zang4"
+  },
+  {
+   "key": "绝大多数",
+   "value": "jue2 da4 duo1 shu4"
+  },
+  {
+   "key": "絕大多數",
+   "value": "jue2 da4 duo1 shu4"
+  },
+  {
+   "key": "航行",
+   "value": "hang2 xing2"
+  },
+  {
+   "key": "行事",
+   "value": "xing2 shi4"
+  },
+  {
+   "key": "少量",
+   "value": "shao3 liang4"
+  },
+  {
+   "key": "旋转",
+   "value": "xuan2 zhuan3"
+  },
+  {
+   "key": "旋轉",
+   "value": "xuan2 zhuan3"
+  },
+  {
+   "key": "转让",
+   "value": "zhuan3 rang4"
+  },
+  {
+   "key": "轉讓",
+   "value": "zhuan3 rang4"
+  },
+  {
+   "key": "乡长",
+   "value": "xiang1 zhang3"
+  },
+  {
+   "key": "鄉長",
+   "value": "xiang1 zhang3"
+  },
+  {
+   "key": "干脆",
+   "value": "gan1 cui4"
+  },
+  {
+   "key": "乾脆",
+   "value": "gan1 cui4"
+  },
+  {
+   "key": "审计长",
+   "value": "shen3 ji4 zhang3"
+  },
+  {
+   "key": "審計長",
+   "value": "shen3 ji4 zhang3"
+  },
+  {
+   "key": "干燥",
+   "value": "gan1 zao4"
+  },
+  {
+   "key": "乾燥",
+   "value": "gan1 zao4"
+  },
+  {
+   "key": "干线",
+   "value": "gan4 xian4"
+  },
+  {
+   "key": "幹線",
+   "value": "gan4 xian4"
+  },
+  {
+   "key": "呼吁",
+   "value": "hu1 yu4"
+  },
+  {
+   "key": "呼籲",
+   "value": "hu1 yu4"
+  },
+  {
+   "key": "名为",
+   "value": "ming2 wei2"
+  },
+  {
+   "key": "名為",
+   "value": "ming2 wei2"
+  },
+  {
+   "key": "发作",
+   "value": "fa1 zuo4"
+  },
+  {
+   "key": "發作",
+   "value": "fa1 zuo4"
+  },
+  {
+   "key": "干什么",
+   "value": "gan4 shen2 me5"
+  },
+  {
+   "key": "幹什麼",
+   "value": "gan4 shen2 me5"
+  },
+  {
+   "key": "长官",
+   "value": "zhang3 guan1"
+  },
+  {
+   "key": "長官",
+   "value": "zhang3 guan1"
+  },
+  {
+   "key": "大别山",
+   "value": "da4 bie2 shan1"
+  },
+  {
+   "key": "大別山",
+   "value": "da4 bie2 shan1"
+  },
+  {
+   "key": "长方形",
+   "value": "chang2 fang1 xing2"
+  },
+  {
+   "key": "長方形",
+   "value": "chang2 fang1 xing2"
+  },
+  {
+   "key": "河南省",
+   "value": "he2 nan2 sheng3"
+  },
+  {
+   "key": "见长",
+   "value": "jian4 zhang3"
+  },
+  {
+   "key": "見長",
+   "value": "jian4 zhang3"
+  },
+  {
+   "key": "通行",
+   "value": "tong1 xing2"
+  },
+  {
+   "key": "收藏",
+   "value": "shou1 cang2"
+  },
+  {
+   "key": "行走",
+   "value": "xing2 zou3"
+  },
+  {
+   "key": "遗传",
+   "value": "yi2 chuan2"
+  },
+  {
+   "key": "遺傳",
+   "value": "yi2 chuan2"
+  },
+  {
+   "key": "延长",
+   "value": "yan2 chang2"
+  },
+  {
+   "key": "延長",
+   "value": "yan2 chang2"
+  },
+  {
+   "key": "擅长",
+   "value": "shan4 chang2"
+  },
+  {
+   "key": "擅長",
+   "value": "shan4 chang2"
+  },
+  {
+   "key": "干旱",
+   "value": "gan1 han4"
+  },
+  {
+   "key": "乾旱",
+   "value": "gan1 han4"
+  },
+  {
+   "key": "汇率",
+   "value": "hui4 lv4"
+  },
+  {
+   "key": "匯率",
+   "value": "hui4 lv4"
+  },
+  {
+   "key": "新兴",
+   "value": "xin1 xing1"
+  },
+  {
+   "key": "新興",
+   "value": "xin1 xing1"
+  },
+  {
+   "key": "半数",
+   "value": "ban4 shu4"
+  },
+  {
+   "key": "半數",
+   "value": "ban4 shu4"
+  },
+  {
+   "key": "省份",
+   "value": "sheng3 fen4"
+  },
+  {
+   "key": "隐藏",
+   "value": "yin3 cang2"
+  },
+  {
+   "key": "隱藏",
+   "value": "yin3 cang2"
+  },
+  {
+   "key": "同盟",
+   "value": "tong2 meng2"
+  },
+  {
+   "key": "盛行",
+   "value": "sheng4 xing2"
+  },
+  {
+   "key": "利润率",
+   "value": "li4 run4 lv4"
+  },
+  {
+   "key": "利潤率",
+   "value": "li4 run4 lv4"
+  },
+  {
+   "key": "省区",
+   "value": "sheng3 qu1"
+  },
+  {
+   "key": "省區",
+   "value": "sheng3 qu1"
+  },
+  {
+   "key": "激发",
+   "value": "ji1 fa1"
+  },
+  {
+   "key": "激發",
+   "value": "ji1 fa1"
+  },
+  {
+   "key": "体重",
+   "value": "ti3 zhong4"
+  },
+  {
+   "key": "體重",
+   "value": "ti3 zhong4"
+  },
+  {
+   "key": "合乎",
+   "value": "he2 hu1"
+  },
+  {
+   "key": "转入",
+   "value": "zhuan3 ru4"
+  },
+  {
+   "key": "轉入",
+   "value": "zhuan3 ru4"
+  },
+  {
+   "key": "外长",
+   "value": "wai4 zhang3"
+  },
+  {
+   "key": "外長",
+   "value": "wai4 zhang3"
+  },
+  {
+   "key": "变量",
+   "value": "bian4 liang4"
+  },
+  {
+   "key": "變量",
+   "value": "bian4 liang4"
+  },
+  {
+   "key": "师长",
+   "value": "shi1 zhang3"
+  },
+  {
+   "key": "師長",
+   "value": "shi1 zhang3"
+  },
+  {
+   "key": "加重",
+   "value": "jia1 zhong4"
+  },
+  {
+   "key": "级别",
+   "value": "ji2 bie2"
+  },
+  {
+   "key": "級別",
+   "value": "ji2 bie2"
+  },
+  {
+   "key": "分数",
+   "value": "fen1 shu4"
+  },
+  {
+   "key": "分數",
+   "value": "fen1 shu4"
+  },
+  {
+   "key": "下载",
+   "value": "xia4 zai3"
+  },
+  {
+   "key": "下載",
+   "value": "xia4 zai3"
+  },
+  {
+   "key": "漫长",
+   "value": "man4 chang2"
+  },
+  {
+   "key": "漫長",
+   "value": "man4 chang2"
+  },
+  {
+   "key": "乐器",
+   "value": "yue4 qi4"
+  },
+  {
+   "key": "樂器",
+   "value": "yue4 qi4"
+  },
+  {
+   "key": "船只",
+   "value": "chuan2 zhi1"
+  },
+  {
+   "key": "船隻",
+   "value": "chuan2 zhi1"
+  },
+  {
+   "key": "传入",
+   "value": "chuan2 ru4"
+  },
+  {
+   "key": "傳入",
+   "value": "chuan2 ru4"
+  },
+  {
+   "key": "种族",
+   "value": "zhong3 zu2"
+  },
+  {
+   "key": "種族",
+   "value": "zhong3 zu2"
+  },
+  {
+   "key": "先行",
+   "value": "xian1 xing2"
+  },
+  {
+   "key": "旅行",
+   "value": "lv3 xing2"
+  },
+  {
+   "key": "背后",
+   "value": "bei4 hou4"
+  },
+  {
+   "key": "背後",
+   "value": "bei4 hou4"
+  },
+  {
+   "key": "热量",
+   "value": "re4 liang4"
+  },
+  {
+   "key": "熱量",
+   "value": "re4 liang4"
+  },
+  {
+   "key": "识别",
+   "value": "shi2 bie2"
+  },
+  {
+   "key": "識別",
+   "value": "shi2 bie2"
+  },
+  {
+   "key": "飞行员",
+   "value": "fei1 xing2 yuan2"
+  },
+  {
+   "key": "飛行員",
+   "value": "fei1 xing2 yuan2"
+  },
+  {
+   "key": "骨干",
+   "value": "gu3 gan4"
+  },
+  {
+   "key": "骨幹",
+   "value": "gu3 gan4"
+  },
+  {
+   "key": "容量",
+   "value": "rong2 liang4"
+  },
+  {
+   "key": "元朝",
+   "value": "yuan2 chao2"
+  },
+  {
+   "key": "陕西省",
+   "value": "shan3 xi1 sheng3"
+  },
+  {
+   "key": "陝西省",
+   "value": "shan3 xi1 sheng3"
+  },
+  {
+   "key": "长江流域",
+   "value": "chang2 jiang1 liu2 yu4"
+  },
+  {
+   "key": "長江流域",
+   "value": "chang2 jiang1 liu2 yu4"
+  },
+  {
+   "key": "同情",
+   "value": "tong2 qing2"
+  },
+  {
+   "key": "欢乐",
+   "value": "huan1 le4"
+  },
+  {
+   "key": "歡樂",
+   "value": "huan1 le4"
+  },
+  {
+   "key": "科长",
+   "value": "ke1 zhang3"
+  },
+  {
+   "key": "科長",
+   "value": "ke1 zhang3"
+  },
+  {
+   "key": "董事长",
+   "value": "dong3 shi4 zhang3"
+  },
+  {
+   "key": "董事長",
+   "value": "dong3 shi4 zhang3"
+  },
+  {
+   "key": "整合",
+   "value": "zheng3 he2"
+  },
+  {
+   "key": "庭长",
+   "value": "ting2 zhang3"
+  },
+  {
+   "key": "庭長",
+   "value": "ting2 zhang3"
+  },
+  {
+   "key": "行政公署",
+   "value": "xing2 zheng4 gong1 shu3"
+  },
+  {
+   "key": "同步",
+   "value": "tong2 bu4"
+  },
+  {
+   "key": "镇长",
+   "value": "zhen4 zhang3"
+  },
+  {
+   "key": "鎮長",
+   "value": "zhen4 zhang3"
+  },
+  {
+   "key": "省辖市",
+   "value": "sheng3 xia2 shi4"
+  },
+  {
+   "key": "省轄市",
+   "value": "sheng3 xia2 shi4"
+  },
+  {
+   "key": "传媒",
+   "value": "chuan2 mei2"
+  },
+  {
+   "key": "傳媒",
+   "value": "chuan2 mei2"
+  },
+  {
+   "key": "调控",
+   "value": "tiao2 kong4"
+  },
+  {
+   "key": "調控",
+   "value": "tiao2 kong4"
+  },
+  {
+   "key": "自行车",
+   "value": "zi4 xing2 che1"
+  },
+  {
+   "key": "自行車",
+   "value": "zi4 xing2 che1"
+  },
+  {
+   "key": "一同",
+   "value": "yi1 tong2"
+  },
+  {
+   "key": "康有为",
+   "value": "kang1 you3 wei2"
+  },
+  {
+   "key": "康有為",
+   "value": "kang1 you3 wei2"
+  },
+  {
+   "key": "假设",
+   "value": "jia3 she4"
+  },
+  {
+   "key": "假設",
+   "value": "jia3 she4"
+  },
+  {
+   "key": "类别",
+   "value": "lei4 bie2"
+  },
+  {
+   "key": "類別",
+   "value": "lei4 bie2"
+  },
+  {
+   "key": "恶劣",
+   "value": "e4 lie4"
+  },
+  {
+   "key": "惡劣",
+   "value": "e4 lie4"
+  },
+  {
+   "key": "数学家",
+   "value": "shu4 xue2 jia1"
+  },
+  {
+   "key": "數學家",
+   "value": "shu4 xue2 jia1"
+  },
+  {
+   "key": "合金",
+   "value": "he2 jin1"
+  },
+  {
+   "key": "度假",
+   "value": "du4 jia4"
+  },
+  {
+   "key": "乐园",
+   "value": "le4 yuan2"
+  },
+  {
+   "key": "樂園",
+   "value": "le4 yuan2"
+  },
+  {
+   "key": "招数",
+   "value": "zhao1 shu4"
+  },
+  {
+   "key": "招數",
+   "value": "zhao1 shu4"
+  },
+  {
+   "key": "平行",
+   "value": "ping2 xing2"
+  },
+  {
+   "key": "连同",
+   "value": "lian2 tong2"
+  },
+  {
+   "key": "連同",
+   "value": "lian2 tong2"
+  },
+  {
+   "key": "安徽省",
+   "value": "an1 hui1 sheng3"
+  },
+  {
+   "key": "行人",
+   "value": "xing2 ren2"
+  },
+  {
+   "key": "重要性",
+   "value": "zhong4 yao4 xing4"
+  },
+  {
+   "key": "告别",
+   "value": "gao4 bie2"
+  },
+  {
+   "key": "告別",
+   "value": "gao4 bie2"
+  },
+  {
+   "key": "干预",
+   "value": "gan1 yu4"
+  },
+  {
+   "key": "干預",
+   "value": "gan1 yu4"
+  },
+  {
+   "key": "传出",
+   "value": "chuan2 chu1"
+  },
+  {
+   "key": "傳出",
+   "value": "chuan2 chu1"
+  },
+  {
+   "key": "降水",
+   "value": "jiang4 shui3"
+  },
+  {
+   "key": "发光",
+   "value": "fa1 guang1"
+  },
+  {
+   "key": "發光",
+   "value": "fa1 guang1"
+  },
+  {
+   "key": "为期",
+   "value": "wei2 qi1"
+  },
+  {
+   "key": "為期",
+   "value": "wei2 qi1"
+  },
+  {
+   "key": "江苏省",
+   "value": "jiang1 su1 sheng3"
+  },
+  {
+   "key": "江蘇省",
+   "value": "jiang1 su1 sheng3"
+  },
+  {
+   "key": "参议院",
+   "value": "can1 yi4 yuan4"
+  },
+  {
+   "key": "參議院",
+   "value": "can1 yi4 yuan4"
+  },
+  {
+   "key": "著称",
+   "value": "zhu4 cheng1"
+  },
+  {
+   "key": "著稱",
+   "value": "zhu4 cheng1"
+  },
+  {
+   "key": "性别",
+   "value": "xing4 bie2"
+  },
+  {
+   "key": "性別",
+   "value": "xing4 bie2"
+  },
+  {
+   "key": "发病",
+   "value": "fa1 bing4"
+  },
+  {
+   "key": "發病",
+   "value": "fa1 bing4"
+  },
+  {
+   "key": "率先",
+   "value": "shuai4 xian1"
+  },
+  {
+   "key": "南朝",
+   "value": "nan2 chao2"
+  },
+  {
+   "key": "背心",
+   "value": "bei4 xin1"
+  },
+  {
+   "key": "增长率",
+   "value": "zeng1 zhang3 lv4"
+  },
+  {
+   "key": "增長率",
+   "value": "zeng1 zhang3 lv4"
+  },
+  {
+   "key": "查询",
+   "value": "cha2 xun2"
+  },
+  {
+   "key": "查詢",
+   "value": "cha2 xun2"
+  },
+  {
+   "key": "五行",
+   "value": "wu3 xing2"
+  },
+  {
+   "key": "别处",
+   "value": "bie2 chu4"
+  },
+  {
+   "key": "別處",
+   "value": "bie2 chu4"
+  },
+  {
+   "key": "重组",
+   "value": "chong2 zu3"
+  },
+  {
+   "key": "重組",
+   "value": "chong2 zu3"
+  },
+  {
+   "key": "传奇",
+   "value": "chuan2 qi2"
+  },
+  {
+   "key": "傳奇",
+   "value": "chuan2 qi2"
+  },
+  {
+   "key": "复合",
+   "value": "fu4 he2"
+  },
+  {
+   "key": "複合",
+   "value": "fu4 he2"
+  },
+  {
+   "key": "广东省",
+   "value": "guang3 dong1 sheng3"
+  },
+  {
+   "key": "廣東省",
+   "value": "guang3 dong1 sheng3"
+  },
+  {
+   "key": "功率",
+   "value": "gong1 lv4"
+  },
+  {
+   "key": "参谋",
+   "value": "can1 mou2"
+  },
+  {
+   "key": "參謀",
+   "value": "can1 mou2"
+  },
+  {
+   "key": "衡量",
+   "value": "heng2 liang2"
+  },
+  {
+   "key": "隆重",
+   "value": "long2 zhong4"
+  },
+  {
+   "key": "打量",
+   "value": "da3 liang4"
+  },
+  {
+   "key": "南北朝",
+   "value": "nan2 bei3 chao2"
+  },
+  {
+   "key": "发觉",
+   "value": "fa1 jue2"
+  },
+  {
+   "key": "發覺",
+   "value": "fa1 jue2"
+  },
+  {
+   "key": "仆人",
+   "value": "pu2 ren2"
+  },
+  {
+   "key": "僕人",
+   "value": "pu2 ren2"
+  },
+  {
+   "key": "修行",
+   "value": "xiu1 xing2"
+  },
+  {
+   "key": "周转",
+   "value": "zhou1 zhuan3"
+  },
+  {
+   "key": "週轉",
+   "value": "zhou1 zhuan3"
+  },
+  {
+   "key": "越发",
+   "value": "yue4 fa1"
+  },
+  {
+   "key": "越發",
+   "value": "yue4 fa1"
+  },
+  {
+   "key": "突发",
+   "value": "tu1 fa1"
+  },
+  {
+   "key": "突發",
+   "value": "tu1 fa1"
+  },
+  {
+   "key": "行李",
+   "value": "xing2 li3"
+  },
+  {
+   "key": "违背",
+   "value": "wei2 bei4"
+  },
+  {
+   "key": "違背",
+   "value": "wei2 bei4"
+  },
+  {
+   "key": "数额",
+   "value": "shu4 e2"
+  },
+  {
+   "key": "數額",
+   "value": "shu4 e2"
+  },
+  {
+   "key": "三合",
+   "value": "san1 he2"
+  },
+  {
+   "key": "树种",
+   "value": "shu4 zhong3"
+  },
+  {
+   "key": "樹種",
+   "value": "shu4 zhong3"
+  },
+  {
+   "key": "长征",
+   "value": "chang2 zheng1"
+  },
+  {
+   "key": "長征",
+   "value": "chang2 zheng1"
+  },
+  {
+   "key": "同等",
+   "value": "tong2 deng3"
+  },
+  {
+   "key": "沙发",
+   "value": "sha1 fa1"
+  },
+  {
+   "key": "沙發",
+   "value": "sha1 fa1"
+  },
+  {
+   "key": "传授",
+   "value": "chuan2 shou4"
+  },
+  {
+   "key": "傳授",
+   "value": "chuan2 shou4"
+  },
+  {
+   "key": "发电",
+   "value": "fa1 dian4"
+  },
+  {
+   "key": "發電",
+   "value": "fa1 dian4"
+  },
+  {
+   "key": "传输",
+   "value": "chuan2 shu1"
+  },
+  {
+   "key": "傳輸",
+   "value": "chuan2 shu1"
+  },
+  {
+   "key": "尤为",
+   "value": "you2 wei2"
+  },
+  {
+   "key": "尤為",
+   "value": "you2 wei2"
+  },
+  {
+   "key": "打发",
+   "value": "da3 fa1"
+  },
+  {
+   "key": "打發",
+   "value": "da3 fa1"
+  },
+  {
+   "key": "组长",
+   "value": "zu3 zhang3"
+  },
+  {
+   "key": "組長",
+   "value": "zu3 zhang3"
+  },
+  {
+   "key": "虚假",
+   "value": "xu1 jia3"
+  },
+  {
+   "key": "虛假",
+   "value": "xu1 jia3"
+  },
+  {
+   "key": "协同",
+   "value": "xie2 tong2"
+  },
+  {
+   "key": "協同",
+   "value": "xie2 tong2"
+  },
+  {
+   "key": "薄弱",
+   "value": "bo2 ruo4"
+  },
+  {
+   "key": "发扬",
+   "value": "fa1 yang2"
+  },
+  {
+   "key": "發揚",
+   "value": "fa1 yang2"
+  },
+  {
+   "key": "兴国",
+   "value": "xing1 guo2"
+  },
+  {
+   "key": "興國",
+   "value": "xing1 guo2"
+  },
+  {
+   "key": "入学率",
+   "value": "ru4 xue2 lv4"
+  },
+  {
+   "key": "入學率",
+   "value": "ru4 xue2 lv4"
+  },
+  {
+   "key": "尽数",
+   "value": "jin4 shu4"
+  },
+  {
+   "key": "盡數",
+   "value": "jin4 shu4"
+  },
+  {
+   "key": "蕴藏",
+   "value": "yun4 cang2"
+  },
+  {
+   "key": "蘊藏",
+   "value": "yun4 cang2"
+  },
+  {
+   "key": "重修",
+   "value": "chong2 xiu1"
+  },
+  {
+   "key": "合资",
+   "value": "he2 zi1"
+  },
+  {
+   "key": "合資",
+   "value": "he2 zi1"
+  },
+  {
+   "key": "字数",
+   "value": "zi4 shu4"
+  },
+  {
+   "key": "字數",
+   "value": "zi4 shu4"
+  },
+  {
+   "key": "乐观",
+   "value": "le4 guan1"
+  },
+  {
+   "key": "樂觀",
+   "value": "le4 guan1"
+  },
+  {
+   "key": "唐朝",
+   "value": "tang2 chao2"
+  },
+  {
+   "key": "河北省",
+   "value": "he2 bei3 sheng3"
+  },
+  {
+   "key": "相传",
+   "value": "xiang1 chuan2"
+  },
+  {
+   "key": "相傳",
+   "value": "xiang1 chuan2"
+  },
+  {
+   "key": "国防部长",
+   "value": "guo2 fang2 bu4 zhang3"
+  },
+  {
+   "key": "國防部長",
+   "value": "guo2 fang2 bu4 zhang3"
+  },
+  {
+   "key": "同义词",
+   "value": "tong2 yi4 ci2"
+  },
+  {
+   "key": "同義詞",
+   "value": "tong2 yi4 ci2"
+  },
+  {
+   "key": "未曾",
+   "value": "wei4 ceng2"
+  },
+  {
+   "key": "重檐",
+   "value": "zhong4 yan2"
+  },
+  {
+   "key": "重簷",
+   "value": "zhong4 yan2"
+  },
+  {
+   "key": "长篇小说",
+   "value": "chang2 pian1 xiao3 shuo1"
+  },
+  {
+   "key": "長篇小說",
+   "value": "chang2 pian1 xiao3 shuo1"
+  },
+  {
+   "key": "参谋长",
+   "value": "can1 mou2 zhang3"
+  },
+  {
+   "key": "參謀長",
+   "value": "can1 mou2 zhang3"
+  },
+  {
+   "key": "例行",
+   "value": "li4 xing2"
+  },
+  {
+   "key": "长远",
+   "value": "chang2 yuan3"
+  },
+  {
+   "key": "長遠",
+   "value": "chang2 yuan3"
+  },
+  {
+   "key": "重庆市",
+   "value": "chong2 qing4 shi4"
+  },
+  {
+   "key": "重慶市",
+   "value": "chong2 qing4 shi4"
+  },
+  {
+   "key": "军长",
+   "value": "jun1 zhang3"
+  },
+  {
+   "key": "軍長",
+   "value": "jun1 zhang3"
+  },
+  {
+   "key": "数码",
+   "value": "shu4 ma3"
+  },
+  {
+   "key": "數碼",
+   "value": "shu4 ma3"
+  },
+  {
+   "key": "散发",
+   "value": "san4 fa4"
+  },
+  {
+   "key": "散發",
+   "value": "san4 fa4"
+  },
+  {
+   "key": "背部",
+   "value": "bei4 bu4"
+  },
+  {
+   "key": "强行",
+   "value": "qiang2 xing2"
+  },
+  {
+   "key": "強行",
+   "value": "qiang2 xing2"
+  },
+  {
+   "key": "首长",
+   "value": "shou3 zhang3"
+  },
+  {
+   "key": "首長",
+   "value": "shou3 zhang3"
+  },
+  {
+   "key": "好转",
+   "value": "hao3 zhuan3"
+  },
+  {
+   "key": "好轉",
+   "value": "hao3 zhuan3"
+  },
+  {
+   "key": "厂长",
+   "value": "chang3 zhang3"
+  },
+  {
+   "key": "廠長",
+   "value": "chang3 zhang3"
+  },
+  {
+   "key": "司长",
+   "value": "si1 zhang3"
+  },
+  {
+   "key": "司長",
+   "value": "si1 zhang3"
+  },
+  {
+   "key": "四川省",
+   "value": "si4 chuan1 sheng3"
+  },
+  {
+   "key": "复兴",
+   "value": "fu4 xing1"
+  },
+  {
+   "key": "復興",
+   "value": "fu4 xing1"
+  },
+  {
+   "key": "长子",
+   "value": "zhang3 zi3"
+  },
+  {
+   "key": "長子",
+   "value": "zhang3 zi3"
+  },
+  {
+   "key": "站长",
+   "value": "zhan4 zhang3"
+  },
+  {
+   "key": "站長",
+   "value": "zhan4 zhang3"
+  },
+  {
+   "key": "差额选举",
+   "value": "cha1 e2 xuan3 ju3"
+  },
+  {
+   "key": "差額選舉",
+   "value": "cha1 e2 xuan3 ju3"
+  },
+  {
+   "key": "栏杆",
+   "value": "lan2 gan1"
+  },
+  {
+   "key": "欄杆",
+   "value": "lan2 gan1"
+  },
+  {
+   "key": "汇合",
+   "value": "hui4 he2"
+  },
+  {
+   "key": "匯合",
+   "value": "hui4 he2"
+  },
+  {
+   "key": "统率",
+   "value": "tong3 shuai4"
+  },
+  {
+   "key": "統率",
+   "value": "tong3 shuai4"
+  },
+  {
+   "key": "长春",
+   "value": "chang2 chun1"
+  },
+  {
+   "key": "長春",
+   "value": "chang2 chun1"
+  },
+  {
+   "key": "身为",
+   "value": "shen1 wei2"
+  },
+  {
+   "key": "身為",
+   "value": "shen1 wei2"
+  },
+  {
+   "key": "行程",
+   "value": "xing2 cheng2"
+  },
+  {
+   "key": "传达",
+   "value": "chuan2 da2"
+  },
+  {
+   "key": "傳達",
+   "value": "chuan2 da2"
+  },
+  {
+   "key": "转型",
+   "value": "zhuan3 xing2"
+  },
+  {
+   "key": "轉型",
+   "value": "zhuan3 xing2"
+  },
+  {
+   "key": "长久",
+   "value": "chang2 jiu3"
+  },
+  {
+   "key": "長久",
+   "value": "chang2 jiu3"
+  },
+  {
+   "key": "长期以来",
+   "value": "chang2 qi1 yi3 lai2"
+  },
+  {
+   "key": "長期以來",
+   "value": "chang2 qi1 yi3 lai2"
+  },
+  {
+   "key": "转为",
+   "value": "zhuan3 wei2"
+  },
+  {
+   "key": "轉為",
+   "value": "zhuan3 wei2"
+  },
+  {
+   "key": "差点",
+   "value": "cha4 dian3"
+  },
+  {
+   "key": "差點",
+   "value": "cha4 dian3"
+  },
+  {
+   "key": "启发",
+   "value": "qi3 fa1"
+  },
+  {
+   "key": "啟發",
+   "value": "qi3 fa1"
+  },
+  {
+   "key": "干活",
+   "value": "gan4 huo2"
+  },
+  {
+   "key": "幹活",
+   "value": "gan4 huo2"
+  },
+  {
+   "key": "恶化",
+   "value": "e4 hua4"
+  },
+  {
+   "key": "惡化",
+   "value": "e4 hua4"
+  },
+  {
+   "key": "水量",
+   "value": "shui3 liang4"
+  },
+  {
+   "key": "朝代",
+   "value": "chao2 dai4"
+  },
+  {
+   "key": "宋朝",
+   "value": "song4 chao2"
+  },
+  {
+   "key": "参赛",
+   "value": "can1 sai4"
+  },
+  {
+   "key": "參賽",
+   "value": "can1 sai4"
+  },
+  {
+   "key": "罪恶",
+   "value": "zui4 e4"
+  },
+  {
+   "key": "罪惡",
+   "value": "zui4 e4"
+  },
+  {
+   "key": "癌症",
+   "value": "ai2 zheng4"
+  },
+  {
+   "key": "驻扎",
+   "value": "zhu4 zha1"
+  },
+  {
+   "key": "駐紮",
+   "value": "zhu4 zha1"
+  },
+  {
+   "key": "背影",
+   "value": "bei4 ying3"
+  },
+  {
+   "key": "各种各样",
+   "value": "ge4 zhong3 ge4 yang4"
+  },
+  {
+   "key": "各種各樣",
+   "value": "ge4 zhong3 ge4 yang4"
+  },
+  {
+   "key": "行驶",
+   "value": "xing2 shi3"
+  },
+  {
+   "key": "行駛",
+   "value": "xing2 shi3"
+  },
+  {
+   "key": "重型",
+   "value": "zhong4 xing2"
+  },
+  {
+   "key": "兴衰",
+   "value": "xing1 shuai1"
+  },
+  {
+   "key": "興衰",
+   "value": "xing1 shuai1"
+  },
+  {
+   "key": "浙江省",
+   "value": "zhe4 jiang1 sheng3"
+  },
+  {
+   "key": "赞同",
+   "value": "zan4 tong2"
+  },
+  {
+   "key": "贊同",
+   "value": "zan4 tong2"
+  },
+  {
+   "key": "沦为",
+   "value": "lun2 wei2"
+  },
+  {
+   "key": "淪為",
+   "value": "lun2 wei2"
+  },
+  {
+   "key": "参见",
+   "value": "can1 jian4"
+  },
+  {
+   "key": "參見",
+   "value": "can1 jian4"
+  },
+  {
+   "key": "山东省",
+   "value": "shan1 dong1 sheng3"
+  },
+  {
+   "key": "山東省",
+   "value": "shan1 dong1 sheng3"
+  },
+  {
+   "key": "本省",
+   "value": "ben3 sheng3"
+  },
+  {
+   "key": "调解",
+   "value": "tiao2 jie3"
+  },
+  {
+   "key": "調解",
+   "value": "tiao2 jie3"
+  },
+  {
+   "key": "郑重",
+   "value": "zheng4 zhong4"
+  },
+  {
+   "key": "鄭重",
+   "value": "zheng4 zhong4"
+  },
+  {
+   "key": "播种",
+   "value": "bo1 zhong3"
+  },
+  {
+   "key": "播種",
+   "value": "bo1 zhong3"
+  },
+  {
+   "key": "认同",
+   "value": "ren4 tong2"
+  },
+  {
+   "key": "認同",
+   "value": "ren4 tong2"
+  },
+  {
+   "key": "行星",
+   "value": "xing2 xing1"
+  },
+  {
+   "key": "行礼",
+   "value": "xing2 li3"
+  },
+  {
+   "key": "行禮",
+   "value": "xing2 li3"
+  },
+  {
+   "key": "行径",
+   "value": "xing2 jing4"
+  },
+  {
+   "key": "行徑",
+   "value": "xing2 jing4"
+  },
+  {
+   "key": "恶心",
+   "value": "e3 xin1"
+  },
+  {
+   "key": "噁心",
+   "value": "e3 xin1"
+  },
+  {
+   "key": "节省",
+   "value": "jie2 sheng3"
+  },
+  {
+   "key": "節省",
+   "value": "jie2 sheng3"
+  },
+  {
+   "key": "行列",
+   "value": "hang2 lie4"
+  },
+  {
+   "key": "运转",
+   "value": "yun4 zhuan4"
+  },
+  {
+   "key": "運轉",
+   "value": "yun4 zhuan4"
+  },
+  {
+   "key": "朝政",
+   "value": "chao2 zheng4"
+  },
+  {
+   "key": "兄长",
+   "value": "xiong1 zhang3"
+  },
+  {
+   "key": "兄長",
+   "value": "xiong1 zhang3"
+  },
+  {
+   "key": "行军",
+   "value": "xing2 jun1"
+  },
+  {
+   "key": "行軍",
+   "value": "xing2 jun1"
+  },
+  {
+   "key": "中兴",
+   "value": "zhong1 xing1"
+  },
+  {
+   "key": "中興",
+   "value": "zhong1 xing1"
+  },
+  {
+   "key": "荷叶",
+   "value": "he2 ye4"
+  },
+  {
+   "key": "荷葉",
+   "value": "he2 ye4"
+  },
+  {
+   "key": "营长",
+   "value": "ying2 zhang3"
+  },
+  {
+   "key": "營長",
+   "value": "ying2 zhang3"
+  },
+  {
+   "key": "长治久安",
+   "value": "chang2 zhi4 jiu3 an1"
+  },
+  {
+   "key": "長治久安",
+   "value": "chang2 zhi4 jiu3 an1"
+  },
+  {
+   "key": "视觉",
+   "value": "shi4 jue2"
+  },
+  {
+   "key": "視覺",
+   "value": "shi4 jue2"
+  },
+  {
+   "key": "重用",
+   "value": "zhong4 yong4"
+  },
+  {
+   "key": "传送",
+   "value": "chuan2 song4"
+  },
+  {
+   "key": "傳送",
+   "value": "chuan2 song4"
+  },
+  {
+   "key": "察觉",
+   "value": "cha2 jue2"
+  },
+  {
+   "key": "察覺",
+   "value": "cha2 jue2"
+  },
+  {
+   "key": "同类",
+   "value": "tong2 lei4"
+  },
+  {
+   "key": "同類",
+   "value": "tong2 lei4"
+  },
+  {
+   "key": "重镇",
+   "value": "zhong4 zhen4"
+  },
+  {
+   "key": "重鎮",
+   "value": "zhong4 zhen4"
+  },
+  {
+   "key": "重阳",
+   "value": "chong2 yang2"
+  },
+  {
+   "key": "重陽",
+   "value": "chong2 yang2"
+  },
+  {
+   "key": "江西省",
+   "value": "jiang1 xi1 sheng3"
+  },
+  {
+   "key": "不知不觉",
+   "value": "bu4 zhi1 bu4 jue2"
+  },
+  {
+   "key": "不知不覺",
+   "value": "bu4 zhi1 bu4 jue2"
+  },
+  {
+   "key": "双重",
+   "value": "shuang1 chong2"
+  },
+  {
+   "key": "雙重",
+   "value": "shuang1 chong2"
+  },
+  {
+   "key": "波长",
+   "value": "bo1 chang2"
+  },
+  {
+   "key": "波長",
+   "value": "bo1 chang2"
+  },
+  {
+   "key": "振兴",
+   "value": "zhen4 xing1"
+  },
+  {
+   "key": "振興",
+   "value": "zhen4 xing1"
+  },
+  {
+   "key": "发抖",
+   "value": "fa1 dou3"
+  },
+  {
+   "key": "發抖",
+   "value": "fa1 dou3"
+  },
+  {
+   "key": "钻进",
+   "value": "zuan1 jin4"
+  },
+  {
+   "key": "鑽進",
+   "value": "zuan1 jin4"
+  },
+  {
+   "key": "乐队",
+   "value": "yue4 dui4"
+  },
+  {
+   "key": "樂隊",
+   "value": "yue4 dui4"
+  },
+  {
+   "key": "体长",
+   "value": "ti3 chang2"
+  },
+  {
+   "key": "體長",
+   "value": "ti3 chang2"
+  },
+  {
+   "key": "假装",
+   "value": "jia3 zhuang1"
+  },
+  {
+   "key": "假裝",
+   "value": "jia3 zhuang1"
+  },
+  {
+   "key": "步行",
+   "value": "bu4 xing2"
+  },
+  {
+   "key": "系数",
+   "value": "xi4 shu4"
+  },
+  {
+   "key": "係數",
+   "value": "xi4 shu4"
+  },
+  {
+   "key": "降落",
+   "value": "jiang4 luo4"
+  },
+  {
+   "key": "假使",
+   "value": "jia3 shi3"
+  },
+  {
+   "key": "别名",
+   "value": "bie2 ming2"
+  },
+  {
+   "key": "別名",
+   "value": "bie2 ming2"
+  },
+  {
+   "key": "扭转",
+   "value": "niu3 zhuan3"
+  },
+  {
+   "key": "扭轉",
+   "value": "niu3 zhuan3"
+  },
+  {
+   "key": "调和",
+   "value": "tiao2 he2"
+  },
+  {
+   "key": "調和",
+   "value": "tiao2 he2"
+  },
+  {
+   "key": "朝鲜族",
+   "value": "chao2 xian3 zu2"
+  },
+  {
+   "key": "朝鮮族",
+   "value": "chao2 xian3 zu2"
+  },
+  {
+   "key": "乐于",
+   "value": "le4 yu2"
+  },
+  {
+   "key": "樂於",
+   "value": "le4 yu2"
+  },
+  {
+   "key": "绍兴",
+   "value": "shao4 xing1"
+  },
+  {
+   "key": "紹興",
+   "value": "shao4 xing1"
+  },
+  {
+   "key": "数年",
+   "value": "shu4 nian2"
+  },
+  {
+   "key": "數年",
+   "value": "shu4 nian2"
+  },
+  {
+   "key": "降价",
+   "value": "jiang4 jia4"
+  },
+  {
+   "key": "降價",
+   "value": "jiang4 jia4"
+  },
+  {
+   "key": "台湾省",
+   "value": "tai2 wan1 sheng3"
+  },
+  {
+   "key": "臺灣省",
+   "value": "tai2 wan1 sheng3"
+  },
+  {
+   "key": "排长",
+   "value": "pai2 zhang3"
+  },
+  {
+   "key": "排長",
+   "value": "pai2 zhang3"
+  },
+  {
+   "key": "假期",
+   "value": "jia4 qi1"
+  },
+  {
+   "key": "分量",
+   "value": "fen4 liang4"
+  },
+  {
+   "key": "合计",
+   "value": "he2 ji4"
+  },
+  {
+   "key": "合計",
+   "value": "he2 ji4"
+  },
+  {
+   "key": "重任",
+   "value": "zhong4 ren4"
+  },
+  {
+   "key": "数据库",
+   "value": "shu4 ju4 ku4"
+  },
+  {
+   "key": "數據庫",
+   "value": "shu4 ju4 ku4"
+  },
+  {
+   "key": "仅供参考",
+   "value": "jin3 gong1 can1 kao3"
+  },
+  {
+   "key": "僅供參考",
+   "value": "jin3 gong1 can1 kao3"
+  },
+  {
+   "key": "查处",
+   "value": "cha2 chu3"
+  },
+  {
+   "key": "查處",
+   "value": "cha2 chu3"
+  },
+  {
+   "key": "量子",
+   "value": "liang4 zi3"
+  },
+  {
+   "key": "空调",
+   "value": "kong1 tiao2"
+  },
+  {
+   "key": "空調",
+   "value": "kong1 tiao2"
+  },
+  {
+   "key": "愈合",
+   "value": "yu4 he2"
+  },
+  {
+   "key": "癒合",
+   "value": "yu4 he2"
+  },
+  {
+   "key": "两行",
+   "value": "liang3 xing2"
+  },
+  {
+   "key": "兩行",
+   "value": "liang3 xing2"
+  },
+  {
+   "key": "庄重",
+   "value": "zhuang1 zhong4"
+  },
+  {
+   "key": "莊重",
+   "value": "zhuang1 zhong4"
+  },
+  {
+   "key": "调研",
+   "value": "diao4 yan2"
+  },
+  {
+   "key": "調研",
+   "value": "diao4 yan2"
+  },
+  {
+   "key": "省城",
+   "value": "sheng3 cheng2"
+  },
+  {
+   "key": "觉醒",
+   "value": "jue2 xing3"
+  },
+  {
+   "key": "覺醒",
+   "value": "jue2 xing3"
+  },
+  {
+   "key": "慎重",
+   "value": "shen4 zhong4"
+  },
+  {
+   "key": "知觉",
+   "value": "zhi1 jue2"
+  },
+  {
+   "key": "知覺",
+   "value": "zhi1 jue2"
+  },
+  {
+   "key": "重申",
+   "value": "chong2 shen1"
+  },
+  {
+   "key": "矿藏",
+   "value": "kuang4 cang2"
+  },
+  {
+   "key": "礦藏",
+   "value": "kuang4 cang2"
+  },
+  {
+   "key": "转念",
+   "value": "zhuan3 nian4"
+  },
+  {
+   "key": "轉念",
+   "value": "zhuan3 nian4"
+  },
+  {
+   "key": "恶人",
+   "value": "e4 ren2"
+  },
+  {
+   "key": "惡人",
+   "value": "e4 ren2"
+  },
+  {
+   "key": "数值",
+   "value": "shu4 zhi2"
+  },
+  {
+   "key": "數值",
+   "value": "shu4 zhi2"
+  },
+  {
+   "key": "我行",
+   "value": "wo3 xing2"
+  },
+  {
+   "key": "转运",
+   "value": "zhuan3 yun4"
+  },
+  {
+   "key": "轉運",
+   "value": "zhuan3 yun4"
+  },
+  {
+   "key": "概率",
+   "value": "gai4 lv4"
+  },
+  {
+   "key": "综合治理",
+   "value": "zong1 he2 zhi4 li3"
+  },
+  {
+   "key": "綜合治理",
+   "value": "zong1 he2 zhi4 li3"
+  },
+  {
+   "key": "重力",
+   "value": "zhong4 li4"
+  },
+  {
+   "key": "外交部长",
+   "value": "wai4 jiao1 bu4 zhang3"
+  },
+  {
+   "key": "外交部長",
+   "value": "wai4 jiao1 bu4 zhang3"
+  },
+  {
+   "key": "数万",
+   "value": "shu4 wan4"
+  },
+  {
+   "key": "數萬",
+   "value": "shu4 wan4"
+  },
+  {
+   "key": "肝脏",
+   "value": "gan1 zang4"
+  },
+  {
+   "key": "肝臟",
+   "value": "gan1 zang4"
+  },
+  {
+   "key": "蛋壳",
+   "value": "dan4 ke2"
+  },
+  {
+   "key": "蛋殼",
+   "value": "dan4 ke2"
+  },
+  {
+   "key": "黑龙江省",
+   "value": "hei1 long2 jiang1 sheng3"
+  },
+  {
+   "key": "黑龍江省",
+   "value": "hei1 long2 jiang1 sheng3"
+  },
+  {
+   "key": "发送",
+   "value": "fa1 song4"
+  },
+  {
+   "key": "發送",
+   "value": "fa1 song4"
+  },
+  {
+   "key": "社长",
+   "value": "she4 zhang3"
+  },
+  {
+   "key": "社長",
+   "value": "she4 zhang3"
+  },
+  {
+   "key": "归还",
+   "value": "gui1 huan2"
+  },
+  {
+   "key": "歸還",
+   "value": "gui1 huan2"
+  },
+  {
+   "key": "奉行",
+   "value": "feng4 xing2"
+  },
+  {
+   "key": "长江三峡",
+   "value": "chang2 jiang1 san1 xia2"
+  },
+  {
+   "key": "長江三峽",
+   "value": "chang2 jiang1 san1 xia2"
+  },
+  {
+   "key": "回旋",
+   "value": "hui2 xuan2"
+  },
+  {
+   "key": "迴旋",
+   "value": "hui2 xuan2"
+  },
+  {
+   "key": "罪行",
+   "value": "zui4 xing2"
+  },
+  {
+   "key": "批量",
+   "value": "pi1 liang4"
+  },
+  {
+   "key": "参赞",
+   "value": "can1 zan4"
+  },
+  {
+   "key": "參贊",
+   "value": "can1 zan4"
+  },
+  {
+   "key": "甚为",
+   "value": "shen4 wei2"
+  },
+  {
+   "key": "甚為",
+   "value": "shen4 wei2"
+  },
+  {
+   "key": "背面",
+   "value": "bei4 mian4"
+  },
+  {
+   "key": "聚合",
+   "value": "ju4 he2"
+  },
+  {
+   "key": "专著",
+   "value": "zhuan1 zhu4"
+  },
+  {
+   "key": "專著",
+   "value": "zhuan1 zhu4"
+  },
+  {
+   "key": "发信",
+   "value": "fa1 xin4"
+  },
+  {
+   "key": "發信",
+   "value": "fa1 xin4"
+  },
+  {
+   "key": "失调",
+   "value": "shi1 tiao2"
+  },
+  {
+   "key": "失調",
+   "value": "shi1 tiao2"
+  },
+  {
+   "key": "排水量",
+   "value": "pai2 shui3 liang4"
+  },
+  {
+   "key": "看重",
+   "value": "kan4 zhong4"
+  },
+  {
+   "key": "分数线",
+   "value": "fen1 shu4 xian4"
+  },
+  {
+   "key": "分數線",
+   "value": "fen1 shu4 xian4"
+  },
+  {
+   "key": "转而",
+   "value": "zhuan3 er2"
+  },
+  {
+   "key": "轉而",
+   "value": "zhuan3 er2"
+  },
+  {
+   "key": "厌恶",
+   "value": "yan4 wu4"
+  },
+  {
+   "key": "厭惡",
+   "value": "yan4 wu4"
+  },
+  {
+   "key": "繁重",
+   "value": "fan2 zhong4"
+  },
+  {
+   "key": "为准",
+   "value": "wei2 zhun3"
+  },
+  {
+   "key": "為準",
+   "value": "wei2 zhun3"
+  },
+  {
+   "key": "同伴",
+   "value": "tong2 ban4"
+  },
+  {
+   "key": "鼓乐",
+   "value": "gu3 yue4"
+  },
+  {
+   "key": "鼓樂",
+   "value": "gu3 yue4"
+  },
+  {
+   "key": "树干",
+   "value": "shu4 gan4"
+  },
+  {
+   "key": "樹幹",
+   "value": "shu4 gan4"
+  },
+  {
+   "key": "整数",
+   "value": "zheng3 shu4"
+  },
+  {
+   "key": "整數",
+   "value": "zheng3 shu4"
+  },
+  {
+   "key": "别墅",
+   "value": "bie2 shu4"
+  },
+  {
+   "key": "別墅",
+   "value": "bie2 shu4"
+  },
+  {
+   "key": "纤维素",
+   "value": "xian1 wei2 su4"
+  },
+  {
+   "key": "纖維素",
+   "value": "xian1 wei2 su4"
+  },
+  {
+   "key": "大同",
+   "value": "da4 tong2"
+  },
+  {
+   "key": "合力",
+   "value": "he2 li4"
+  },
+  {
+   "key": "空降",
+   "value": "kong1 jiang4"
+  },
+  {
+   "key": "非同小可",
+   "value": "fei1 tong2 xiao3 ke3"
+  },
+  {
+   "key": "国共合作",
+   "value": "guo2 gong4 he2 zuo4"
+  },
+  {
+   "key": "國共合作",
+   "value": "guo2 gong4 he2 zuo4"
+  },
+  {
+   "key": "纤维板",
+   "value": "xian1 wei2 ban3"
+  },
+  {
+   "key": "纖維板",
+   "value": "xian1 wei2 ban3"
+  },
+  {
+   "key": "班长",
+   "value": "ban1 zhang3"
+  },
+  {
+   "key": "班長",
+   "value": "ban1 zhang3"
+  },
+  {
+   "key": "自发",
+   "value": "zi4 fa1"
+  },
+  {
+   "key": "自發",
+   "value": "zi4 fa1"
+  },
+  {
+   "key": "参照",
+   "value": "can1 zhao4"
+  },
+  {
+   "key": "參照",
+   "value": "can1 zhao4"
+  },
+  {
+   "key": "螺旋",
+   "value": "luo2 xuan2"
+  },
+  {
+   "key": "海南省",
+   "value": "hai3 nan2 sheng3"
+  },
+  {
+   "key": "钦差",
+   "value": "qin1 chai1"
+  },
+  {
+   "key": "欽差",
+   "value": "qin1 chai1"
+  },
+  {
+   "key": "为数",
+   "value": "wei2 shu4"
+  },
+  {
+   "key": "為數",
+   "value": "wei2 shu4"
+  },
+  {
+   "key": "传世",
+   "value": "chuan2 shi4"
+  },
+  {
+   "key": "傳世",
+   "value": "chuan2 shi4"
+  },
+  {
+   "key": "辽宁省",
+   "value": "liao2 ning2 sheng3"
+  },
+  {
+   "key": "遼寧省",
+   "value": "liao2 ning2 sheng3"
+  },
+  {
+   "key": "陪同",
+   "value": "pei2 tong2"
+  },
+  {
+   "key": "常数",
+   "value": "chang2 shu4"
+  },
+  {
+   "key": "常數",
+   "value": "chang2 shu4"
+  },
+  {
+   "key": "惨重",
+   "value": "can3 zhong4"
+  },
+  {
+   "key": "慘重",
+   "value": "can3 zhong4"
+  },
+  {
+   "key": "一发",
+   "value": "yi1 fa1"
+  },
+  {
+   "key": "一發",
+   "value": "yi1 fa1"
+  },
+  {
+   "key": "调剂",
+   "value": "tiao2 ji4"
+  },
+  {
+   "key": "調劑",
+   "value": "tiao2 ji4"
+  },
+  {
+   "key": "重心",
+   "value": "zhong4 xin1"
+  },
+  {
+   "key": "著述",
+   "value": "zhu4 shu4"
+  },
+  {
+   "key": "长叹",
+   "value": "chang2 tan4"
+  },
+  {
+   "key": "長嘆",
+   "value": "chang2 tan4"
+  },
+  {
+   "key": "长河",
+   "value": "chang2 he2"
+  },
+  {
+   "key": "長河",
+   "value": "chang2 he2"
+  },
+  {
+   "key": "利息率",
+   "value": "li4 xi1 lv4"
+  },
+  {
+   "key": "背叛",
+   "value": "bei4 pan4"
+  },
+  {
+   "key": "降临",
+   "value": "jiang4 lin2"
+  },
+  {
+   "key": "降臨",
+   "value": "jiang4 lin2"
+  },
+  {
+   "key": "耕种",
+   "value": "geng1 zhong4"
+  },
+  {
+   "key": "耕種",
+   "value": "geng1 zhong4"
+  },
+  {
+   "key": "偏重",
+   "value": "pian1 zhong4"
+  },
+  {
+   "key": "有所不同",
+   "value": "you3 suo3 bu4 tong2"
+  },
+  {
+   "key": "传染病",
+   "value": "chuan2 ran3 bing4"
+  },
+  {
+   "key": "傳染病",
+   "value": "chuan2 ran3 bing4"
+  },
+  {
+   "key": "传令",
+   "value": "chuan2 ling4"
+  },
+  {
+   "key": "傳令",
+   "value": "chuan2 ling4"
+  },
+  {
+   "key": "山西省",
+   "value": "shan1 xi1 sheng3"
+  },
+  {
+   "key": "计量",
+   "value": "ji4 liang4"
+  },
+  {
+   "key": "計量",
+   "value": "ji4 liang4"
+  },
+  {
+   "key": "干干净净",
+   "value": "gan1 gan1 jing4 jing4"
+  },
+  {
+   "key": "乾乾淨淨",
+   "value": "gan1 gan1 jing4 jing4"
+  },
+  {
+   "key": "蕴藏量",
+   "value": "yun4 cang2 liang4"
+  },
+  {
+   "key": "蘊藏量",
+   "value": "yun4 cang2 liang4"
+  },
+  {
+   "key": "村长",
+   "value": "cun1 zhang3"
+  },
+  {
+   "key": "村長",
+   "value": "cun1 zhang3"
+  },
+  {
+   "key": "同工同酬",
+   "value": "tong2 gong1 tong2 chou2"
+  },
+  {
+   "key": "心脏病",
+   "value": "xin1 zang4 bing4"
+  },
+  {
+   "key": "心臟病",
+   "value": "xin1 zang4 bing4"
+  },
+  {
+   "key": "连长",
+   "value": "lian2 zhang3"
+  },
+  {
+   "key": "連長",
+   "value": "lian2 zhang3"
+  },
+  {
+   "key": "福建省",
+   "value": "fu2 jian4 sheng3"
+  },
+  {
+   "key": "转发",
+   "value": "zhuan3 fa1"
+  },
+  {
+   "key": "轉發",
+   "value": "zhuan3 fa1"
+  },
+  {
+   "key": "调制",
+   "value": "tiao2 zhi4"
+  },
+  {
+   "key": "調製",
+   "value": "tiao2 zhi4"
+  },
+  {
+   "key": "截然不同",
+   "value": "jie2 ran2 bu4 tong2"
+  },
+  {
+   "key": "朝天椒",
+   "value": "chao2 tian1 jiao1"
+  },
+  {
+   "key": "死亡率",
+   "value": "si3 wang2 lv4"
+  },
+  {
+   "key": "贮藏",
+   "value": "zhu4 cang2"
+  },
+  {
+   "key": "貯藏",
+   "value": "zhu4 cang2"
+  },
+  {
+   "key": "周长",
+   "value": "zhou1 chang2"
+  },
+  {
+   "key": "周長",
+   "value": "zhou1 chang2"
+  },
+  {
+   "key": "烹调",
+   "value": "peng1 tiao2"
+  },
+  {
+   "key": "烹調",
+   "value": "peng1 tiao2"
+  },
+  {
+   "key": "物种",
+   "value": "wu4 zhong3"
+  },
+  {
+   "key": "物種",
+   "value": "wu4 zhong3"
+  },
+  {
+   "key": "温差",
+   "value": "wen1 cha4"
+  },
+  {
+   "key": "溫差",
+   "value": "wen1 cha4"
+  },
+  {
+   "key": "转折",
+   "value": "zhuan3 zhe2"
+  },
+  {
+   "key": "轉折",
+   "value": "zhuan3 zhe2"
+  },
+  {
+   "key": "代数",
+   "value": "dai4 shu4"
+  },
+  {
+   "key": "代數",
+   "value": "dai4 shu4"
+  },
+  {
+   "key": "吞吐量",
+   "value": "tun1 tu3 liang4"
+  },
+  {
+   "key": "传闻",
+   "value": "chuan2 wen2"
+  },
+  {
+   "key": "傳聞",
+   "value": "chuan2 wen2"
+  },
+  {
+   "key": "云南省",
+   "value": "yun2 nan2 sheng3"
+  },
+  {
+   "key": "雲南省",
+   "value": "yun2 nan2 sheng3"
+  },
+  {
+   "key": "剂量",
+   "value": "ji4 liang4"
+  },
+  {
+   "key": "劑量",
+   "value": "ji4 liang4"
+  },
+  {
+   "key": "敬重",
+   "value": "jing4 zhong4"
+  },
+  {
+   "key": "参战",
+   "value": "can1 zhan4"
+  },
+  {
+   "key": "參戰",
+   "value": "can1 zhan4"
+  },
+  {
+   "key": "盘旋",
+   "value": "pan2 xuan2"
+  },
+  {
+   "key": "盤旋",
+   "value": "pan2 xuan2"
+  },
+  {
+   "key": "行进",
+   "value": "xing2 jin4"
+  },
+  {
+   "key": "行進",
+   "value": "xing2 jin4"
+  },
+  {
+   "key": "道长",
+   "value": "dao4 zhang3"
+  },
+  {
+   "key": "道長",
+   "value": "dao4 zhang3"
+  },
+  {
+   "key": "蒸发",
+   "value": "zheng1 fa1"
+  },
+  {
+   "key": "蒸發",
+   "value": "zheng1 fa1"
+  },
+  {
+   "key": "进发",
+   "value": "jin4 fa1"
+  },
+  {
+   "key": "進發",
+   "value": "jin4 fa1"
+  },
+  {
+   "key": "乐趣",
+   "value": "le4 qu4"
+  },
+  {
+   "key": "樂趣",
+   "value": "le4 qu4"
+  },
+  {
+   "key": "传给",
+   "value": "chuan2 gei3"
+  },
+  {
+   "key": "傳給",
+   "value": "chuan2 gei3"
+  },
+  {
+   "key": "比率",
+   "value": "bi3 lv4"
+  },
+  {
+   "key": "炎症",
+   "value": "yan2 zheng4"
+  },
+  {
+   "key": "为重",
+   "value": "wei2 zhong4"
+  },
+  {
+   "key": "為重",
+   "value": "wei2 zhong4"
+  },
+  {
+   "key": "传感器",
+   "value": "chuan2 gan3 qi4"
+  },
+  {
+   "key": "傳感器",
+   "value": "chuan2 gan3 qi4"
+  },
+  {
+   "key": "长假",
+   "value": "chang2 jia4"
+  },
+  {
+   "key": "長假",
+   "value": "chang2 jia4"
+  },
+  {
+   "key": "为害",
+   "value": "wei2 hai4"
+  },
+  {
+   "key": "為害",
+   "value": "wei2 hai4"
+  },
+  {
+   "key": "细长",
+   "value": "xi4 chang2"
+  },
+  {
+   "key": "細長",
+   "value": "xi4 chang2"
+  },
+  {
+   "key": "发给",
+   "value": "fa1 gei3"
+  },
+  {
+   "key": "發給",
+   "value": "fa1 gei3"
+  },
+  {
+   "key": "偿还",
+   "value": "chang2 huan2"
+  },
+  {
+   "key": "償還",
+   "value": "chang2 huan2"
+  },
+  {
+   "key": "特长",
+   "value": "te4 chang2"
+  },
+  {
+   "key": "特長",
+   "value": "te4 chang2"
+  },
+  {
+   "key": "长袍",
+   "value": "chang2 pao2"
+  },
+  {
+   "key": "長袍",
+   "value": "chang2 pao2"
+  },
+  {
+   "key": "数百",
+   "value": "shu4 bai3"
+  },
+  {
+   "key": "數百",
+   "value": "shu4 bai3"
+  },
+  {
+   "key": "至关重要",
+   "value": "zhi4 guan1 zhong4 yao4"
+  },
+  {
+   "key": "至關重要",
+   "value": "zhi4 guan1 zhong4 yao4"
+  },
+  {
+   "key": "同治",
+   "value": "tong2 zhi4"
+  },
+  {
+   "key": "特种部队",
+   "value": "te4 zhong3 bu4 dui4"
+  },
+  {
+   "key": "特種部隊",
+   "value": "te4 zhong3 bu4 dui4"
+  },
+  {
+   "key": "荷花",
+   "value": "he2 hua1"
+  },
+  {
+   "key": "险恶",
+   "value": "xian3 e4"
+  },
+  {
+   "key": "險惡",
+   "value": "xian3 e4"
+  },
+  {
+   "key": "传动",
+   "value": "chuan2 dong4"
+  },
+  {
+   "key": "傳動",
+   "value": "chuan2 dong4"
+  },
+  {
+   "key": "各别",
+   "value": "ge4 bie2"
+  },
+  {
+   "key": "各別",
+   "value": "ge4 bie2"
+  },
+  {
+   "key": "载体",
+   "value": "zai4 ti3"
+  },
+  {
+   "key": "載體",
+   "value": "zai4 ti3"
+  },
+  {
+   "key": "查出",
+   "value": "cha2 chu1"
+  },
+  {
+   "key": "长短",
+   "value": "chang2 duan3"
+  },
+  {
+   "key": "長短",
+   "value": "chang2 duan3"
+  },
+  {
+   "key": "下调",
+   "value": "xia4 tiao2"
+  },
+  {
+   "key": "下調",
+   "value": "xia4 tiao2"
+  },
+  {
+   "key": "理事长",
+   "value": "li3 shi4 zhang3"
+  },
+  {
+   "key": "理事長",
+   "value": "li3 shi4 zhang3"
+  },
+  {
+   "key": "马背",
+   "value": "ma3 bei4"
+  },
+  {
+   "key": "馬背",
+   "value": "ma3 bei4"
+  },
+  {
+   "key": "不合理",
+   "value": "bu4 he2 li3"
+  },
+  {
+   "key": "人行道",
+   "value": "ren2 xing2 dao4"
+  },
+  {
+   "key": "扎实",
+   "value": "zha1 shi2"
+  },
+  {
+   "key": "紮實",
+   "value": "zha1 shi2"
+  },
+  {
+   "key": "联合政府",
+   "value": "lian2 he2 zheng4 fu3"
+  },
+  {
+   "key": "聯合政府",
+   "value": "lian2 he2 zheng4 fu3"
+  },
+  {
+   "key": "电荷",
+   "value": "dian4 he4"
+  },
+  {
+   "key": "電荷",
+   "value": "dian4 he4"
+  },
+  {
+   "key": "折合",
+   "value": "zhe2 he2"
+  },
+  {
+   "key": "摺合",
+   "value": "zhe2 he2"
+  },
+  {
+   "key": "轻重",
+   "value": "qing1 zhong4"
+  },
+  {
+   "key": "輕重",
+   "value": "qing1 zhong4"
+  },
+  {
+   "key": "音乐会",
+   "value": "yin1 yue4 hui4"
+  },
+  {
+   "key": "音樂會",
+   "value": "yin1 yue4 hui4"
+  },
+  {
+   "key": "升降",
+   "value": "sheng1 jiang4"
+  },
+  {
+   "key": "恶性",
+   "value": "e4 xing4"
+  },
+  {
+   "key": "惡性",
+   "value": "e4 xing4"
+  },
+  {
+   "key": "音乐学院",
+   "value": "yin1 yue4 xue2 yuan4"
+  },
+  {
+   "key": "音樂學院",
+   "value": "yin1 yue4 xue2 yuan4"
+  },
+  {
+   "key": "为生",
+   "value": "wei2 sheng1"
+  },
+  {
+   "key": "為生",
+   "value": "wei2 sheng1"
+  },
+  {
+   "key": "前行",
+   "value": "qian2 xing2"
+  },
+  {
+   "key": "乐意",
+   "value": "le4 yi4"
+  },
+  {
+   "key": "樂意",
+   "value": "le4 yi4"
+  },
+  {
+   "key": "钻石",
+   "value": "zuan4 shi2"
+  },
+  {
+   "key": "鑽石",
+   "value": "zuan4 shi2"
+  },
+  {
+   "key": "长途",
+   "value": "chang2 tu2"
+  },
+  {
+   "key": "長途",
+   "value": "chang2 tu2"
+  },
+  {
+   "key": "派别",
+   "value": "pai4 bie2"
+  },
+  {
+   "key": "派別",
+   "value": "pai4 bie2"
+  },
+  {
+   "key": "胡萝卜",
+   "value": "hu2 luo2 bo5"
+  },
+  {
+   "key": "胡蘿蔔",
+   "value": "hu2 luo2 bo5"
+  },
+  {
+   "key": "传真",
+   "value": "chuan2 zhen1"
+  },
+  {
+   "key": "傳真",
+   "value": "chuan2 zhen1"
+  },
+  {
+   "key": "同级",
+   "value": "tong2 ji2"
+  },
+  {
+   "key": "同級",
+   "value": "tong2 ji2"
+  },
+  {
+   "key": "觉悟",
+   "value": "jue2 wu4"
+  },
+  {
+   "key": "覺悟",
+   "value": "jue2 wu4"
+  },
+  {
+   "key": "化纤",
+   "value": "hua4 xian1"
+  },
+  {
+   "key": "化纖",
+   "value": "hua4 xian1"
+  },
+  {
+   "key": "另行",
+   "value": "ling4 xing2"
+  },
+  {
+   "key": "级差",
+   "value": "ji2 cha4"
+  },
+  {
+   "key": "級差",
+   "value": "ji2 cha4"
+  },
+  {
+   "key": "喧哗",
+   "value": "xuan1 hua2"
+  },
+  {
+   "key": "喧譁",
+   "value": "xuan1 hua2"
+  },
+  {
+   "key": "生产率",
+   "value": "sheng1 chan3 lv4"
+  },
+  {
+   "key": "生產率",
+   "value": "sheng1 chan3 lv4"
+  },
+  {
+   "key": "兴致",
+   "value": "xing4 zhi4"
+  },
+  {
+   "key": "興致",
+   "value": "xing4 zhi4"
+  },
+  {
+   "key": "鉴别",
+   "value": "jian4 bie2"
+  },
+  {
+   "key": "鑑別",
+   "value": "jian4 bie2"
+  },
+  {
+   "key": "发泄",
+   "value": "fa1 xie4"
+  },
+  {
+   "key": "發洩",
+   "value": "fa1 xie4"
+  },
+  {
+   "key": "土著",
+   "value": "tu3 zhu4"
+  },
+  {
+   "key": "省市",
+   "value": "sheng3 shi4"
+  },
+  {
+   "key": "重工业",
+   "value": "zhong4 gong1 ye4"
+  },
+  {
+   "key": "重工業",
+   "value": "zhong4 gong1 ye4"
+  },
+  {
+   "key": "发源",
+   "value": "fa1 yuan2"
+  },
+  {
+   "key": "發源",
+   "value": "fa1 yuan2"
+  },
+  {
+   "key": "暴行",
+   "value": "bao4 xing2"
+  },
+  {
+   "key": "杂种",
+   "value": "za2 zhong3"
+  },
+  {
+   "key": "雜種",
+   "value": "za2 zhong3"
+  },
+  {
+   "key": "内脏",
+   "value": "nei4 zang4"
+  },
+  {
+   "key": "內臟",
+   "value": "nei4 zang4"
+  },
+  {
+   "key": "分行",
+   "value": "fen1 hang2"
+  },
+  {
+   "key": "四种",
+   "value": "si4 zhong3"
+  },
+  {
+   "key": "四種",
+   "value": "si4 zhong3"
+  },
+  {
+   "key": "舰载",
+   "value": "jian4 zai4"
+  },
+  {
+   "key": "艦載",
+   "value": "jian4 zai4"
+  },
+  {
+   "key": "厚重",
+   "value": "hou4 zhong4"
+  },
+  {
+   "key": "合营",
+   "value": "he2 ying2"
+  },
+  {
+   "key": "合營",
+   "value": "he2 ying2"
+  },
+  {
+   "key": "干流",
+   "value": "gan4 liu2"
+  },
+  {
+   "key": "幹流",
+   "value": "gan4 liu2"
+  },
+  {
+   "key": "综合征",
+   "value": "zong1 he2 zheng1"
+  },
+  {
+   "key": "綜合徵",
+   "value": "zong1 he2 zheng1"
+  },
+  {
+   "key": "为此",
+   "value": "wei4 ci3"
+  },
+  {
+   "key": "為此",
+   "value": "wei4 ci3"
+  },
+  {
+   "key": "遗传学",
+   "value": "yi2 chuan2 xue2"
+  },
+  {
+   "key": "遺傳學",
+   "value": "yi2 chuan2 xue2"
+  },
+  {
+   "key": "同位素",
+   "value": "tong2 wei4 su4"
+  },
+  {
+   "key": "长廊",
+   "value": "chang2 lang2"
+  },
+  {
+   "key": "長廊",
+   "value": "chang2 lang2"
+  },
+  {
+   "key": "言行",
+   "value": "yan2 xing2"
+  },
+  {
+   "key": "载荷",
+   "value": "zai4 he4"
+  },
+  {
+   "key": "載荷",
+   "value": "zai4 he4"
+  },
+  {
+   "key": "为难",
+   "value": "wei2 nan2"
+  },
+  {
+   "key": "為難",
+   "value": "wei2 nan2"
+  },
+  {
+   "key": "揭发",
+   "value": "jie1 fa1"
+  },
+  {
+   "key": "揭發",
+   "value": "jie1 fa1"
+  },
+  {
+   "key": "一言不发",
+   "value": "yi1 yan2 bu4 fa1"
+  },
+  {
+   "key": "一言不發",
+   "value": "yi1 yan2 bu4 fa1"
+  },
+  {
+   "key": "传销",
+   "value": "chuan2 xiao1"
+  },
+  {
+   "key": "傳銷",
+   "value": "chuan2 xiao1"
+  },
+  {
+   "key": "几只",
+   "value": "ji3 zhi1"
+  },
+  {
+   "key": "幾隻",
+   "value": "ji3 zhi1"
+  },
+  {
+   "key": "吉林省",
+   "value": "ji2 lin2 sheng3"
+  },
+  {
+   "key": "干吗",
+   "value": "gan4 ma2"
+  },
+  {
+   "key": "幹嗎",
+   "value": "gan4 ma2"
+  },
+  {
+   "key": "旋律",
+   "value": "xuan2 lv4"
+  },
+  {
+   "key": "侧重",
+   "value": "ce4 zhong4"
+  },
+  {
+   "key": "側重",
+   "value": "ce4 zhong4"
+  },
+  {
+   "key": "旋风",
+   "value": "xuan4 feng1"
+  },
+  {
+   "key": "旋風",
+   "value": "xuan4 feng1"
+  },
+  {
+   "key": "白发",
+   "value": "bai2 fa4"
+  },
+  {
+   "key": "白髮",
+   "value": "bai2 fa4"
+  },
+  {
+   "key": "合一",
+   "value": "he2 yi1"
+  },
+  {
+   "key": "甘肃省",
+   "value": "gan1 su4 sheng3"
+  },
+  {
+   "key": "甘肅省",
+   "value": "gan1 su4 sheng3"
+  },
+  {
+   "key": "重兵",
+   "value": "zhong4 bing1"
+  },
+  {
+   "key": "六合",
+   "value": "liu4 he2"
+  },
+  {
+   "key": "曲调",
+   "value": "qu3 diao4"
+  },
+  {
+   "key": "曲調",
+   "value": "qu3 diao4"
+  },
+  {
+   "key": "行长",
+   "value": "hang2 zhang3"
+  },
+  {
+   "key": "行長",
+   "value": "hang2 zhang3"
+  },
+  {
+   "key": "速率",
+   "value": "su4 lv4"
+  },
+  {
+   "key": "载重",
+   "value": "zai4 zhong4"
+  },
+  {
+   "key": "載重",
+   "value": "zai4 zhong4"
+  },
+  {
+   "key": "出行",
+   "value": "chu1 xing2"
+  },
+  {
+   "key": "商朝",
+   "value": "shang1 chao2"
+  },
+  {
+   "key": "长辈",
+   "value": "zhang3 bei4"
+  },
+  {
+   "key": "長輩",
+   "value": "zhang3 bei4"
+  },
+  {
+   "key": "宜兴",
+   "value": "yi2 xing1"
+  },
+  {
+   "key": "宜興",
+   "value": "yi2 xing1"
+  },
+  {
+   "key": "青藏高原",
+   "value": "qing1 zang4 gao1 yuan2"
+  },
+  {
+   "key": "兴盛",
+   "value": "xing1 sheng4"
+  },
+  {
+   "key": "興盛",
+   "value": "xing1 sheng4"
+  },
+  {
+   "key": "与众不同",
+   "value": "yu3 zhong4 bu4 tong2"
+  },
+  {
+   "key": "與眾不同",
+   "value": "yu3 zhong4 bu4 tong2"
+  },
+  {
+   "key": "出差",
+   "value": "chu1 chai1"
+  },
+  {
+   "key": "查明",
+   "value": "cha2 ming2"
+  },
+  {
+   "key": "数月",
+   "value": "shu4 yue4"
+  },
+  {
+   "key": "數月",
+   "value": "shu4 yue4"
+  },
+  {
+   "key": "光纤",
+   "value": "guang1 xian1"
+  },
+  {
+   "key": "光纖",
+   "value": "guang1 xian1"
+  },
+  {
+   "key": "嘉兴",
+   "value": "jia1 xing1"
+  },
+  {
+   "key": "嘉興",
+   "value": "jia1 xing1"
+  },
+  {
+   "key": "厅长",
+   "value": "ting1 zhang3"
+  },
+  {
+   "key": "廳長",
+   "value": "ting1 zhang3"
+  },
+  {
+   "key": "合肥",
+   "value": "he2 fei2"
+  },
+  {
+   "key": "考查",
+   "value": "kao3 cha2"
+  },
+  {
+   "key": "误差",
+   "value": "wu4 cha1"
+  },
+  {
+   "key": "誤差",
+   "value": "wu4 cha1"
+  },
+  {
+   "key": "传记",
+   "value": "zhuan4 ji4"
+  },
+  {
+   "key": "傳記",
+   "value": "zhuan4 ji4"
+  },
+  {
+   "key": "文艺复兴",
+   "value": "wen2 yi4 fu4 xing1"
+  },
+  {
+   "key": "文藝復興",
+   "value": "wen2 yi4 fu4 xing1"
+  },
+  {
+   "key": "长虹",
+   "value": "chang2 hong2"
+  },
+  {
+   "key": "長虹",
+   "value": "chang2 hong2"
+  },
+  {
+   "key": "传呼",
+   "value": "chuan2 hu1"
+  },
+  {
+   "key": "傳呼",
+   "value": "chuan2 hu1"
+  },
+  {
+   "key": "愈发",
+   "value": "yu4 fa1"
+  },
+  {
+   "key": "愈發",
+   "value": "yu4 fa1"
+  },
+  {
+   "key": "出发点",
+   "value": "chu1 fa1 dian3"
+  },
+  {
+   "key": "出發點",
+   "value": "chu1 fa1 dian3"
+  },
+  {
+   "key": "周旋",
+   "value": "zhou1 xuan2"
+  },
+  {
+   "key": "干事",
+   "value": "gan4 shi4"
+  },
+  {
+   "key": "幹事",
+   "value": "gan4 shi4"
+  },
+  {
+   "key": "杆菌",
+   "value": "gan3 jun1"
+  },
+  {
+   "key": "桿菌",
+   "value": "gan3 jun1"
+  },
+  {
+   "key": "隋朝",
+   "value": "sui2 chao2"
+  },
+  {
+   "key": "侦查",
+   "value": "zhen1 cha2"
+  },
+  {
+   "key": "偵查",
+   "value": "zhen1 cha2"
+  },
+  {
+   "key": "批发",
+   "value": "pi1 fa1"
+  },
+  {
+   "key": "批發",
+   "value": "pi1 fa1"
+  },
+  {
+   "key": "觉察",
+   "value": "jue2 cha2"
+  },
+  {
+   "key": "覺察",
+   "value": "jue2 cha2"
+  },
+  {
+   "key": "定量",
+   "value": "ding4 liang4"
+  },
+  {
+   "key": "运载",
+   "value": "yun4 zai4"
+  },
+  {
+   "key": "運載",
+   "value": "yun4 zai4"
+  },
+  {
+   "key": "飞行器",
+   "value": "fei1 xing2 qi4"
+  },
+  {
+   "key": "飛行器",
+   "value": "fei1 xing2 qi4"
+  },
+  {
+   "key": "人行",
+   "value": "ren2 hang2"
+  },
+  {
+   "key": "诱发",
+   "value": "you4 fa1"
+  },
+  {
+   "key": "誘發",
+   "value": "you4 fa1"
+  },
+  {
+   "key": "酋长",
+   "value": "qiu2 zhang3"
+  },
+  {
+   "key": "酋長",
+   "value": "qiu2 zhang3"
+  },
+  {
+   "key": "央行",
+   "value": "yang1 hang2"
+  },
+  {
+   "key": "重返",
+   "value": "chong2 fan3"
+  },
+  {
+   "key": "长三角",
+   "value": "chang2 san1 jiao3"
+  },
+  {
+   "key": "長三角",
+   "value": "chang2 san1 jiao3"
+  },
+  {
+   "key": "发热",
+   "value": "fa1 re4"
+  },
+  {
+   "key": "發熱",
+   "value": "fa1 re4"
+  },
+  {
+   "key": "差额",
+   "value": "cha1 e2"
+  },
+  {
+   "key": "差額",
+   "value": "cha1 e2"
+  },
+  {
+   "key": "不约而同",
+   "value": "bu4 yue1 er2 tong2"
+  },
+  {
+   "key": "不約而同",
+   "value": "bu4 yue1 er2 tong2"
+  },
+  {
+   "key": "极少数",
+   "value": "ji2 shao3 shu4"
+  },
+  {
+   "key": "極少數",
+   "value": "ji2 shao3 shu4"
+  },
+  {
+   "key": "钻研",
+   "value": "zuan1 yan2"
+  },
+  {
+   "key": "鑽研",
+   "value": "zuan1 yan2"
+  },
+  {
+   "key": "长篇",
+   "value": "chang2 pian1"
+  },
+  {
+   "key": "長篇",
+   "value": "chang2 pian1"
+  },
+  {
+   "key": "背诵",
+   "value": "bei4 song4"
+  },
+  {
+   "key": "背誦",
+   "value": "bei4 song4"
+  },
+  {
+   "key": "重晶石",
+   "value": "zhong4 jing1 shi2"
+  },
+  {
+   "key": "销量",
+   "value": "xiao1 liang4"
+  },
+  {
+   "key": "銷量",
+   "value": "xiao1 liang4"
+  },
+  {
+   "key": "劳累",
+   "value": "lao2 lei4"
+  },
+  {
+   "key": "勞累",
+   "value": "lao2 lei4"
+  },
+  {
+   "key": "升学率",
+   "value": "sheng1 xue2 lv4"
+  },
+  {
+   "key": "升學率",
+   "value": "sheng1 xue2 lv4"
+  },
+  {
+   "key": "洋行",
+   "value": "yang2 hang2"
+  },
+  {
+   "key": "下发",
+   "value": "xia4 fa1"
+  },
+  {
+   "key": "下發",
+   "value": "xia4 fa1"
+  },
+  {
+   "key": "合作社",
+   "value": "he2 zuo4 she4"
+  },
+  {
+   "key": "喷发",
+   "value": "pen1 fa1"
+  },
+  {
+   "key": "噴發",
+   "value": "pen1 fa1"
+  },
+  {
+   "key": "机载",
+   "value": "ji1 zai4"
+  },
+  {
+   "key": "機載",
+   "value": "ji1 zai4"
+  },
+  {
+   "key": "兴办",
+   "value": "xing1 ban4"
+  },
+  {
+   "key": "興辦",
+   "value": "xing1 ban4"
+  },
+  {
+   "key": "调集",
+   "value": "diao4 ji2"
+  },
+  {
+   "key": "調集",
+   "value": "diao4 ji2"
+  },
+  {
+   "key": "开发商",
+   "value": "kai1 fa1 shang1"
+  },
+  {
+   "key": "開發商",
+   "value": "kai1 fa1 shang1"
+  },
+  {
+   "key": "脏腑",
+   "value": "zang4 fu3"
+  },
+  {
+   "key": "臟腑",
+   "value": "zang4 fu3"
+  },
+  {
+   "key": "议长",
+   "value": "yi4 zhang3"
+  },
+  {
+   "key": "議長",
+   "value": "yi4 zhang3"
+  },
+  {
+   "key": "进行曲",
+   "value": "jin4 xing2 qu3"
+  },
+  {
+   "key": "進行曲",
+   "value": "jin4 xing2 qu3"
+  },
+  {
+   "key": "基数",
+   "value": "ji1 shu4"
+  },
+  {
+   "key": "基數",
+   "value": "ji1 shu4"
+  },
+  {
+   "key": "肾脏",
+   "value": "shen4 zang4"
+  },
+  {
+   "key": "腎臟",
+   "value": "shen4 zang4"
+  },
+  {
+   "key": "辗转",
+   "value": "zhan3 zhuan3"
+  },
+  {
+   "key": "輾轉",
+   "value": "zhan3 zhuan3"
+  },
+  {
+   "key": "华为",
+   "value": "hua2 wei2"
+  },
+  {
+   "key": "華為",
+   "value": "hua2 wei2"
+  },
+  {
+   "key": "数字化",
+   "value": "shu4 zi4 hua4"
+  },
+  {
+   "key": "數字化",
+   "value": "shu4 zi4 hua4"
+  },
+  {
+   "key": "偏差",
+   "value": "pian1 cha1"
+  },
+  {
+   "key": "覆盖率",
+   "value": "fu4 gai4 lv4"
+  },
+  {
+   "key": "覆蓋率",
+   "value": "fu4 gai4 lv4"
+  },
+  {
+   "key": "试行",
+   "value": "shi4 xing2"
+  },
+  {
+   "key": "試行",
+   "value": "shi4 xing2"
+  },
+  {
+   "key": "声调",
+   "value": "sheng1 diao4"
+  },
+  {
+   "key": "聲調",
+   "value": "sheng1 diao4"
+  },
+  {
+   "key": "干系",
+   "value": "gan1 xi4"
+  },
+  {
+   "key": "干係",
+   "value": "gan1 xi4"
+  },
+  {
+   "key": "农行",
+   "value": "nong2 hang2"
+  },
+  {
+   "key": "農行",
+   "value": "nong2 hang2"
+  },
+  {
+   "key": "合称",
+   "value": "he2 cheng1"
+  },
+  {
+   "key": "合稱",
+   "value": "he2 cheng1"
+  },
+  {
+   "key": "假冒",
+   "value": "jia3 mao4"
+  },
+  {
+   "key": "适量",
+   "value": "shi4 liang4"
+  },
+  {
+   "key": "適量",
+   "value": "shi4 liang4"
+  },
+  {
+   "key": "搜查",
+   "value": "sou1 cha2"
+  },
+  {
+   "key": "无量",
+   "value": "wu2 liang4"
+  },
+  {
+   "key": "無量",
+   "value": "wu2 liang4"
+  },
+  {
+   "key": "重臣",
+   "value": "zhong4 chen2"
+  },
+  {
+   "key": "参军",
+   "value": "can1 jun1"
+  },
+  {
+   "key": "參軍",
+   "value": "can1 jun1"
+  },
+  {
+   "key": "恶意",
+   "value": "e4 yi4"
+  },
+  {
+   "key": "惡意",
+   "value": "e4 yi4"
+  },
+  {
+   "key": "调度",
+   "value": "diao4 du4"
+  },
+  {
+   "key": "調度",
+   "value": "diao4 du4"
+  },
+  {
+   "key": "发酵",
+   "value": "fa1 jiao4"
+  },
+  {
+   "key": "發酵",
+   "value": "fa1 jiao4"
+  },
+  {
+   "key": "回合",
+   "value": "hui2 he2"
+  },
+  {
+   "key": "总参谋长",
+   "value": "zong3 can1 mou2 zhang3"
+  },
+  {
+   "key": "總參謀長",
+   "value": "zong3 can1 mou2 zhang3"
+  },
+  {
+   "key": "种姓",
+   "value": "zhong3 xing4"
+  },
+  {
+   "key": "種姓",
+   "value": "zhong3 xing4"
+  },
+  {
+   "key": "兴旺",
+   "value": "xing1 wang4"
+  },
+  {
+   "key": "興旺",
+   "value": "xing1 wang4"
+  },
+  {
+   "key": "长于",
+   "value": "chang2 yu2"
+  },
+  {
+   "key": "長於",
+   "value": "chang2 yu2"
+  },
+  {
+   "key": "载入",
+   "value": "zai3 ru4"
+  },
+  {
+   "key": "載入",
+   "value": "zai3 ru4"
+  },
+  {
+   "key": "发财",
+   "value": "fa1 cai2"
+  },
+  {
+   "key": "發財",
+   "value": "fa1 cai2"
+  },
+  {
+   "key": "分辨率",
+   "value": "fen1 bian4 lv4"
+  },
+  {
+   "key": "商业银行",
+   "value": "shang1 ye4 yin2 hang2"
+  },
+  {
+   "key": "商業銀行",
+   "value": "shang1 ye4 yin2 hang2"
+  },
+  {
+   "key": "发病率",
+   "value": "fa1 bing4 lv4"
+  },
+  {
+   "key": "發病率",
+   "value": "fa1 bing4 lv4"
+  },
+  {
+   "key": "行至",
+   "value": "xing2 zhi4"
+  },
+  {
+   "key": "合葬",
+   "value": "he2 zang4"
+  },
+  {
+   "key": "海参",
+   "value": "hai3 shen1"
+  },
+  {
+   "key": "海參",
+   "value": "hai3 shen1"
+  },
+  {
+   "key": "满载",
+   "value": "man3 zai4"
+  },
+  {
+   "key": "滿載",
+   "value": "man3 zai4"
+  },
+  {
+   "key": "传言",
+   "value": "chuan2 yan2"
+  },
+  {
+   "key": "傳言",
+   "value": "chuan2 yan2"
+  },
+  {
+   "key": "行路",
+   "value": "xing2 lu4"
+  },
+  {
+   "key": "重叠",
+   "value": "chong2 die2"
+  },
+  {
+   "key": "重疊",
+   "value": "chong2 die2"
+  },
+  {
+   "key": "军种",
+   "value": "jun1 zhong3"
+  },
+  {
+   "key": "軍種",
+   "value": "jun1 zhong3"
+  },
+  {
+   "key": "单调",
+   "value": "dan1 diao4"
+  },
+  {
+   "key": "單調",
+   "value": "dan1 diao4"
+  },
+  {
+   "key": "同声",
+   "value": "tong2 sheng1"
+  },
+  {
+   "key": "同聲",
+   "value": "tong2 sheng1"
+  },
+  {
+   "key": "落差",
+   "value": "luo4 cha4"
+  },
+  {
+   "key": "中行",
+   "value": "zhong1 hang2"
+  },
+  {
+   "key": "人参",
+   "value": "ren2 shen1"
+  },
+  {
+   "key": "人參",
+   "value": "ren2 shen1"
+  },
+  {
+   "key": "调味",
+   "value": "tiao2 wei4"
+  },
+  {
+   "key": "調味",
+   "value": "tiao2 wei4"
+  },
+  {
+   "key": "发起人",
+   "value": "fa1 qi3 ren2"
+  },
+  {
+   "key": "發起人",
+   "value": "fa1 qi3 ren2"
+  },
+  {
+   "key": "转眼",
+   "value": "zhuan3 yan3"
+  },
+  {
+   "key": "轉眼",
+   "value": "zhuan3 yan3"
+  },
+  {
+   "key": "发电机",
+   "value": "fa1 dian4 ji1"
+  },
+  {
+   "key": "發電機",
+   "value": "fa1 dian4 ji1"
+  },
+  {
+   "key": "数理",
+   "value": "shu4 li3"
+  },
+  {
+   "key": "數理",
+   "value": "shu4 li3"
+  },
+  {
+   "key": "直觉",
+   "value": "zhi2 jue2"
+  },
+  {
+   "key": "直覺",
+   "value": "zhi2 jue2"
+  },
+  {
+   "key": "重现",
+   "value": "chong2 xian4"
+  },
+  {
+   "key": "重現",
+   "value": "chong2 xian4"
+  },
+  {
+   "key": "长矛",
+   "value": "chang2 mao2"
+  },
+  {
+   "key": "長矛",
+   "value": "chang2 mao2"
+  },
+  {
+   "key": "传球",
+   "value": "chuan2 qiu2"
+  },
+  {
+   "key": "傳球",
+   "value": "chuan2 qiu2"
+  },
+  {
+   "key": "萝卜",
+   "value": "luo2 bo5"
+  },
+  {
+   "key": "蘿蔔",
+   "value": "luo2 bo5"
+  },
+  {
+   "key": "薄膜",
+   "value": "bao2 mo2"
+  },
+  {
+   "key": "调用",
+   "value": "diao4 yong4"
+  },
+  {
+   "key": "調用",
+   "value": "diao4 yong4"
+  },
+  {
+   "key": "贵重",
+   "value": "gui4 zhong4"
+  },
+  {
+   "key": "貴重",
+   "value": "gui4 zhong4"
+  },
+  {
+   "key": "辨别",
+   "value": "bian4 bie2"
+  },
+  {
+   "key": "辨別",
+   "value": "bian4 bie2"
+  },
+  {
+   "key": "朝野",
+   "value": "chao2 ye3"
+  },
+  {
+   "key": "世代相传",
+   "value": "shi4 dai4 xiang1 chuan2"
+  },
+  {
+   "key": "世代相傳",
+   "value": "shi4 dai4 xiang1 chuan2"
+  },
+  {
+   "key": "贵州省",
+   "value": "gui4 zhou1 sheng3"
+  },
+  {
+   "key": "貴州省",
+   "value": "gui4 zhou1 sheng3"
+  },
+  {
+   "key": "可行性",
+   "value": "ke3 xing2 xing4"
+  },
+  {
+   "key": "旗杆",
+   "value": "qi2 gan1"
+  },
+  {
+   "key": "假日",
+   "value": "jia4 ri4"
+  },
+  {
+   "key": "听觉",
+   "value": "ting1 jue2"
+  },
+  {
+   "key": "聽覺",
+   "value": "ting1 jue2"
+  },
+  {
+   "key": "为政",
+   "value": "wei2 zheng4"
+  },
+  {
+   "key": "為政",
+   "value": "wei2 zheng4"
+  },
+  {
+   "key": "合影",
+   "value": "he2 ying3"
+  },
+  {
+   "key": "染发",
+   "value": "ran3 fa4"
+  },
+  {
+   "key": "染髮",
+   "value": "ran3 fa4"
+  },
+  {
+   "key": "乐曲",
+   "value": "yue4 qu3"
+  },
+  {
+   "key": "樂曲",
+   "value": "yue4 qu3"
+  },
+  {
+   "key": "同盟会",
+   "value": "tong2 meng2 hui4"
+  },
+  {
+   "key": "同盟會",
+   "value": "tong2 meng2 hui4"
+  },
+  {
+   "key": "负荷",
+   "value": "fu4 he4"
+  },
+  {
+   "key": "負荷",
+   "value": "fu4 he4"
+  },
+  {
+   "key": "过量",
+   "value": "guo4 liang4"
+  },
+  {
+   "key": "過量",
+   "value": "guo4 liang4"
+  },
+  {
+   "key": "长阳",
+   "value": "chang2 yang2"
+  },
+  {
+   "key": "長陽",
+   "value": "chang2 yang2"
+  },
+  {
+   "key": "假若",
+   "value": "jia3 ruo4"
+  },
+  {
+   "key": "多种多样",
+   "value": "duo1 zhong3 duo1 yang4"
+  },
+  {
+   "key": "多種多樣",
+   "value": "duo1 zhong3 duo1 yang4"
+  },
+  {
+   "key": "传教士",
+   "value": "chuan2 jiao4 shi4"
+  },
+  {
+   "key": "傳教士",
+   "value": "chuan2 jiao4 shi4"
+  },
+  {
+   "key": "宣传部",
+   "value": "xuan1 chuan2 bu4"
+  },
+  {
+   "key": "宣傳部",
+   "value": "xuan1 chuan2 bu4"
+  },
+  {
+   "key": "降雨量",
+   "value": "jiang4 yu3 liang4"
+  },
+  {
+   "key": "情调",
+   "value": "qing2 diao4"
+  },
+  {
+   "key": "情調",
+   "value": "qing2 diao4"
+  },
+  {
+   "key": "代为",
+   "value": "dai4 wei2"
+  },
+  {
+   "key": "代為",
+   "value": "dai4 wei2"
+  },
+  {
+   "key": "首发",
+   "value": "shou3 fa1"
+  },
+  {
+   "key": "首發",
+   "value": "shou3 fa1"
+  },
+  {
+   "key": "埋藏",
+   "value": "mai2 cang2"
+  },
+  {
+   "key": "发音",
+   "value": "fa1 yin1"
+  },
+  {
+   "key": "發音",
+   "value": "fa1 yin1"
+  },
+  {
+   "key": "名著",
+   "value": "ming2 zhu4"
+  },
+  {
+   "key": "录取率",
+   "value": "lu4 qu3 lv4"
+  },
+  {
+   "key": "錄取率",
+   "value": "lu4 qu3 lv4"
+  },
+  {
+   "key": "横行",
+   "value": "heng2 xing2"
+  },
+  {
+   "key": "橫行",
+   "value": "heng2 xing2"
+  },
+  {
+   "key": "所作所为",
+   "value": "suo3 zuo4 suo3 wei2"
+  },
+  {
+   "key": "所作所為",
+   "value": "suo3 zuo4 suo3 wei2"
+  },
+  {
+   "key": "出生率",
+   "value": "chu1 sheng1 lv4"
+  },
+  {
+   "key": "复发",
+   "value": "fu4 fa1"
+  },
+  {
+   "key": "復發",
+   "value": "fu4 fa1"
+  },
+  {
+   "key": "贝壳",
+   "value": "bei4 ke2"
+  },
+  {
+   "key": "貝殼",
+   "value": "bei4 ke2"
+  },
+  {
+   "key": "起降",
+   "value": "qi3 jiang4"
+  },
+  {
+   "key": "运输量",
+   "value": "yun4 shu1 liang4"
+  },
+  {
+   "key": "運輸量",
+   "value": "yun4 shu1 liang4"
+  },
+  {
+   "key": "增量",
+   "value": "zeng1 liang4"
+  },
+  {
+   "key": "狭长",
+   "value": "xia2 chang2"
+  },
+  {
+   "key": "狹長",
+   "value": "xia2 chang2"
+  },
+  {
+   "key": "杠杆",
+   "value": "gang4 gan3"
+  },
+  {
+   "key": "槓桿",
+   "value": "gang4 gan3"
+  },
+  {
+   "key": "奴仆",
+   "value": "nu2 pu2"
+  },
+  {
+   "key": "奴僕",
+   "value": "nu2 pu2"
+  },
+  {
+   "key": "混合物",
+   "value": "hun4 he2 wu4"
+  },
+  {
+   "key": "发射器",
+   "value": "fa1 she4 qi4"
+  },
+  {
+   "key": "發射器",
+   "value": "fa1 she4 qi4"
+  },
+  {
+   "key": "发脾气",
+   "value": "fa1 pi2 qi4"
+  },
+  {
+   "key": "發脾氣",
+   "value": "fa1 pi2 qi4"
+  },
+  {
+   "key": "长山",
+   "value": "chang2 shan1"
+  },
+  {
+   "key": "長山",
+   "value": "chang2 shan1"
+  },
+  {
+   "key": "核查",
+   "value": "he2 cha2"
+  },
+  {
+   "key": "背鳍",
+   "value": "bei4 qi2"
+  },
+  {
+   "key": "背鰭",
+   "value": "bei4 qi2"
+  },
+  {
+   "key": "重担",
+   "value": "zhong4 dan4"
+  },
+  {
+   "key": "重擔",
+   "value": "zhong4 dan4"
+  },
+  {
+   "key": "包扎",
+   "value": "bao1 za1"
+  },
+  {
+   "key": "包紮",
+   "value": "bao1 za1"
+  },
+  {
+   "key": "宫阙",
+   "value": "gong1 que4"
+  },
+  {
+   "key": "宮闕",
+   "value": "gong1 que4"
+  },
+  {
+   "key": "重演",
+   "value": "chong2 yan3"
+  },
+  {
+   "key": "发誓",
+   "value": "fa1 shi4"
+  },
+  {
+   "key": "發誓",
+   "value": "fa1 shi4"
+  },
+  {
+   "key": "五种",
+   "value": "wu3 zhong3"
+  },
+  {
+   "key": "五種",
+   "value": "wu3 zhong3"
+  },
+  {
+   "key": "数组",
+   "value": "shu4 zu3"
+  },
+  {
+   "key": "數組",
+   "value": "shu4 zu3"
+  },
+  {
+   "key": "吻合",
+   "value": "wen3 he2"
+  },
+  {
+   "key": "行政部门",
+   "value": "xing2 zheng4 bu4 men2"
+  },
+  {
+   "key": "行政部門",
+   "value": "xing2 zheng4 bu4 men2"
+  },
+  {
+   "key": "行辕",
+   "value": "xing2 yuan2"
+  },
+  {
+   "key": "行轅",
+   "value": "xing2 yuan2"
+  },
+  {
+   "key": "迄今为止",
+   "value": "qi4 jin1 wei2 zhi3"
+  },
+  {
+   "key": "迄今為止",
+   "value": "qi4 jin1 wei2 zhi3"
+  },
+  {
+   "key": "交响乐团",
+   "value": "jiao1 xiang3 yue4 tuan2"
+  },
+  {
+   "key": "交響樂團",
+   "value": "jiao1 xiang3 yue4 tuan2"
+  },
+  {
+   "key": "后背",
+   "value": "hou4 bei4"
+  },
+  {
+   "key": "後背",
+   "value": "hou4 bei4"
+  },
+  {
+   "key": "空降兵",
+   "value": "kong1 jiang4 bing1"
+  },
+  {
+   "key": "有别",
+   "value": "you3 bie2"
+  },
+  {
+   "key": "有別",
+   "value": "you3 bie2"
+  },
+  {
+   "key": "不以为然",
+   "value": "bu4 yi3 wei2 ran2"
+  },
+  {
+   "key": "不以為然",
+   "value": "bu4 yi3 wei2 ran2"
+  },
+  {
+   "key": "挨打",
+   "value": "ai2 da3"
+  },
+  {
+   "key": "捱打",
+   "value": "ai2 da3"
+  },
+  {
+   "key": "传教",
+   "value": "chuan2 jiao4"
+  },
+  {
+   "key": "傳教",
+   "value": "chuan2 jiao4"
+  },
+  {
+   "key": "暂行",
+   "value": "zan4 xing2"
+  },
+  {
+   "key": "暫行",
+   "value": "zan4 xing2"
+  },
+  {
+   "key": "爬行",
+   "value": "pa2 xing2"
+  },
+  {
+   "key": "转弯",
+   "value": "zhuan3 wan1"
+  },
+  {
+   "key": "轉彎",
+   "value": "zhuan3 wan1"
+  },
+  {
+   "key": "同门",
+   "value": "tong2 men2"
+  },
+  {
+   "key": "同門",
+   "value": "tong2 men2"
+  },
+  {
+   "key": "累积",
+   "value": "lei3 ji1"
+  },
+  {
+   "key": "累積",
+   "value": "lei3 ji1"
+  },
+  {
+   "key": "警觉",
+   "value": "jing3 jue2"
+  },
+  {
+   "key": "警覺",
+   "value": "jing3 jue2"
+  },
+  {
+   "key": "不计其数",
+   "value": "bu4 ji4 qi2 shu4"
+  },
+  {
+   "key": "不計其數",
+   "value": "bu4 ji4 qi2 shu4"
+  },
+  {
+   "key": "合十",
+   "value": "he2 shi2"
+  },
+  {
+   "key": "所为",
+   "value": "suo3 wei2"
+  },
+  {
+   "key": "所為",
+   "value": "suo3 wei2"
+  },
+  {
+   "key": "调遣",
+   "value": "diao4 qian3"
+  },
+  {
+   "key": "調遣",
+   "value": "diao4 qian3"
+  },
+  {
+   "key": "兴山",
+   "value": "xing1 shan1"
+  },
+  {
+   "key": "興山",
+   "value": "xing1 shan1"
+  },
+  {
+   "key": "并发症",
+   "value": "bing4 fa1 zheng4"
+  },
+  {
+   "key": "併發症",
+   "value": "bing4 fa1 zheng4"
+  },
+  {
+   "key": "随同",
+   "value": "sui2 tong2"
+  },
+  {
+   "key": "隨同",
+   "value": "sui2 tong2"
+  },
+  {
+   "key": "传导",
+   "value": "chuan2 dao3"
+  },
+  {
+   "key": "傳導",
+   "value": "chuan2 dao3"
+  },
+  {
+   "key": "回转",
+   "value": "hui2 zhuan3"
+  },
+  {
+   "key": "迴轉",
+   "value": "hui2 zhuan3"
+  },
+  {
+   "key": "回鹘",
+   "value": "hui2 hu2"
+  },
+  {
+   "key": "回鶻",
+   "value": "hui2 hu2"
+  },
+  {
+   "key": "宝藏",
+   "value": "bao3 zang4"
+  },
+  {
+   "key": "寶藏",
+   "value": "bao3 zang4"
+  },
+  {
+   "key": "凯旋",
+   "value": "kai3 xuan2"
+  },
+  {
+   "key": "凱旋",
+   "value": "kai3 xuan2"
+  },
+  {
+   "key": "发愁",
+   "value": "fa1 chou2"
+  },
+  {
+   "key": "發愁",
+   "value": "fa1 chou2"
+  },
+  {
+   "key": "发自",
+   "value": "fa1 zi4"
+  },
+  {
+   "key": "發自",
+   "value": "fa1 zi4"
+  },
+  {
+   "key": "纤夫",
+   "value": "qian4 fu1"
+  },
+  {
+   "key": "縴夫",
+   "value": "qian4 fu1"
+  },
+  {
+   "key": "转达",
+   "value": "zhuan3 da2"
+  },
+  {
+   "key": "轉達",
+   "value": "zhuan3 da2"
+  },
+  {
+   "key": "放行",
+   "value": "fang4 xing2"
+  },
+  {
+   "key": "性别比",
+   "value": "xing4 bie2 bi3"
+  },
+  {
+   "key": "性別比",
+   "value": "xing4 bie2 bi3"
+  },
+  {
+   "key": "装载",
+   "value": "zhuang1 zai4"
+  },
+  {
+   "key": "裝載",
+   "value": "zhuang1 zai4"
+  },
+  {
+   "key": "音乐厅",
+   "value": "yin1 yue4 ting1"
+  },
+  {
+   "key": "音樂廳",
+   "value": "yin1 yue4 ting1"
+  },
+  {
+   "key": "行刑",
+   "value": "xing2 xing2"
+  },
+  {
+   "key": "德行",
+   "value": "de2 xing2"
+  },
+  {
+   "key": "种群",
+   "value": "zhong3 qun2"
+  },
+  {
+   "key": "種群",
+   "value": "zhong3 qun2"
+  },
+  {
+   "key": "行刺",
+   "value": "xing2 ci4"
+  },
+  {
+   "key": "转折点",
+   "value": "zhuan3 zhe2 dian3"
+  },
+  {
+   "key": "轉折點",
+   "value": "zhuan3 zhe2 dian3"
+  },
+  {
+   "key": "支行",
+   "value": "zhi1 hang2"
+  },
+  {
+   "key": "肮脏",
+   "value": "ang1 zang1"
+  },
+  {
+   "key": "骯髒",
+   "value": "ang1 zang1"
+  },
+  {
+   "key": "转机",
+   "value": "zhuan3 ji1"
+  },
+  {
+   "key": "轉機",
+   "value": "zhuan3 ji1"
+  },
+  {
+   "key": "自转",
+   "value": "zi4 zhuan4"
+  },
+  {
+   "key": "自轉",
+   "value": "zi4 zhuan4"
+  },
+  {
+   "key": "藏书",
+   "value": "cang2 shu1"
+  },
+  {
+   "key": "藏書",
+   "value": "cang2 shu1"
+  },
+  {
+   "key": "逆转",
+   "value": "ni4 zhuan3"
+  },
+  {
+   "key": "逆轉",
+   "value": "ni4 zhuan3"
+  },
+  {
+   "key": "反省",
+   "value": "fan3 xing3"
+  },
+  {
+   "key": "失传",
+   "value": "shi1 chuan2"
+  },
+  {
+   "key": "失傳",
+   "value": "shi1 chuan2"
+  },
+  {
+   "key": "结合部",
+   "value": "jie2 he2 bu4"
+  },
+  {
+   "key": "結合部",
+   "value": "jie2 he2 bu4"
+  },
+  {
+   "key": "坦率",
+   "value": "tan3 shuai4"
+  },
+  {
+   "key": "荷枪实弹",
+   "value": "he4 qiang1 shi2 dan4"
+  },
+  {
+   "key": "荷槍實彈",
+   "value": "he4 qiang1 shi2 dan4"
+  },
+  {
+   "key": "转战",
+   "value": "zhuan3 zhan4"
+  },
+  {
+   "key": "轉戰",
+   "value": "zhuan3 zhan4"
+  },
+  {
+   "key": "倒转",
+   "value": "dao4 zhuan3"
+  },
+  {
+   "key": "倒轉",
+   "value": "dao4 zhuan3"
+  },
+  {
+   "key": "兴高采烈",
+   "value": "xing4 gao1 cai3 lie4"
+  },
+  {
+   "key": "興高采烈",
+   "value": "xing4 gao1 cai3 lie4"
+  },
+  {
+   "key": "查阅",
+   "value": "cha2 yue4"
+  },
+  {
+   "key": "查閱",
+   "value": "cha2 yue4"
+  },
+  {
+   "key": "恶毒",
+   "value": "e4 du2"
+  },
+  {
+   "key": "惡毒",
+   "value": "e4 du2"
+  },
+  {
+   "key": "真假",
+   "value": "zhen1 jia3"
+  },
+  {
+   "key": "邪恶",
+   "value": "xie2 e4"
+  },
+  {
+   "key": "邪惡",
+   "value": "xie2 e4"
+  },
+  {
+   "key": "发怒",
+   "value": "fa1 nu4"
+  },
+  {
+   "key": "發怒",
+   "value": "fa1 nu4"
+  },
+  {
+   "key": "种植业",
+   "value": "zhong4 zhi2 ye4"
+  },
+  {
+   "key": "種植業",
+   "value": "zhong4 zhi2 ye4"
+  },
+  {
+   "key": "鄙薄",
+   "value": "bi3 bo2"
+  },
+  {
+   "key": "长寿",
+   "value": "chang2 shou4"
+  },
+  {
+   "key": "長壽",
+   "value": "chang2 shou4"
+  },
+  {
+   "key": "青海省",
+   "value": "qing1 hai3 sheng3"
+  },
+  {
+   "key": "为啥",
+   "value": "wei4 sha2"
+  },
+  {
+   "key": "為啥",
+   "value": "wei4 sha2"
+  },
+  {
+   "key": "价值量",
+   "value": "jia4 zhi2 liang4"
+  },
+  {
+   "key": "價值量",
+   "value": "jia4 zhi2 liang4"
+  },
+  {
+   "key": "传染",
+   "value": "chuan2 ran3"
+  },
+  {
+   "key": "傳染",
+   "value": "chuan2 ran3"
+  },
+  {
+   "key": "单薄",
+   "value": "dan1 bo2"
+  },
+  {
+   "key": "單薄",
+   "value": "dan1 bo2"
+  },
+  {
+   "key": "载人",
+   "value": "zai4 ren2"
+  },
+  {
+   "key": "載人",
+   "value": "zai4 ren2"
+  },
+  {
+   "key": "朝鲜战争",
+   "value": "chao2 xian3 zhan4 zheng1"
+  },
+  {
+   "key": "朝鮮戰爭",
+   "value": "chao2 xian3 zhan4 zheng1"
+  },
+  {
+   "key": "长满",
+   "value": "zhang3 man3"
+  },
+  {
+   "key": "長滿",
+   "value": "zhang3 man3"
+  },
+  {
+   "key": "随行",
+   "value": "sui2 xing2"
+  },
+  {
+   "key": "隨行",
+   "value": "sui2 xing2"
+  },
+  {
+   "key": "主旋律",
+   "value": "zhu3 xuan2 lv4"
+  },
+  {
+   "key": "光合作用",
+   "value": "guang1 he2 zuo4 yong4"
+  },
+  {
+   "key": "凶恶",
+   "value": "xiong1 e4"
+  },
+  {
+   "key": "兇惡",
+   "value": "xiong1 e4"
+  },
+  {
+   "key": "参展",
+   "value": "can1 zhan3"
+  },
+  {
+   "key": "參展",
+   "value": "can1 zhan3"
+  },
+  {
+   "key": "巧合",
+   "value": "qiao3 he2"
+  },
+  {
+   "key": "朝鲜人",
+   "value": "chao2 xian3 ren2"
+  },
+  {
+   "key": "朝鮮人",
+   "value": "chao2 xian3 ren2"
+  },
+  {
+   "key": "农家乐",
+   "value": "nong2 jia1 le4"
+  },
+  {
+   "key": "農家樂",
+   "value": "nong2 jia1 le4"
+  },
+  {
+   "key": "抗美援朝",
+   "value": "kang4 mei3 yuan2 chao2"
+  },
+  {
+   "key": "朝鲜半岛",
+   "value": "chao2 xian3 ban4 dao3"
+  },
+  {
+   "key": "朝鮮半島",
+   "value": "chao2 xian3 ban4 dao3"
+  },
+  {
+   "key": "语种",
+   "value": "yu3 zhong3"
+  },
+  {
+   "key": "語種",
+   "value": "yu3 zhong3"
+  },
+  {
+   "key": "育种",
+   "value": "yu4 zhong3"
+  },
+  {
+   "key": "育種",
+   "value": "yu4 zhong3"
+  },
+  {
+   "key": "抽调",
+   "value": "chou1 diao4"
+  },
+  {
+   "key": "抽調",
+   "value": "chou1 diao4"
+  },
+  {
+   "key": "此行",
+   "value": "ci3 xing2"
+  },
+  {
+   "key": "大兴安岭",
+   "value": "da4 xing1 an1 ling3"
+  },
+  {
+   "key": "大興安嶺",
+   "value": "da4 xing1 an1 ling3"
+  },
+  {
+   "key": "太行山",
+   "value": "tai4 hang2 shan1"
+  },
+  {
+   "key": "有所作为",
+   "value": "you3 suo3 zuo4 wei2"
+  },
+  {
+   "key": "有所作為",
+   "value": "you3 suo3 zuo4 wei2"
+  },
+  {
+   "key": "查理",
+   "value": "zha1 li3"
+  },
+  {
+   "key": "颁行",
+   "value": "ban1 xing2"
+  },
+  {
+   "key": "頒行",
+   "value": "ban1 xing2"
+  },
+  {
+   "key": "不失为",
+   "value": "bu4 shi1 wei2"
+  },
+  {
+   "key": "不失為",
+   "value": "bu4 shi1 wei2"
+  },
+  {
+   "key": "发票",
+   "value": "fa1 piao4"
+  },
+  {
+   "key": "發票",
+   "value": "fa1 piao4"
+  },
+  {
+   "key": "汉朝",
+   "value": "han4 chao2"
+  },
+  {
+   "key": "漢朝",
+   "value": "han4 chao2"
+  },
+  {
+   "key": "自旋",
+   "value": "zi4 xuan2"
+  },
+  {
+   "key": "转载",
+   "value": "zhuan3 zai3"
+  },
+  {
+   "key": "轉載",
+   "value": "zhuan3 zai3"
+  },
+  {
+   "key": "互为",
+   "value": "hu4 wei2"
+  },
+  {
+   "key": "互為",
+   "value": "hu4 wei2"
+  },
+  {
+   "key": "人种",
+   "value": "ren2 zhong3"
+  },
+  {
+   "key": "人種",
+   "value": "ren2 zhong3"
+  },
+  {
+   "key": "别扭",
+   "value": "bie4 niu3"
+  },
+  {
+   "key": "彆扭",
+   "value": "bie4 niu3"
+  },
+  {
+   "key": "嗅觉",
+   "value": "xiu4 jue2"
+  },
+  {
+   "key": "嗅覺",
+   "value": "xiu4 jue2"
+  },
+  {
+   "key": "思量",
+   "value": "si1 liang2"
+  },
+  {
+   "key": "朝臣",
+   "value": "chao2 chen2"
+  },
+  {
+   "key": "论著",
+   "value": "lun4 zhu4"
+  },
+  {
+   "key": "論著",
+   "value": "lun4 zhu4"
+  },
+  {
+   "key": "共同体",
+   "value": "gong4 tong2 ti3"
+  },
+  {
+   "key": "共同體",
+   "value": "gong4 tong2 ti3"
+  },
+  {
+   "key": "无能为力",
+   "value": "wu2 neng2 wei2 li4"
+  },
+  {
+   "key": "無能為力",
+   "value": "wu2 neng2 wei2 li4"
+  },
+  {
+   "key": "错觉",
+   "value": "cuo4 jue2"
+  },
+  {
+   "key": "錯覺",
+   "value": "cuo4 jue2"
+  },
+  {
+   "key": "级数",
+   "value": "ji2 shu4"
+  },
+  {
+   "key": "級數",
+   "value": "ji2 shu4"
+  },
+  {
+   "key": "别有风味",
+   "value": "bie2 you3 feng1 wei4"
+  },
+  {
+   "key": "別有風味",
+   "value": "bie2 you3 feng1 wei4"
+  },
+  {
+   "key": "穿行",
+   "value": "chuan1 xing2"
+  },
+  {
+   "key": "调皮",
+   "value": "tiao2 pi2"
+  },
+  {
+   "key": "調皮",
+   "value": "tiao2 pi2"
+  },
+  {
+   "key": "运载火箭",
+   "value": "yun4 zai4 huo3 jian4"
+  },
+  {
+   "key": "運載火箭",
+   "value": "yun4 zai4 huo3 jian4"
+  },
+  {
+   "key": "兴山县",
+   "value": "xing1 shan1 xian4"
+  },
+  {
+   "key": "興山縣",
+   "value": "xing1 shan1 xian4"
+  },
+  {
+   "key": "同居",
+   "value": "tong2 ju1"
+  },
+  {
+   "key": "复查",
+   "value": "fu4 cha2"
+  },
+  {
+   "key": "複查",
+   "value": "fu4 cha2"
+  },
+  {
+   "key": "融为一体",
+   "value": "rong2 wei2 yi1 ti3"
+  },
+  {
+   "key": "融為一體",
+   "value": "rong2 wei2 yi1 ti3"
+  },
+  {
+   "key": "谭嗣同",
+   "value": "tan2 si4 tong2"
+  },
+  {
+   "key": "譚嗣同",
+   "value": "tan2 si4 tong2"
+  },
+  {
+   "key": "共同纲领",
+   "value": "gong4 tong2 gang1 ling3"
+  },
+  {
+   "key": "共同綱領",
+   "value": "gong4 tong2 gang1 ling3"
+  },
+  {
+   "key": "卓著",
+   "value": "zhuo2 zhu4"
+  },
+  {
+   "key": "干贝",
+   "value": "gan1 bei4"
+  },
+  {
+   "key": "乾貝",
+   "value": "gan1 bei4"
+  },
+  {
+   "key": "发疯",
+   "value": "fa1 feng1"
+  },
+  {
+   "key": "發瘋",
+   "value": "fa1 feng1"
+  },
+  {
+   "key": "只此一家",
+   "value": "zhi3 ci3 yi1 jia1"
+  },
+  {
+   "key": "干面",
+   "value": "gan1 mian4"
+  },
+  {
+   "key": "乾麵",
+   "value": "gan1 mian4"
+  },
+  {
+   "key": "聚合物",
+   "value": "ju4 he2 wu4"
+  },
+  {
+   "key": "送行",
+   "value": "song4 xing2"
+  },
+  {
+   "key": "长衫",
+   "value": "chang2 shan1"
+  },
+  {
+   "key": "長衫",
+   "value": "chang2 shan1"
+  },
+  {
+   "key": "乐舞",
+   "value": "yue4 wu3"
+  },
+  {
+   "key": "樂舞",
+   "value": "yue4 wu3"
+  },
+  {
+   "key": "传人",
+   "value": "chuan2 ren2"
+  },
+  {
+   "key": "傳人",
+   "value": "chuan2 ren2"
+  },
+  {
+   "key": "雨量",
+   "value": "yu3 liang4"
+  },
+  {
+   "key": "恶鬼",
+   "value": "e4 gui3"
+  },
+  {
+   "key": "惡鬼",
+   "value": "e4 gui3"
+  },
+  {
+   "key": "扎伊尔",
+   "value": "zha1 yi1 er3"
+  },
+  {
+   "key": "扎伊爾",
+   "value": "zha1 yi1 er3"
+  },
+  {
+   "key": "气旋",
+   "value": "qi4 xuan2"
+  },
+  {
+   "key": "氣旋",
+   "value": "qi4 xuan2"
+  },
+  {
+   "key": "浓重",
+   "value": "nong2 zhong4"
+  },
+  {
+   "key": "濃重",
+   "value": "nong2 zhong4"
+  },
+  {
+   "key": "深重",
+   "value": "shen1 zhong4"
+  },
+  {
+   "key": "别国",
+   "value": "bie2 guo2"
+  },
+  {
+   "key": "別國",
+   "value": "bie2 guo2"
+  },
+  {
+   "key": "合唱团",
+   "value": "he2 chang4 tuan2"
+  },
+  {
+   "key": "合唱團",
+   "value": "he2 chang4 tuan2"
+  },
+  {
+   "key": "备降",
+   "value": "bei4 jiang4"
+  },
+  {
+   "key": "備降",
+   "value": "bei4 jiang4"
+  },
+  {
+   "key": "毛发",
+   "value": "mao2 fa4"
+  },
+  {
+   "key": "毛髮",
+   "value": "mao2 fa4"
+  },
+  {
+   "key": "涂长望",
+   "value": "tu2 chang2 wang4"
+  },
+  {
+   "key": "涂長望",
+   "value": "tu2 chang2 wang4"
+  },
+  {
+   "key": "差遣",
+   "value": "chai1 qian3"
+  },
+  {
+   "key": "干粮",
+   "value": "gan1 liang2"
+  },
+  {
+   "key": "乾糧",
+   "value": "gan1 liang2"
+  },
+  {
+   "key": "背负",
+   "value": "bei1 fu4"
+  },
+  {
+   "key": "揹負",
+   "value": "bei1 fu4"
+  },
+  {
+   "key": "转速",
+   "value": "zhuan4 su4"
+  },
+  {
+   "key": "轉速",
+   "value": "zhuan4 su4"
+  },
+  {
+   "key": "命中率",
+   "value": "ming4 zhong4 lv4"
+  },
+  {
+   "key": "声乐",
+   "value": "sheng1 yue4"
+  },
+  {
+   "key": "聲樂",
+   "value": "sheng1 yue4"
+  },
+  {
+   "key": "左传",
+   "value": "zuo3 zhuan4"
+  },
+  {
+   "key": "左傳",
+   "value": "zuo3 zhuan4"
+  },
+  {
+   "key": "恶狠狠",
+   "value": "e4 hen3 hen3"
+  },
+  {
+   "key": "惡狠狠",
+   "value": "e4 hen3 hen3"
+  },
+  {
+   "key": "曾都区",
+   "value": "zeng1 du1 qu1"
+  },
+  {
+   "key": "曾都區",
+   "value": "zeng1 du1 qu1"
+  },
+  {
+   "key": "田长霖",
+   "value": "tian2 chang2 lin2"
+  },
+  {
+   "key": "田長霖",
+   "value": "tian2 chang2 lin2"
+  },
+  {
+   "key": "颇具",
+   "value": "po1 ju4"
+  },
+  {
+   "key": "頗具",
+   "value": "po1 ju4"
+  },
+  {
+   "key": "为所欲为",
+   "value": "wei2 suo3 yu4 wei2"
+  },
+  {
+   "key": "為所欲為",
+   "value": "wei2 suo3 yu4 wei2"
+  },
+  {
+   "key": "主干",
+   "value": "zhu3 gan4"
+  },
+  {
+   "key": "主幹",
+   "value": "zhu3 gan4"
+  },
+  {
+   "key": "恶斗",
+   "value": "e4 dou4"
+  },
+  {
+   "key": "惡鬥",
+   "value": "e4 dou4"
+  },
+  {
+   "key": "种属",
+   "value": "zhong3 shu3"
+  },
+  {
+   "key": "種屬",
+   "value": "zhong3 shu3"
+  },
+  {
+   "key": "藏身",
+   "value": "cang2 shen1"
+  },
+  {
+   "key": "长相",
+   "value": "zhang3 xiang4"
+  },
+  {
+   "key": "長相",
+   "value": "zhang3 xiang4"
+  },
+  {
+   "key": "公差",
+   "value": "gong1 chai1"
+  },
+  {
+   "key": "发亮",
+   "value": "fa1 liang4"
+  },
+  {
+   "key": "發亮",
+   "value": "fa1 liang4"
+  },
+  {
+   "key": "合伙",
+   "value": "he2 huo3"
+  },
+  {
+   "key": "合夥",
+   "value": "he2 huo3"
+  },
+  {
+   "key": "同日",
+   "value": "tong2 ri4"
+  },
+  {
+   "key": "发烧",
+   "value": "fa1 shao1"
+  },
+  {
+   "key": "發燒",
+   "value": "fa1 shao1"
+  },
+  {
+   "key": "失业率",
+   "value": "shi1 ye4 lv4"
+  },
+  {
+   "key": "失業率",
+   "value": "shi1 ye4 lv4"
+  },
+  {
+   "key": "行当",
+   "value": "hang2 dang1"
+  },
+  {
+   "key": "行當",
+   "value": "hang2 dang1"
+  },
+  {
+   "key": "清查",
+   "value": "qing1 cha2"
+  },
+  {
+   "key": "扎营",
+   "value": "zha1 ying2"
+  },
+  {
+   "key": "紮營",
+   "value": "zha1 ying2"
+  },
+  {
+   "key": "参政",
+   "value": "can1 zheng4"
+  },
+  {
+   "key": "參政",
+   "value": "can1 zheng4"
+  },
+  {
+   "key": "合唱",
+   "value": "he2 chang4"
+  },
+  {
+   "key": "善恶",
+   "value": "shan4 e4"
+  },
+  {
+   "key": "善惡",
+   "value": "shan4 e4"
+  },
+  {
+   "key": "旋涡",
+   "value": "xuan2 wo1"
+  },
+  {
+   "key": "旋渦",
+   "value": "xuan2 wo1"
+  },
+  {
+   "key": "原子量",
+   "value": "yuan2 zi3 liang4"
+  },
+  {
+   "key": "善行",
+   "value": "shan4 xing2"
+  },
+  {
+   "key": "年产量",
+   "value": "nian2 chan3 liang4"
+  },
+  {
+   "key": "年產量",
+   "value": "nian2 chan3 liang4"
+  },
+  {
+   "key": "萌发",
+   "value": "meng2 fa1"
+  },
+  {
+   "key": "萌發",
+   "value": "meng2 fa1"
+  },
+  {
+   "key": "重围",
+   "value": "chong2 wei2"
+  },
+  {
+   "key": "重圍",
+   "value": "chong2 wei2"
+  },
+  {
+   "key": "量子力学",
+   "value": "liang4 zi3 li4 xue2"
+  },
+  {
+   "key": "量子力學",
+   "value": "liang4 zi3 li4 xue2"
+  },
+  {
+   "key": "降雨",
+   "value": "jiang4 yu3"
+  },
+  {
+   "key": "多重",
+   "value": "duo1 chong2"
+  },
+  {
+   "key": "转眼间",
+   "value": "zhuan3 yan3 jian1"
+  },
+  {
+   "key": "轉眼間",
+   "value": "zhuan3 yan3 jian1"
+  },
+  {
+   "key": "个数",
+   "value": "ge4 shu4"
+  },
+  {
+   "key": "個數",
+   "value": "ge4 shu4"
+  },
+  {
+   "key": "发兵",
+   "value": "fa1 bing1"
+  },
+  {
+   "key": "發兵",
+   "value": "fa1 bing1"
+  },
+  {
+   "key": "染发剂",
+   "value": "ran3 fa4 ji4"
+  },
+  {
+   "key": "染髮劑",
+   "value": "ran3 fa4 ji4"
+  },
+  {
+   "key": "行署",
+   "value": "xing2 shu3"
+  },
+  {
+   "key": "长诗",
+   "value": "chang2 shi1"
+  },
+  {
+   "key": "長詩",
+   "value": "chang2 shi1"
+  },
+  {
+   "key": "内参",
+   "value": "nei4 can1"
+  },
+  {
+   "key": "內參",
+   "value": "nei4 can1"
+  },
+  {
+   "key": "不为过",
+   "value": "bu4 wei2 guo4"
+  },
+  {
+   "key": "不為過",
+   "value": "bu4 wei2 guo4"
+  },
+  {
+   "key": "假说",
+   "value": "jia3 shuo1"
+  },
+  {
+   "key": "假說",
+   "value": "jia3 shuo1"
+  },
+  {
+   "key": "凝重",
+   "value": "ning2 zhong4"
+  },
+  {
+   "key": "目不转睛",
+   "value": "mu4 bu4 zhuan3 jing1"
+  },
+  {
+   "key": "目不轉睛",
+   "value": "mu4 bu4 zhuan3 jing1"
+  },
+  {
+   "key": "几率",
+   "value": "ji1 lv4"
+  },
+  {
+   "key": "幾率",
+   "value": "ji1 lv4"
+  },
+  {
+   "key": "幻觉",
+   "value": "huan4 jue2"
+  },
+  {
+   "key": "幻覺",
+   "value": "huan4 jue2"
+  },
+  {
+   "key": "综合国力",
+   "value": "zong1 he2 guo2 li4"
+  },
+  {
+   "key": "綜合國力",
+   "value": "zong1 he2 guo2 li4"
+  },
+  {
+   "key": "婉转",
+   "value": "wan3 zhuan3"
+  },
+  {
+   "key": "婉轉",
+   "value": "wan3 zhuan3"
+  },
+  {
+   "key": "著录",
+   "value": "zhu4 lu4"
+  },
+  {
+   "key": "著錄",
+   "value": "zhu4 lu4"
+  },
+  {
+   "key": "音乐家",
+   "value": "yin1 yue4 jia1"
+  },
+  {
+   "key": "音樂家",
+   "value": "yin1 yue4 jia1"
+  },
+  {
+   "key": "外壳",
+   "value": "wai4 ke2"
+  },
+  {
+   "key": "外殼",
+   "value": "wai4 ke2"
+  },
+  {
+   "key": "差错",
+   "value": "cha1 cuo4"
+  },
+  {
+   "key": "差錯",
+   "value": "cha1 cuo4"
+  },
+  {
+   "key": "度量",
+   "value": "du4 liang4"
+  },
+  {
+   "key": "异同",
+   "value": "yi4 tong2"
+  },
+  {
+   "key": "異同",
+   "value": "yi4 tong2"
+  },
+  {
+   "key": "暑假",
+   "value": "shu3 jia4"
+  },
+  {
+   "key": "暗藏",
+   "value": "an4 cang2"
+  },
+  {
+   "key": "气喘吁吁",
+   "value": "qi4 chuan3 xu1 xu1"
+  },
+  {
+   "key": "氣喘吁吁",
+   "value": "qi4 chuan3 xu1 xu1"
+  },
+  {
+   "key": "螺旋桨",
+   "value": "luo2 xuan2 jiang3"
+  },
+  {
+   "key": "螺旋槳",
+   "value": "luo2 xuan2 jiang3"
+  },
+  {
+   "key": "背脊",
+   "value": "bei4 ji3"
+  },
+  {
+   "key": "参差",
+   "value": "cen1 ci1"
+  },
+  {
+   "key": "參差",
+   "value": "cen1 ci1"
+  },
+  {
+   "key": "搭载",
+   "value": "da1 zai4"
+  },
+  {
+   "key": "搭載",
+   "value": "da1 zai4"
+  },
+  {
+   "key": "助长",
+   "value": "zhu4 zhang3"
+  },
+  {
+   "key": "助長",
+   "value": "zhu4 zhang3"
+  },
+  {
+   "key": "挥发",
+   "value": "hui1 fa1"
+  },
+  {
+   "key": "揮發",
+   "value": "hui1 fa1"
+  },
+  {
+   "key": "银行家",
+   "value": "yin2 hang2 jia1"
+  },
+  {
+   "key": "銀行家",
+   "value": "yin2 hang2 jia1"
+  },
+  {
+   "key": "兴隆",
+   "value": "xing1 long2"
+  },
+  {
+   "key": "興隆",
+   "value": "xing1 long2"
+  },
+  {
+   "key": "朝服",
+   "value": "chao2 fu2"
+  },
+  {
+   "key": "三重",
+   "value": "san1 chong2"
+  },
+  {
+   "key": "不相干",
+   "value": "bu4 xiang1 gan1"
+  },
+  {
+   "key": "列传",
+   "value": "lie4 zhuan4"
+  },
+  {
+   "key": "列傳",
+   "value": "lie4 zhuan4"
+  },
+  {
+   "key": "珍藏",
+   "value": "zhen1 cang2"
+  },
+  {
+   "key": "参预",
+   "value": "can1 yu4"
+  },
+  {
+   "key": "參預",
+   "value": "can1 yu4"
+  },
+  {
+   "key": "触发",
+   "value": "chu4 fa1"
+  },
+  {
+   "key": "觸發",
+   "value": "chu4 fa1"
+  },
+  {
+   "key": "品行",
+   "value": "pin3 xing2"
+  },
+  {
+   "key": "请假",
+   "value": "qing3 jia4"
+  },
+  {
+   "key": "請假",
+   "value": "qing3 jia4"
+  },
+  {
+   "key": "剧种",
+   "value": "ju4 zhong3"
+  },
+  {
+   "key": "劇種",
+   "value": "ju4 zhong3"
+  },
+  {
+   "key": "休假",
+   "value": "xiu1 jia4"
+  },
+  {
+   "key": "恶性肿瘤",
+   "value": "e4 xing4 zhong3 liu2"
+  },
+  {
+   "key": "惡性腫瘤",
+   "value": "e4 xing4 zhong3 liu2"
+  },
+  {
+   "key": "无为",
+   "value": "wu2 wei2"
+  },
+  {
+   "key": "無為",
+   "value": "wu2 wei2"
+  },
+  {
+   "key": "过长",
+   "value": "guo4 chang2"
+  },
+  {
+   "key": "過長",
+   "value": "guo4 chang2"
+  },
+  {
+   "key": "长成",
+   "value": "zhang3 cheng2"
+  },
+  {
+   "key": "長成",
+   "value": "zhang3 cheng2"
+  },
+  {
+   "key": "六朝",
+   "value": "liu4 chao2"
+  },
+  {
+   "key": "降温",
+   "value": "jiang4 wen1"
+  },
+  {
+   "key": "降溫",
+   "value": "jiang4 wen1"
+  },
+  {
+   "key": "丑恶",
+   "value": "chou3 e4"
+  },
+  {
+   "key": "醜惡",
+   "value": "chou3 e4"
+  },
+  {
+   "key": "传承",
+   "value": "chuan2 cheng2"
+  },
+  {
+   "key": "傳承",
+   "value": "chuan2 cheng2"
+  },
+  {
+   "key": "排行榜",
+   "value": "pai2 hang2 bang3"
+  },
+  {
+   "key": "接种",
+   "value": "jie1 zhong4"
+  },
+  {
+   "key": "接種",
+   "value": "jie1 zhong4"
+  },
+  {
+   "key": "迎合",
+   "value": "ying2 he2"
+  },
+  {
+   "key": "承载",
+   "value": "cheng2 zai4"
+  },
+  {
+   "key": "承載",
+   "value": "cheng2 zai4"
+  },
+  {
+   "key": "相干",
+   "value": "xiang1 gan1"
+  },
+  {
+   "key": "长处",
+   "value": "chang2 chu4"
+  },
+  {
+   "key": "長處",
+   "value": "chang2 chu4"
+  },
+  {
+   "key": "发号施令",
+   "value": "fa1 hao4 shi1 ling4"
+  },
+  {
+   "key": "發號施令",
+   "value": "fa1 hao4 shi1 ling4"
+  },
+  {
+   "key": "脏器",
+   "value": "zang4 qi4"
+  },
+  {
+   "key": "臟器",
+   "value": "zang4 qi4"
+  },
+  {
+   "key": "行家",
+   "value": "hang2 jia5"
+  },
+  {
+   "key": "遂行",
+   "value": "sui4 xing2"
+  },
+  {
+   "key": "交还",
+   "value": "jiao1 huan2"
+  },
+  {
+   "key": "交還",
+   "value": "jiao1 huan2"
+  },
+  {
+   "key": "转正",
+   "value": "zhuan3 zheng4"
+  },
+  {
+   "key": "轉正",
+   "value": "zhuan3 zheng4"
+  },
+  {
+   "key": "传遍",
+   "value": "chuan2 bian4"
+  },
+  {
+   "key": "傳遍",
+   "value": "chuan2 bian4"
+  },
+  {
+   "key": "广为",
+   "value": "guang3 wei2"
+  },
+  {
+   "key": "廣為",
+   "value": "guang3 wei2"
+  },
+  {
+   "key": "行踪",
+   "value": "xing2 zong1"
+  },
+  {
+   "key": "行蹤",
+   "value": "xing2 zong1"
+  },
+  {
+   "key": "行车",
+   "value": "xing2 che1"
+  },
+  {
+   "key": "行車",
+   "value": "xing2 che1"
+  },
+  {
+   "key": "青藏",
+   "value": "qing1 zang4"
+  },
+  {
+   "key": "抒发",
+   "value": "shu1 fa1"
+  },
+  {
+   "key": "抒發",
+   "value": "shu1 fa1"
+  },
+  {
+   "key": "胆量",
+   "value": "dan3 liang4"
+  },
+  {
+   "key": "膽量",
+   "value": "dan3 liang4"
+  },
+  {
+   "key": "行宫",
+   "value": "xing2 gong1"
+  },
+  {
+   "key": "行宮",
+   "value": "xing2 gong1"
+  },
+  {
+   "key": "伸长",
+   "value": "shen1 chang2"
+  },
+  {
+   "key": "伸長",
+   "value": "shen1 chang2"
+  },
+  {
+   "key": "低调",
+   "value": "di1 diao4"
+  },
+  {
+   "key": "低調",
+   "value": "di1 diao4"
+  },
+  {
+   "key": "前朝",
+   "value": "qian2 chao2"
+  },
+  {
+   "key": "微量",
+   "value": "wei1 liang4"
+  },
+  {
+   "key": "轻薄",
+   "value": "qing1 bo2"
+  },
+  {
+   "key": "輕薄",
+   "value": "qing1 bo2"
+  },
+  {
+   "key": "长白山",
+   "value": "chang2 bai2 shan1"
+  },
+  {
+   "key": "長白山",
+   "value": "chang2 bai2 shan1"
+  },
+  {
+   "key": "凑合",
+   "value": "cou4 he5"
+  },
+  {
+   "key": "湊合",
+   "value": "cou4 he5"
+  },
+  {
+   "key": "物理量",
+   "value": "wu4 li3 liang4"
+  },
+  {
+   "key": "脊背",
+   "value": "ji3 bei4"
+  },
+  {
+   "key": "行贿",
+   "value": "xing2 hui4"
+  },
+  {
+   "key": "行賄",
+   "value": "xing2 hui4"
+  },
+  {
+   "key": "长长",
+   "value": "chang2 chang2"
+  },
+  {
+   "key": "長長",
+   "value": "chang2 chang2"
+  },
+  {
+   "key": "保重",
+   "value": "bao3 zhong4"
+  },
+  {
+   "key": "占卜",
+   "value": "zhan1 bu3"
+  },
+  {
+   "key": "沉降",
+   "value": "chen2 jiang4"
+  },
+  {
+   "key": "银行卡",
+   "value": "yin2 hang2 ka3"
+  },
+  {
+   "key": "銀行卡",
+   "value": "yin2 hang2 ka3"
+  },
+  {
+   "key": "上朝",
+   "value": "shang4 chao2"
+  },
+  {
+   "key": "假话",
+   "value": "jia3 hua4"
+  },
+  {
+   "key": "假話",
+   "value": "jia3 hua4"
+  },
+  {
+   "key": "利用率",
+   "value": "li4 yong4 lv4"
+  },
+  {
+   "key": "大兴土木",
+   "value": "da4 xing1 tu3 mu4"
+  },
+  {
+   "key": "大興土木",
+   "value": "da4 xing1 tu3 mu4"
+  },
+  {
+   "key": "排行",
+   "value": "pai2 hang2"
+  },
+  {
+   "key": "年长",
+   "value": "nian2 zhang3"
+  },
+  {
+   "key": "年長",
+   "value": "nian2 zhang3"
+  },
+  {
+   "key": "收藏家",
+   "value": "shou1 cang2 jia1"
+  },
+  {
+   "key": "兴致勃勃",
+   "value": "xing4 zhi4 bo2 bo2"
+  },
+  {
+   "key": "興致勃勃",
+   "value": "xing4 zhi4 bo2 bo2"
+  },
+  {
+   "key": "皇朝",
+   "value": "huang2 chao2"
+  },
+  {
+   "key": "礼乐",
+   "value": "li3 yue4"
+  },
+  {
+   "key": "禮樂",
+   "value": "li3 yue4"
+  },
+  {
+   "key": "长足",
+   "value": "chang2 zu2"
+  },
+  {
+   "key": "長足",
+   "value": "chang2 zu2"
+  },
+  {
+   "key": "动量",
+   "value": "dong4 liang4"
+  },
+  {
+   "key": "動量",
+   "value": "dong4 liang4"
+  },
+  {
+   "key": "成功率",
+   "value": "cheng2 gong1 lv4"
+  },
+  {
+   "key": "同名",
+   "value": "tong2 ming2"
+  },
+  {
+   "key": "率众",
+   "value": "lv4 zhong4"
+  },
+  {
+   "key": "率眾",
+   "value": "lv4 zhong4"
+  },
+  {
+   "key": "税率",
+   "value": "shui4 lv4"
+  },
+  {
+   "key": "稅率",
+   "value": "shui4 lv4"
+  },
+  {
+   "key": "荷马",
+   "value": "he2 ma3"
+  },
+  {
+   "key": "荷馬",
+   "value": "he2 ma3"
+  },
+  {
+   "key": "行之有效",
+   "value": "xing2 zhi1 you3 xiao4"
+  },
+  {
+   "key": "行政院",
+   "value": "xing2 zheng4 yuan4"
+  },
+  {
+   "key": "重病",
+   "value": "zhong4 bing4"
+  },
+  {
+   "key": "长生",
+   "value": "chang2 sheng1"
+  },
+  {
+   "key": "長生",
+   "value": "chang2 sheng1"
+  },
+  {
+   "key": "举足轻重",
+   "value": "ju3 zu2 qing1 zhong4"
+  },
+  {
+   "key": "舉足輕重",
+   "value": "ju3 zu2 qing1 zhong4"
+  },
+  {
+   "key": "同心",
+   "value": "tong2 xin1"
+  },
+  {
+   "key": "弹壳",
+   "value": "dan4 ke2"
+  },
+  {
+   "key": "彈殼",
+   "value": "dan4 ke2"
+  },
+  {
+   "key": "做为",
+   "value": "zuo4 wei2"
+  },
+  {
+   "key": "做為",
+   "value": "zuo4 wei2"
+  },
+  {
+   "key": "同僚",
+   "value": "tong2 liao2"
+  },
+  {
+   "key": "省悟",
+   "value": "xing3 wu4"
+  },
+  {
+   "key": "节假日",
+   "value": "jie2 jia4 ri4"
+  },
+  {
+   "key": "節假日",
+   "value": "jie2 jia4 ri4"
+  },
+  {
+   "key": "连累",
+   "value": "lian2 lei3"
+  },
+  {
+   "key": "連累",
+   "value": "lian2 lei3"
+  },
+  {
+   "key": "同归于尽",
+   "value": "tong2 gui1 yu2 jin4"
+  },
+  {
+   "key": "同歸於盡",
+   "value": "tong2 gui1 yu2 jin4"
+  },
+  {
+   "key": "闭合",
+   "value": "bi4 he2"
+  },
+  {
+   "key": "閉合",
+   "value": "bi4 he2"
+  },
+  {
+   "key": "馆长",
+   "value": "guan3 zhang3"
+  },
+  {
+   "key": "館長",
+   "value": "guan3 zhang3"
+  },
+  {
+   "key": "丈量",
+   "value": "zhang4 liang2"
+  },
+  {
+   "key": "抽查",
+   "value": "chou1 cha2"
+  },
+  {
+   "key": "族长",
+   "value": "zu2 zhang3"
+  },
+  {
+   "key": "族長",
+   "value": "zu2 zhang3"
+  },
+  {
+   "key": "朝阳区",
+   "value": "chao2 yang2 qu1"
+  },
+  {
+   "key": "朝陽區",
+   "value": "chao2 yang2 qu1"
+  },
+  {
+   "key": "长年",
+   "value": "chang2 nian2"
+  },
+  {
+   "key": "長年",
+   "value": "chang2 nian2"
+  },
+  {
+   "key": "微量元素",
+   "value": "wei1 liang4 yuan2 su4"
+  },
+  {
+   "key": "调配",
+   "value": "diao4 pei4"
+  },
+  {
+   "key": "調配",
+   "value": "diao4 pei4"
+  },
+  {
+   "key": "实数",
+   "value": "shi2 shu4"
+  },
+  {
+   "key": "實數",
+   "value": "shi2 shu4"
+  },
+  {
+   "key": "差役",
+   "value": "chai1 yi4"
+  },
+  {
+   "key": "曾国藩",
+   "value": "zeng1 guo2 fan1"
+  },
+  {
+   "key": "曾國藩",
+   "value": "zeng1 guo2 fan1"
+  },
+  {
+   "key": "查找",
+   "value": "cha2 zhao3"
+  },
+  {
+   "key": "负重",
+   "value": "fu4 zhong4"
+  },
+  {
+   "key": "負重",
+   "value": "fu4 zhong4"
+  },
+  {
+   "key": "躯干",
+   "value": "qu1 gan4"
+  },
+  {
+   "key": "軀幹",
+   "value": "qu1 gan4"
+  },
+  {
+   "key": "乐团",
+   "value": "yue4 tuan2"
+  },
+  {
+   "key": "樂團",
+   "value": "yue4 tuan2"
+  },
+  {
+   "key": "发行量",
+   "value": "fa1 xing2 liang4"
+  },
+  {
+   "key": "發行量",
+   "value": "fa1 xing2 liang4"
+  },
+  {
+   "key": "干尸",
+   "value": "gan1 shi1"
+  },
+  {
+   "key": "乾屍",
+   "value": "gan1 shi1"
+  },
+  {
+   "key": "朝霞",
+   "value": "zhao1 xia2"
+  },
+  {
+   "key": "行医",
+   "value": "xing2 yi1"
+  },
+  {
+   "key": "行醫",
+   "value": "xing2 yi1"
+  },
+  {
+   "key": "身长",
+   "value": "shen1 chang2"
+  },
+  {
+   "key": "身長",
+   "value": "shen1 chang2"
+  },
+  {
+   "key": "就业率",
+   "value": "jiu4 ye4 lv4"
+  },
+  {
+   "key": "就業率",
+   "value": "jiu4 ye4 lv4"
+  },
+  {
+   "key": "格调",
+   "value": "ge2 diao4"
+  },
+  {
+   "key": "格調",
+   "value": "ge2 diao4"
+  },
+  {
+   "key": "稳重",
+   "value": "wen3 zhong4"
+  },
+  {
+   "key": "穩重",
+   "value": "wen3 zhong4"
+  },
+  {
+   "key": "语调",
+   "value": "yu3 diao4"
+  },
+  {
+   "key": "語調",
+   "value": "yu3 diao4"
+  },
+  {
+   "key": "退还",
+   "value": "tui4 huan2"
+  },
+  {
+   "key": "退還",
+   "value": "tui4 huan2"
+  },
+  {
+   "key": "长乐",
+   "value": "chang2 le4"
+  },
+  {
+   "key": "長樂",
+   "value": "chang2 le4"
+  },
+  {
+   "key": "饼干",
+   "value": "bing3 gan1"
+  },
+  {
+   "key": "餅乾",
+   "value": "bing3 gan1"
+  },
+  {
+   "key": "兴修",
+   "value": "xing1 xiu1"
+  },
+  {
+   "key": "興修",
+   "value": "xing1 xiu1"
+  },
+  {
+   "key": "切合",
+   "value": "qie4 he2"
+  },
+  {
+   "key": "建行",
+   "value": "jian4 hang2"
+  },
+  {
+   "key": "不为人知",
+   "value": "bu4 wei2 ren2 zhi1"
+  },
+  {
+   "key": "不為人知",
+   "value": "bu4 wei2 ren2 zhi1"
+  },
+  {
+   "key": "乐府",
+   "value": "yue4 fu3"
+  },
+  {
+   "key": "樂府",
+   "value": "yue4 fu3"
+  },
+  {
+   "key": "孙行者",
+   "value": "sun1 xing2 zhe3"
+  },
+  {
+   "key": "孫行者",
+   "value": "sun1 xing2 zhe3"
+  },
+  {
+   "key": "离别",
+   "value": "li2 bie2"
+  },
+  {
+   "key": "離別",
+   "value": "li2 bie2"
+  },
+  {
+   "key": "音调",
+   "value": "yin1 diao4"
+  },
+  {
+   "key": "音調",
+   "value": "yin1 diao4"
+  },
+  {
+   "key": "假山",
+   "value": "jia3 shan1"
+  },
+  {
+   "key": "差使",
+   "value": "chai1 shi3"
+  },
+  {
+   "key": "过重",
+   "value": "guo4 zhong4"
+  },
+  {
+   "key": "過重",
+   "value": "guo4 zhong4"
+  },
+  {
+   "key": "别提",
+   "value": "bie2 ti2"
+  },
+  {
+   "key": "別提",
+   "value": "bie2 ti2"
+  },
+  {
+   "key": "发球",
+   "value": "fa1 qiu2"
+  },
+  {
+   "key": "發球",
+   "value": "fa1 qiu2"
+  },
+  {
+   "key": "变种",
+   "value": "bian4 zhong3"
+  },
+  {
+   "key": "變種",
+   "value": "bian4 zhong3"
+  },
+  {
+   "key": "合为",
+   "value": "he2 wei2"
+  },
+  {
+   "key": "合為",
+   "value": "he2 wei2"
+  },
+  {
+   "key": "增长点",
+   "value": "zeng1 zhang3 dian3"
+  },
+  {
+   "key": "增長點",
+   "value": "zeng1 zhang3 dian3"
+  },
+  {
+   "key": "中国银行",
+   "value": "zhong1 guo2 yin2 hang2"
+  },
+  {
+   "key": "中國銀行",
+   "value": "zhong1 guo2 yin2 hang2"
+  },
+  {
+   "key": "兴冲冲",
+   "value": "xing4 chong1 chong1"
+  },
+  {
+   "key": "興沖沖",
+   "value": "xing4 chong1 chong1"
+  },
+  {
+   "key": "合理性",
+   "value": "he2 li3 xing4"
+  },
+  {
+   "key": "用量",
+   "value": "yong4 liang4"
+  },
+  {
+   "key": "等同",
+   "value": "deng3 tong2"
+  },
+  {
+   "key": "重赏",
+   "value": "zhong4 shang3"
+  },
+  {
+   "key": "重賞",
+   "value": "zhong4 shang3"
+  },
+  {
+   "key": "长石",
+   "value": "chang2 shi2"
+  },
+  {
+   "key": "長石",
+   "value": "chang2 shi2"
+  },
+  {
+   "key": "一朝",
+   "value": "yi1 zhao1"
+  },
+  {
+   "key": "干涸",
+   "value": "gan1 he2"
+  },
+  {
+   "key": "乾涸",
+   "value": "gan1 he2"
+  },
+  {
+   "key": "纤细",
+   "value": "xian1 xi4"
+  },
+  {
+   "key": "纖細",
+   "value": "xian1 xi4"
+  },
+  {
+   "key": "计数",
+   "value": "ji4 shu4"
+  },
+  {
+   "key": "計數",
+   "value": "ji4 shu4"
+  },
+  {
+   "key": "调任",
+   "value": "diao4 ren4"
+  },
+  {
+   "key": "調任",
+   "value": "diao4 ren4"
+  },
+  {
+   "key": "别有用心",
+   "value": "bie2 you3 yong4 xin1"
+  },
+  {
+   "key": "別有用心",
+   "value": "bie2 you3 yong4 xin1"
+  },
+  {
+   "key": "估量",
+   "value": "gu1 liang2"
+  },
+  {
+   "key": "分子量",
+   "value": "fen1 zi3 liang4"
+  },
+  {
+   "key": "名不虚传",
+   "value": "ming2 bu4 xu1 chuan2"
+  },
+  {
+   "key": "名不虛傳",
+   "value": "ming2 bu4 xu1 chuan2"
+  },
+  {
+   "key": "放假",
+   "value": "fang4 jia4"
+  },
+  {
+   "key": "脑壳",
+   "value": "nao3 ke2"
+  },
+  {
+   "key": "腦殼",
+   "value": "nao3 ke2"
+  },
+  {
+   "key": "假象",
+   "value": "jia3 xiang4"
+  },
+  {
+   "key": "合约",
+   "value": "he2 yue1"
+  },
+  {
+   "key": "合約",
+   "value": "he2 yue1"
+  },
+  {
+   "key": "同仇敌忾",
+   "value": "tong2 chou2 di2 kai4"
+  },
+  {
+   "key": "同仇敵愾",
+   "value": "tong2 chou2 di2 kai4"
+  },
+  {
+   "key": "器重",
+   "value": "qi4 zhong4"
+  },
+  {
+   "key": "四合院",
+   "value": "si4 he2 yuan4"
+  },
+  {
+   "key": "妄为",
+   "value": "wang4 wei2"
+  },
+  {
+   "key": "妄為",
+   "value": "wang4 wei2"
+  },
+  {
+   "key": "起哄",
+   "value": "qi3 hong4"
+  },
+  {
+   "key": "起鬨",
+   "value": "qi3 hong4"
+  },
+  {
+   "key": "长者",
+   "value": "zhang3 zhe3"
+  },
+  {
+   "key": "長者",
+   "value": "zhang3 zhe3"
+  },
+  {
+   "key": "巴尔干",
+   "value": "ba1 er3 gan4"
+  },
+  {
+   "key": "巴爾幹",
+   "value": "ba1 er3 gan4"
+  },
+  {
+   "key": "挨次",
+   "value": "ai1 ci4"
+  },
+  {
+   "key": "签发",
+   "value": "qian1 fa1"
+  },
+  {
+   "key": "簽發",
+   "value": "qian1 fa1"
+  },
+  {
+   "key": "银行业",
+   "value": "yin2 hang2 ye4"
+  },
+  {
+   "key": "銀行業",
+   "value": "yin2 hang2 ye4"
+  },
+  {
+   "key": "专长",
+   "value": "zhuan1 chang2"
+  },
+  {
+   "key": "專長",
+   "value": "zhuan1 chang2"
+  },
+  {
+   "key": "劝降",
+   "value": "quan4 xiang2"
+  },
+  {
+   "key": "勸降",
+   "value": "quan4 xiang2"
+  },
+  {
+   "key": "发声",
+   "value": "fa1 sheng1"
+  },
+  {
+   "key": "發聲",
+   "value": "fa1 sheng1"
+  },
+  {
+   "key": "矢量",
+   "value": "shi3 liang4"
+  },
+  {
+   "key": "笨重",
+   "value": "ben4 zhong4"
+  },
+  {
+   "key": "荷包",
+   "value": "he2 bao1"
+  },
+  {
+   "key": "藏语",
+   "value": "zang4 yu3"
+  },
+  {
+   "key": "藏語",
+   "value": "zang4 yu3"
+  },
+  {
+   "key": "转交",
+   "value": "zhuan3 jiao1"
+  },
+  {
+   "key": "轉交",
+   "value": "zhuan3 jiao1"
+  },
+  {
+   "key": "南朝鲜",
+   "value": "nan2 chao2 xian3"
+  },
+  {
+   "key": "南朝鮮",
+   "value": "nan2 chao2 xian3"
+  },
+  {
+   "key": "印发",
+   "value": "yin4 fa1"
+  },
+  {
+   "key": "印發",
+   "value": "yin4 fa1"
+  },
+  {
+   "key": "假意",
+   "value": "jia3 yi4"
+  },
+  {
+   "key": "告发",
+   "value": "gao4 fa1"
+  },
+  {
+   "key": "告發",
+   "value": "gao4 fa1"
+  },
+  {
+   "key": "数论",
+   "value": "shu4 lun4"
+  },
+  {
+   "key": "數論",
+   "value": "shu4 lun4"
+  },
+  {
+   "key": "世界银行",
+   "value": "shi4 jie4 yin2 hang2"
+  },
+  {
+   "key": "世界銀行",
+   "value": "shi4 jie4 yin2 hang2"
+  },
+  {
+   "key": "何为",
+   "value": "he2 wei2"
+  },
+  {
+   "key": "何為",
+   "value": "he2 wei2"
+  },
+  {
+   "key": "别致",
+   "value": "bie2 zhi4"
+  },
+  {
+   "key": "別緻",
+   "value": "bie2 zhi4"
+  },
+  {
+   "key": "朝见",
+   "value": "chao2 jian4"
+  },
+  {
+   "key": "朝見",
+   "value": "chao2 jian4"
+  },
+  {
+   "key": "查问",
+   "value": "cha2 wen4"
+  },
+  {
+   "key": "查問",
+   "value": "cha2 wen4"
+  },
+  {
+   "key": "种植园",
+   "value": "zhong4 zhi2 yuan2"
+  },
+  {
+   "key": "種植園",
+   "value": "zhong4 zhi2 yuan2"
+  },
+  {
+   "key": "军兵种",
+   "value": "jun1 bing1 zhong3"
+  },
+  {
+   "key": "軍兵種",
+   "value": "jun1 bing1 zhong3"
+  },
+  {
+   "key": "复合材料",
+   "value": "fu4 he2 cai2 liao4"
+  },
+  {
+   "key": "複合材料",
+   "value": "fu4 he2 cai2 liao4"
+  },
+  {
+   "key": "约合",
+   "value": "yue1 he2"
+  },
+  {
+   "key": "約合",
+   "value": "yue1 he2"
+  },
+  {
+   "key": "自重",
+   "value": "zi4 zhong4"
+  },
+  {
+   "key": "舰只",
+   "value": "jian4 zhi1"
+  },
+  {
+   "key": "艦隻",
+   "value": "jian4 zhi1"
+  },
+  {
+   "key": "良种",
+   "value": "liang2 zhong3"
+  },
+  {
+   "key": "良種",
+   "value": "liang2 zhong3"
+  },
+  {
+   "key": "参演",
+   "value": "can1 yan3"
+  },
+  {
+   "key": "參演",
+   "value": "can1 yan3"
+  },
+  {
+   "key": "讨价还价",
+   "value": "tao3 jia4 huan2 jia4"
+  },
+  {
+   "key": "討價還價",
+   "value": "tao3 jia4 huan2 jia4"
+  },
+  {
+   "key": "辎重",
+   "value": "zi1 zhong4"
+  },
+  {
+   "key": "輜重",
+   "value": "zi1 zhong4"
+  },
+  {
+   "key": "为数不多",
+   "value": "wei2 shu4 bu4 duo1"
+  },
+  {
+   "key": "為數不多",
+   "value": "wei2 shu4 bu4 duo1"
+  },
+  {
+   "key": "前仆后继",
+   "value": "qian2 pu1 hou4 ji4"
+  },
+  {
+   "key": "前仆後繼",
+   "value": "qian2 pu1 hou4 ji4"
+  },
+  {
+   "key": "发芽",
+   "value": "fa1 ya2"
+  },
+  {
+   "key": "發芽",
+   "value": "fa1 ya2"
+  },
+  {
+   "key": "常量",
+   "value": "chang2 liang4"
+  },
+  {
+   "key": "桅杆",
+   "value": "wei2 gan1"
+  },
+  {
+   "key": "种菜",
+   "value": "zhong4 cai4"
+  },
+  {
+   "key": "種菜",
+   "value": "zhong4 cai4"
+  },
+  {
+   "key": "联合体",
+   "value": "lian2 he2 ti3"
+  },
+  {
+   "key": "聯合體",
+   "value": "lian2 he2 ti3"
+  },
+  {
+   "key": "赔率",
+   "value": "pei2 lv4"
+  },
+  {
+   "key": "賠率",
+   "value": "pei2 lv4"
+  },
+  {
+   "key": "合编",
+   "value": "he2 bian1"
+  },
+  {
+   "key": "合編",
+   "value": "he2 bian1"
+  },
+  {
+   "key": "合金钢",
+   "value": "he2 jin1 gang1"
+  },
+  {
+   "key": "合金鋼",
+   "value": "he2 jin1 gang1"
+  },
+  {
+   "key": "恶行",
+   "value": "e4 xing2"
+  },
+  {
+   "key": "惡行",
+   "value": "e4 xing2"
+  },
+  {
+   "key": "代数学",
+   "value": "dai4 shu4 xue2"
+  },
+  {
+   "key": "代數學",
+   "value": "dai4 shu4 xue2"
+  },
+  {
+   "key": "周朝",
+   "value": "zhou1 chao2"
+  },
+  {
+   "key": "百合",
+   "value": "bai3 he2"
+  },
+  {
+   "key": "稀薄",
+   "value": "xi1 bo2"
+  },
+  {
+   "key": "造假",
+   "value": "zao4 jia3"
+  },
+  {
+   "key": "深藏",
+   "value": "shen1 cang2"
+  },
+  {
+   "key": "翻转",
+   "value": "fan1 zhuan3"
+  },
+  {
+   "key": "翻轉",
+   "value": "fan1 zhuan3"
+  },
+  {
+   "key": "北朝",
+   "value": "bei3 chao2"
+  },
+  {
+   "key": "发落",
+   "value": "fa1 luo4"
+  },
+  {
+   "key": "發落",
+   "value": "fa1 luo4"
+  },
+  {
+   "key": "同乡",
+   "value": "tong2 xiang1"
+  },
+  {
+   "key": "同鄉",
+   "value": "tong2 xiang1"
+  },
+  {
+   "key": "惊觉",
+   "value": "jing1 jue2"
+  },
+  {
+   "key": "驚覺",
+   "value": "jing1 jue2"
+  },
+  {
+   "key": "有朝一日",
+   "value": "you3 zhao1 yi1 ri4"
+  },
+  {
+   "key": "发麻",
+   "value": "fa1 ma2"
+  },
+  {
+   "key": "發麻",
+   "value": "fa1 ma2"
+  },
+  {
+   "key": "同种",
+   "value": "tong2 zhong3"
+  },
+  {
+   "key": "同種",
+   "value": "tong2 zhong3"
+  },
+  {
+   "key": "色调",
+   "value": "se4 diao4"
+  },
+  {
+   "key": "色調",
+   "value": "se4 diao4"
+  },
+  {
+   "key": "表率",
+   "value": "biao3 shuai4"
+  },
+  {
+   "key": "中央银行",
+   "value": "zhong1 yang1 yin2 hang2"
+  },
+  {
+   "key": "中央銀行",
+   "value": "zhong1 yang1 yin2 hang2"
+  },
+  {
+   "key": "兵种",
+   "value": "bing1 zhong3"
+  },
+  {
+   "key": "兵種",
+   "value": "bing1 zhong3"
+  },
+  {
+   "key": "分发",
+   "value": "fen1 fa1"
+  },
+  {
+   "key": "分發",
+   "value": "fen1 fa1"
+  },
+  {
+   "key": "各行各业",
+   "value": "ge4 hang2 ge4 ye4"
+  },
+  {
+   "key": "各行各業",
+   "value": "ge4 hang2 ge4 ye4"
+  },
+  {
+   "key": "大兴",
+   "value": "da4 xing1"
+  },
+  {
+   "key": "大興",
+   "value": "da4 xing1"
+  },
+  {
+   "key": "连发",
+   "value": "lian2 fa1"
+  },
+  {
+   "key": "連發",
+   "value": "lian2 fa1"
+  },
+  {
+   "key": "重者",
+   "value": "zhong4 zhe3"
+  },
+  {
+   "key": "调试",
+   "value": "tiao2 shi4"
+  },
+  {
+   "key": "調試",
+   "value": "tiao2 shi4"
+  },
+  {
+   "key": "亚种",
+   "value": "ya4 zhong3"
+  },
+  {
+   "key": "亞種",
+   "value": "ya4 zhong3"
+  },
+  {
+   "key": "合著",
+   "value": "he2 zhu4"
+  },
+  {
+   "key": "同化",
+   "value": "tong2 hua4"
+  },
+  {
+   "key": "国别",
+   "value": "guo2 bie2"
+  },
+  {
+   "key": "國別",
+   "value": "guo2 bie2"
+  },
+  {
+   "key": "差一点",
+   "value": "cha4 yi4 dian3"
+  },
+  {
+   "key": "差一點",
+   "value": "cha4 yi4 dian3"
+  },
+  {
+   "key": "招降",
+   "value": "zhao1 xiang2"
+  },
+  {
+   "key": "胡萝卜素",
+   "value": "hu2 luo2 bo5 su4"
+  },
+  {
+   "key": "胡蘿蔔素",
+   "value": "hu2 luo2 bo5 su4"
+  },
+  {
+   "key": "传单",
+   "value": "chuan2 dan1"
+  },
+  {
+   "key": "傳單",
+   "value": "chuan2 dan1"
+  },
+  {
+   "key": "参与者",
+   "value": "can1 yu4 zhe3"
+  },
+  {
+   "key": "參與者",
+   "value": "can1 yu4 zhe3"
+  },
+  {
+   "key": "参议员",
+   "value": "can1 yi4 yuan2"
+  },
+  {
+   "key": "參議員",
+   "value": "can1 yi4 yuan2"
+  },
+  {
+   "key": "外省",
+   "value": "wai4 sheng3"
+  },
+  {
+   "key": "有种",
+   "value": "you3 zhong3"
+  },
+  {
+   "key": "有種",
+   "value": "you3 zhong3"
+  },
+  {
+   "key": "病症",
+   "value": "bing4 zheng4"
+  },
+  {
+   "key": "重炮",
+   "value": "zhong4 pao4"
+  },
+  {
+   "key": "九重",
+   "value": "jiu3 chong2"
+  },
+  {
+   "key": "传译",
+   "value": "chuan2 yi4"
+  },
+  {
+   "key": "傳譯",
+   "value": "chuan2 yi4"
+  },
+  {
+   "key": "同济大学",
+   "value": "tong2 ji4 da4 xue2"
+  },
+  {
+   "key": "同濟大學",
+   "value": "tong2 ji4 da4 xue2"
+  },
+  {
+   "key": "干警",
+   "value": "gan4 jing3"
+  },
+  {
+   "key": "幹警",
+   "value": "gan4 jing3"
+  },
+  {
+   "key": "水浒传",
+   "value": "shui3 hu3 zhuan4"
+  },
+  {
+   "key": "水滸傳",
+   "value": "shui3 hu3 zhuan4"
+  },
+  {
+   "key": "病重",
+   "value": "bing4 zhong4"
+  },
+  {
+   "key": "自觉性",
+   "value": "zi4 jue2 xing4"
+  },
+  {
+   "key": "自覺性",
+   "value": "zi4 jue2 xing4"
+  },
+  {
+   "key": "负载",
+   "value": "fu4 zai4"
+  },
+  {
+   "key": "負載",
+   "value": "fu4 zai4"
+  },
+  {
+   "key": "转告",
+   "value": "zhuan3 gao4"
+  },
+  {
+   "key": "轉告",
+   "value": "zhuan3 gao4"
+  },
+  {
+   "key": "转接",
+   "value": "zhuan3 jie1"
+  },
+  {
+   "key": "轉接",
+   "value": "zhuan3 jie1"
+  },
+  {
+   "key": "以人为本",
+   "value": "yi3 ren2 wei2 ben3"
+  },
+  {
+   "key": "以人為本",
+   "value": "yi3 ren2 wei2 ben3"
+  },
+  {
+   "key": "倒数",
+   "value": "dao4 shu3"
+  },
+  {
+   "key": "倒數",
+   "value": "dao4 shu3"
+  },
+  {
+   "key": "假借",
+   "value": "jia3 jie4"
+  },
+  {
+   "key": "合二为一",
+   "value": "he2 er4 wei2 yi1"
+  },
+  {
+   "key": "合二為一",
+   "value": "he2 er4 wei2 yi1"
+  },
+  {
+   "key": "归降",
+   "value": "gui1 xiang2"
+  },
+  {
+   "key": "歸降",
+   "value": "gui1 xiang2"
+  },
+  {
+   "key": "旅长",
+   "value": "lv3 zhang3"
+  },
+  {
+   "key": "旅長",
+   "value": "lv3 zhang3"
+  },
+  {
+   "key": "降级",
+   "value": "jiang4 ji2"
+  },
+  {
+   "key": "降級",
+   "value": "jiang4 ji2"
+  },
+  {
+   "key": "限量",
+   "value": "xian4 liang4"
+  },
+  {
+   "key": "发言权",
+   "value": "fa1 yan2 quan2"
+  },
+  {
+   "key": "發言權",
+   "value": "fa1 yan2 quan2"
+  },
+  {
+   "key": "含沙量",
+   "value": "han2 sha1 liang4"
+  },
+  {
+   "key": "复数",
+   "value": "fu4 shu4"
+  },
+  {
+   "key": "複數",
+   "value": "fu4 shu4"
+  },
+  {
+   "key": "幸灾乐祸",
+   "value": "xing4 zai1 le4 huo4"
+  },
+  {
+   "key": "幸災樂禍",
+   "value": "xing4 zai1 le4 huo4"
+  },
+  {
+   "key": "重逢",
+   "value": "chong2 feng2"
+  },
+  {
+   "key": "同性恋",
+   "value": "tong2 xing4 lian4"
+  },
+  {
+   "key": "同性戀",
+   "value": "tong2 xing4 lian4"
+  },
+  {
+   "key": "器乐",
+   "value": "qi4 yue4"
+  },
+  {
+   "key": "器樂",
+   "value": "qi4 yue4"
+  },
+  {
+   "key": "流转",
+   "value": "liu2 zhuan3"
+  },
+  {
+   "key": "流轉",
+   "value": "liu2 zhuan3"
+  },
+  {
+   "key": "小行星",
+   "value": "xiao3 xing2 xing1"
+  },
+  {
+   "key": "恶战",
+   "value": "e4 zhan4"
+  },
+  {
+   "key": "惡戰",
+   "value": "e4 zhan4"
+  },
+  {
+   "key": "查尔斯",
+   "value": "cha2 er3 si1"
+  },
+  {
+   "key": "查爾斯",
+   "value": "cha2 er3 si1"
+  },
+  {
+   "key": "转马",
+   "value": "zhuan3 ma3"
+  },
+  {
+   "key": "轉馬",
+   "value": "zhuan3 ma3"
+  },
+  {
+   "key": "追查",
+   "value": "zhui1 cha2"
+  },
+  {
+   "key": "合围",
+   "value": "he2 wei2"
+  },
+  {
+   "key": "合圍",
+   "value": "he2 wei2"
+  },
+  {
+   "key": "同盟国",
+   "value": "tong2 meng2 guo2"
+  },
+  {
+   "key": "同盟國",
+   "value": "tong2 meng2 guo2"
+  },
+  {
+   "key": "滑行",
+   "value": "hua2 xing2"
+  },
+  {
+   "key": "传染性",
+   "value": "chuan2 ran3 xing4"
+  },
+  {
+   "key": "傳染性",
+   "value": "chuan2 ran3 xing4"
+  },
+  {
+   "key": "参量",
+   "value": "can1 liang4"
+  },
+  {
+   "key": "參量",
+   "value": "can1 liang4"
+  },
+  {
+   "key": "合体",
+   "value": "he2 ti3"
+  },
+  {
+   "key": "合體",
+   "value": "he2 ti3"
+  },
+  {
+   "key": "旋即",
+   "value": "xuan2 ji2"
+  },
+  {
+   "key": "算数",
+   "value": "suan4 shu4"
+  },
+  {
+   "key": "算數",
+   "value": "suan4 shu4"
+  },
+  {
+   "key": "轻率",
+   "value": "qing1 shuai4"
+  },
+  {
+   "key": "輕率",
+   "value": "qing1 shuai4"
+  },
+  {
+   "key": "长工",
+   "value": "chang2 gong1"
+  },
+  {
+   "key": "長工",
+   "value": "chang2 gong1"
+  },
+  {
+   "key": "扎扎实实",
+   "value": "zha1 zha5 shi2 shi2"
+  },
+  {
+   "key": "紮紮實實",
+   "value": "zha1 zha5 shi2 shi2"
+  },
+  {
+   "key": "旅行者",
+   "value": "lv3 xing2 zhe3"
+  },
+  {
+   "key": "焕发",
+   "value": "huan4 fa1"
+  },
+  {
+   "key": "煥發",
+   "value": "huan4 fa1"
+  },
+  {
+   "key": "耦合",
+   "value": "ou3 he2"
+  },
+  {
+   "key": "转世",
+   "value": "zhuan3 shi4"
+  },
+  {
+   "key": "轉世",
+   "value": "zhuan3 shi4"
+  },
+  {
+   "key": "重金",
+   "value": "zhong4 jin1"
+  },
+  {
+   "key": "收益率",
+   "value": "shou1 yi4 lv4"
+  },
+  {
+   "key": "调侃",
+   "value": "tiao2 kan3"
+  },
+  {
+   "key": "調侃",
+   "value": "tiao2 kan3"
+  },
+  {
+   "key": "长啸",
+   "value": "chang2 xiao4"
+  },
+  {
+   "key": "長嘯",
+   "value": "chang2 xiao4"
+  },
+  {
+   "key": "中长期",
+   "value": "zhong1 chang2 qi1"
+  },
+  {
+   "key": "中長期",
+   "value": "zhong1 chang2 qi1"
+  },
+  {
+   "key": "合法性",
+   "value": "he2 fa3 xing4"
+  },
+  {
+   "key": "查获",
+   "value": "cha2 huo4"
+  },
+  {
+   "key": "查獲",
+   "value": "cha2 huo4"
+  },
+  {
+   "key": "毛利率",
+   "value": "mao2 li4 lv4"
+  },
+  {
+   "key": "舰长",
+   "value": "jian4 zhang3"
+  },
+  {
+   "key": "艦長",
+   "value": "jian4 zhang3"
+  },
+  {
+   "key": "调停",
+   "value": "tiao2 ting2"
+  },
+  {
+   "key": "調停",
+   "value": "tiao2 ting2"
+  },
+  {
+   "key": "精干",
+   "value": "jing1 gan4"
+  },
+  {
+   "key": "精幹",
+   "value": "jing1 gan4"
+  },
+  {
+   "key": "躲藏",
+   "value": "duo3 cang2"
+  },
+  {
+   "key": "高差",
+   "value": "gao1 cha4"
+  },
+  {
+   "key": "反差",
+   "value": "fan3 cha4"
+  },
+  {
+   "key": "折射率",
+   "value": "zhe2 she4 lv4"
+  },
+  {
+   "key": "特长生",
+   "value": "te4 chang2 sheng1"
+  },
+  {
+   "key": "特長生",
+   "value": "te4 chang2 sheng1"
+  },
+  {
+   "key": "下行",
+   "value": "xia4 xing2"
+  },
+  {
+   "key": "勘查",
+   "value": "kan1 cha2"
+  },
+  {
+   "key": "发型",
+   "value": "fa4 xing2"
+  },
+  {
+   "key": "髮型",
+   "value": "fa4 xing2"
+  },
+  {
+   "key": "微薄",
+   "value": "wei1 bo2"
+  },
+  {
+   "key": "转业",
+   "value": "zhuan3 ye4"
+  },
+  {
+   "key": "轉業",
+   "value": "zhuan3 ye4"
+  },
+  {
+   "key": "发白",
+   "value": "fa1 bai2"
+  },
+  {
+   "key": "發白",
+   "value": "fa1 bai2"
+  },
+  {
+   "key": "扎根",
+   "value": "zha1 gen1"
+  },
+  {
+   "key": "紮根",
+   "value": "zha1 gen1"
+  },
+  {
+   "key": "乐章",
+   "value": "yue4 zhang1"
+  },
+  {
+   "key": "樂章",
+   "value": "yue4 zhang1"
+  },
+  {
+   "key": "假想",
+   "value": "jia3 xiang3"
+  },
+  {
+   "key": "别管",
+   "value": "bie2 guan3"
+  },
+  {
+   "key": "別管",
+   "value": "bie2 guan3"
+  },
+  {
+   "key": "同仁",
+   "value": "tong2 ren2"
+  },
+  {
+   "key": "浅薄",
+   "value": "qian3 bo2"
+  },
+  {
+   "key": "淺薄",
+   "value": "qian3 bo2"
+  },
+  {
+   "key": "顺差",
+   "value": "shun4 cha1"
+  },
+  {
+   "key": "順差",
+   "value": "shun4 cha1"
+  },
+  {
+   "key": "严重性",
+   "value": "yan2 zhong4 xing4"
+  },
+  {
+   "key": "嚴重性",
+   "value": "yan2 zhong4 xing4"
+  },
+  {
+   "key": "临行",
+   "value": "lin2 xing2"
+  },
+  {
+   "key": "臨行",
+   "value": "lin2 xing2"
+  },
+  {
+   "key": "乌干达",
+   "value": "wu1 gan1 da2"
+  },
+  {
+   "key": "烏干達",
+   "value": "wu1 gan1 da2"
+  },
+  {
+   "key": "先发制人",
+   "value": "xian1 fa1 zhi4 ren2"
+  },
+  {
+   "key": "先發制人",
+   "value": "xian1 fa1 zhi4 ren2"
+  },
+  {
+   "key": "天朝",
+   "value": "tian1 chao2"
+  },
+  {
+   "key": "恶魔",
+   "value": "e4 mo2"
+  },
+  {
+   "key": "惡魔",
+   "value": "e4 mo2"
+  },
+  {
+   "key": "调子",
+   "value": "diao4 zi5"
+  },
+  {
+   "key": "調子",
+   "value": "diao4 zi5"
+  },
+  {
+   "key": "兴兵",
+   "value": "xing1 bing1"
+  },
+  {
+   "key": "興兵",
+   "value": "xing1 bing1"
+  },
+  {
+   "key": "心中有数",
+   "value": "xin1 zhong1 you3 shu4"
+  },
+  {
+   "key": "心中有數",
+   "value": "xin1 zhong1 you3 shu4"
+  },
+  {
+   "key": "意味深长",
+   "value": "yi4 wei4 shen1 chang2"
+  },
+  {
+   "key": "意味深長",
+   "value": "yi4 wei4 shen1 chang2"
+  },
+  {
+   "key": "行不通",
+   "value": "xing2 bu4 tong1"
+  },
+  {
+   "key": "转子",
+   "value": "zhuan4 zi3"
+  },
+  {
+   "key": "轉子",
+   "value": "zhuan4 zi3"
+  },
+  {
+   "key": "重振",
+   "value": "chong2 zhen4"
+  },
+  {
+   "key": "参拜",
+   "value": "can1 bai4"
+  },
+  {
+   "key": "參拜",
+   "value": "can1 bai4"
+  },
+  {
+   "key": "蒙古人种",
+   "value": "meng3 gu3 ren2 zhong3"
+  },
+  {
+   "key": "蒙古人種",
+   "value": "meng3 gu3 ren2 zhong3"
+  },
+  {
+   "key": "钦差大臣",
+   "value": "qin1 chai1 da4 chen2"
+  },
+  {
+   "key": "欽差大臣",
+   "value": "qin1 chai1 da4 chen2"
+  },
+  {
+   "key": "举重",
+   "value": "ju3 zhong4"
+  },
+  {
+   "key": "舉重",
+   "value": "ju3 zhong4"
+  },
+  {
+   "key": "享乐",
+   "value": "xiang3 le4"
+  },
+  {
+   "key": "享樂",
+   "value": "xiang3 le4"
+  },
+  {
+   "key": "岁数",
+   "value": "sui4 shu4"
+  },
+  {
+   "key": "歲數",
+   "value": "sui4 shu4"
+  },
+  {
+   "key": "概率论",
+   "value": "gai4 lv4 lun4"
+  },
+  {
+   "key": "概率論",
+   "value": "gai4 lv4 lun4"
+  },
+  {
+   "key": "礼数",
+   "value": "li3 shu4"
+  },
+  {
+   "key": "禮數",
+   "value": "li3 shu4"
+  },
+  {
+   "key": "转悠",
+   "value": "zhuan4 you1"
+  },
+  {
+   "key": "轉悠",
+   "value": "zhuan4 you1"
+  },
+  {
+   "key": "部长会议",
+   "value": "bu4 zhang3 hui4 yi4"
+  },
+  {
+   "key": "部長會議",
+   "value": "bu4 zhang3 hui4 yi4"
+  },
+  {
+   "key": "多发",
+   "value": "duo1 fa1"
+  },
+  {
+   "key": "多發",
+   "value": "duo1 fa1"
+  },
+  {
+   "key": "躬身行礼",
+   "value": "gong1 shen1 xing2 li3"
+  },
+  {
+   "key": "躬身行禮",
+   "value": "gong1 shen1 xing2 li3"
+  },
+  {
+   "key": "传神",
+   "value": "chuan2 shen2"
+  },
+  {
+   "key": "傳神",
+   "value": "chuan2 shen2"
+  },
+  {
+   "key": "干练",
+   "value": "gan4 lian4"
+  },
+  {
+   "key": "幹練",
+   "value": "gan4 lian4"
+  },
+  {
+   "key": "金发",
+   "value": "jin1 fa4"
+  },
+  {
+   "key": "金髮",
+   "value": "jin1 fa4"
+  },
+  {
+   "key": "同属",
+   "value": "tong2 shu3"
+  },
+  {
+   "key": "同屬",
+   "value": "tong2 shu3"
+  },
+  {
+   "key": "打假",
+   "value": "da3 jia3"
+  },
+  {
+   "key": "通行证",
+   "value": "tong1 xing2 zheng4"
+  },
+  {
+   "key": "通行證",
+   "value": "tong1 xing2 zheng4"
+  },
+  {
+   "key": "酒量",
+   "value": "jiu3 liang4"
+  },
+  {
+   "key": "长效",
+   "value": "chang2 xiao4"
+  },
+  {
+   "key": "長效",
+   "value": "chang2 xiao4"
+  },
+  {
+   "key": "兴奋剂",
+   "value": "xing1 fen4 ji4"
+  },
+  {
+   "key": "興奮劑",
+   "value": "xing1 fen4 ji4"
+  },
+  {
+   "key": "冤假错案",
+   "value": "yuan1 jia3 cuo4 an4"
+  },
+  {
+   "key": "冤假錯案",
+   "value": "yuan1 jia3 cuo4 an4"
+  },
+  {
+   "key": "别称",
+   "value": "bie2 cheng1"
+  },
+  {
+   "key": "別稱",
+   "value": "bie2 cheng1"
+  },
+  {
+   "key": "远行",
+   "value": "yuan3 xing2"
+  },
+  {
+   "key": "遠行",
+   "value": "yuan3 xing2"
+  },
+  {
+   "key": "重回",
+   "value": "chong2 hui2"
+  },
+  {
+   "key": "刻薄",
+   "value": "ke4 bo2"
+  },
+  {
+   "key": "宁为玉碎",
+   "value": "ning4 wei2 yu4 sui4"
+  },
+  {
+   "key": "寧為玉碎",
+   "value": "ning4 wei2 yu4 sui4"
+  },
+  {
+   "key": "引种",
+   "value": "yin3 zhong3"
+  },
+  {
+   "key": "引種",
+   "value": "yin3 zhong3"
+  },
+  {
+   "key": "憎恶",
+   "value": "zeng1 wu4"
+  },
+  {
+   "key": "憎惡",
+   "value": "zeng1 wu4"
+  },
+  {
+   "key": "戴高乐",
+   "value": "dai4 gao1 le4"
+  },
+  {
+   "key": "戴高樂",
+   "value": "dai4 gao1 le4"
+  },
+  {
+   "key": "有生力量",
+   "value": "you3 sheng1 li4 liang4"
+  },
+  {
+   "key": "相合",
+   "value": "xiang1 he2"
+  },
+  {
+   "key": "调理",
+   "value": "tiao2 li3"
+  },
+  {
+   "key": "調理",
+   "value": "tiao2 li3"
+  },
+  {
+   "key": "长枪",
+   "value": "chang2 qiang1"
+  },
+  {
+   "key": "長槍",
+   "value": "chang2 qiang1"
+  },
+  {
+   "key": "执著",
+   "value": "zhi2 zhuo2"
+  },
+  {
+   "key": "執著",
+   "value": "zhi2 zhuo2"
+  },
+  {
+   "key": "朝觐",
+   "value": "chao2 jin4"
+  },
+  {
+   "key": "朝覲",
+   "value": "chao2 jin4"
+  },
+  {
+   "key": "素数",
+   "value": "su4 shu4"
+  },
+  {
+   "key": "素數",
+   "value": "su4 shu4"
+  },
+  {
+   "key": "倚重",
+   "value": "yi3 zhong4"
+  },
+  {
+   "key": "同堂",
+   "value": "tong2 tang2"
+  },
+  {
+   "key": "同姓",
+   "value": "tong2 xing4"
+  },
+  {
+   "key": "家数",
+   "value": "jia1 shu4"
+  },
+  {
+   "key": "家數",
+   "value": "jia1 shu4"
+  },
+  {
+   "key": "祖传",
+   "value": "zu3 chuan2"
+  },
+  {
+   "key": "祖傳",
+   "value": "zu3 chuan2"
+  },
+  {
+   "key": "转给",
+   "value": "zhuan3 gei3"
+  },
+  {
+   "key": "轉給",
+   "value": "zhuan3 gei3"
+  },
+  {
+   "key": "巨著",
+   "value": "ju4 zhu4"
+  },
+  {
+   "key": "鉅著",
+   "value": "ju4 zhu4"
+  },
+  {
+   "key": "重整",
+   "value": "chong2 zheng3"
+  },
+  {
+   "key": "保长",
+   "value": "bao3 zhang3"
+  },
+  {
+   "key": "保長",
+   "value": "bao3 zhang3"
+  },
+  {
+   "key": "公转",
+   "value": "gong1 zhuan4"
+  },
+  {
+   "key": "公轉",
+   "value": "gong1 zhuan4"
+  },
+  {
+   "key": "参议",
+   "value": "can1 yi4"
+  },
+  {
+   "key": "參議",
+   "value": "can1 yi4"
+  },
+  {
+   "key": "症结",
+   "value": "zheng1 jie2"
+  },
+  {
+   "key": "癥結",
+   "value": "zheng1 jie2"
+  },
+  {
+   "key": "霜降",
+   "value": "shuang1 jiang4"
+  },
+  {
+   "key": "储藏",
+   "value": "chu3 cang2"
+  },
+  {
+   "key": "儲藏",
+   "value": "chu3 cang2"
+  },
+  {
+   "key": "判别",
+   "value": "pan4 bie2"
+  },
+  {
+   "key": "判別",
+   "value": "pan4 bie2"
+  },
+  {
+   "key": "合伙人",
+   "value": "he2 huo3 ren2"
+  },
+  {
+   "key": "合夥人",
+   "value": "he2 huo3 ren2"
+  },
+  {
+   "key": "数控",
+   "value": "shu4 kong4"
+  },
+  {
+   "key": "數控",
+   "value": "shu4 kong4"
+  },
+  {
+   "key": "源远流长",
+   "value": "yuan2 yuan3 liu2 chang2"
+  },
+  {
+   "key": "源遠流長",
+   "value": "yuan2 yuan3 liu2 chang2"
+  },
+  {
+   "key": "重症",
+   "value": "zhong4 zheng4"
+  },
+  {
+   "key": "集合论",
+   "value": "ji2 he2 lun4"
+  },
+  {
+   "key": "集合論",
+   "value": "ji2 he2 lun4"
+  },
+  {
+   "key": "不为瓦全",
+   "value": "bu4 wei2 wa3 quan2"
+  },
+  {
+   "key": "不為瓦全",
+   "value": "bu4 wei2 wa3 quan2"
+  },
+  {
+   "key": "传话",
+   "value": "chuan2 hua4"
+  },
+  {
+   "key": "傳話",
+   "value": "chuan2 hua4"
+  },
+  {
+   "key": "查清",
+   "value": "cha2 qing1"
+  },
+  {
+   "key": "后遗症",
+   "value": "hou4 yi2 zheng4"
+  },
+  {
+   "key": "後遺症",
+   "value": "hou4 yi2 zheng4"
+  },
+  {
+   "key": "扫兴",
+   "value": "sao3 xing4"
+  },
+  {
+   "key": "掃興",
+   "value": "sao3 xing4"
+  },
+  {
+   "key": "转手",
+   "value": "zhuan3 shou3"
+  },
+  {
+   "key": "轉手",
+   "value": "zhuan3 shou3"
+  },
+  {
+   "key": "转播",
+   "value": "zhuan3 bo1"
+  },
+  {
+   "key": "轉播",
+   "value": "zhuan3 bo1"
+  },
+  {
+   "key": "重提",
+   "value": "chong2 ti2"
+  },
+  {
+   "key": "钻井",
+   "value": "zuan1 jing3"
+  },
+  {
+   "key": "鑽井",
+   "value": "zuan1 jing3"
+  },
+  {
+   "key": "化合",
+   "value": "hua4 he2"
+  },
+  {
+   "key": "同业",
+   "value": "tong2 ye4"
+  },
+  {
+   "key": "同業",
+   "value": "tong2 ye4"
+  },
+  {
+   "key": "同时代",
+   "value": "tong2 shi2 dai4"
+  },
+  {
+   "key": "同時代",
+   "value": "tong2 shi2 dai4"
+  },
+  {
+   "key": "差价",
+   "value": "cha1 jia4"
+  },
+  {
+   "key": "差價",
+   "value": "cha1 jia4"
+  },
+  {
+   "key": "长史",
+   "value": "zhang3 shi3"
+  },
+  {
+   "key": "長史",
+   "value": "zhang3 shi3"
+  },
+  {
+   "key": "不同寻常",
+   "value": "bu4 tong2 xun2 chang2"
+  },
+  {
+   "key": "不同尋常",
+   "value": "bu4 tong2 xun2 chang2"
+  },
+  {
+   "key": "习以为常",
+   "value": "xi2 yi3 wei2 chang2"
+  },
+  {
+   "key": "習以為常",
+   "value": "xi2 yi3 wei2 chang2"
+  },
+  {
+   "key": "仆役",
+   "value": "pu2 yi4"
+  },
+  {
+   "key": "僕役",
+   "value": "pu2 yi4"
+  },
+  {
+   "key": "同知",
+   "value": "tong2 zhi1"
+  },
+  {
+   "key": "性行为",
+   "value": "xing4 xing2 wei2"
+  },
+  {
+   "key": "性行為",
+   "value": "xing4 xing2 wei2"
+  },
+  {
+   "key": "扣发",
+   "value": "kou4 fa1"
+  },
+  {
+   "key": "扣發",
+   "value": "kou4 fa1"
+  },
+  {
+   "key": "调教",
+   "value": "tiao2 jiao4"
+  },
+  {
+   "key": "調教",
+   "value": "tiao2 jiao4"
+  },
+  {
+   "key": "传开",
+   "value": "chuan2 kai1"
+  },
+  {
+   "key": "傳開",
+   "value": "chuan2 kai1"
+  },
+  {
+   "key": "减数",
+   "value": "jian3 shu4"
+  },
+  {
+   "key": "減數",
+   "value": "jian3 shu4"
+  },
+  {
+   "key": "回心转意",
+   "value": "hui2 xin1 zhuan3 yi4"
+  },
+  {
+   "key": "回心轉意",
+   "value": "hui2 xin1 zhuan3 yi4"
+  },
+  {
+   "key": "胡作非为",
+   "value": "hu2 zuo4 fei1 wei2"
+  },
+  {
+   "key": "胡作非為",
+   "value": "hu2 zuo4 fei1 wei2"
+  },
+  {
+   "key": "辞别",
+   "value": "ci2 bie2"
+  },
+  {
+   "key": "辭別",
+   "value": "ci2 bie2"
+  },
+  {
+   "key": "不以为意",
+   "value": "bu4 yi3 wei2 yi4"
+  },
+  {
+   "key": "不以為意",
+   "value": "bu4 yi3 wei2 yi4"
+  },
+  {
+   "key": "可口可乐",
+   "value": "ke3 kou3 ke3 le4"
+  },
+  {
+   "key": "可口可樂",
+   "value": "ke3 kou3 ke3 le4"
+  },
+  {
+   "key": "家传",
+   "value": "jia1 chuan2"
+  },
+  {
+   "key": "家傳",
+   "value": "jia1 chuan2"
+  },
+  {
+   "key": "工作量",
+   "value": "gong1 zuo4 liang4"
+  },
+  {
+   "key": "总参谋部",
+   "value": "zong3 can1 mou2 bu4"
+  },
+  {
+   "key": "總參謀部",
+   "value": "zong3 can1 mou2 bu4"
+  },
+  {
+   "key": "手背",
+   "value": "shou3 bei4"
+  },
+  {
+   "key": "等量",
+   "value": "deng3 liang4"
+  },
+  {
+   "key": "行将",
+   "value": "xing2 jiang1"
+  },
+  {
+   "key": "行將",
+   "value": "xing2 jiang1"
+  },
+  {
+   "key": "转轨",
+   "value": "zhuan3 gui3"
+  },
+  {
+   "key": "轉軌",
+   "value": "zhuan3 gui3"
+  },
+  {
+   "key": "转轴",
+   "value": "zhuan4 zhou2"
+  },
+  {
+   "key": "轉軸",
+   "value": "zhuan4 zhou2"
+  },
+  {
+   "key": "重机枪",
+   "value": "zhong4 ji1 qiang1"
+  },
+  {
+   "key": "重機槍",
+   "value": "zhong4 ji1 qiang1"
+  },
+  {
+   "key": "公仆",
+   "value": "gong1 pu2"
+  },
+  {
+   "key": "公僕",
+   "value": "gong1 pu2"
+  },
+  {
+   "key": "发火",
+   "value": "fa1 huo3"
+  },
+  {
+   "key": "發火",
+   "value": "fa1 huo3"
+  },
+  {
+   "key": "合奏",
+   "value": "he2 zou4"
+  },
+  {
+   "key": "安乐",
+   "value": "an1 le4"
+  },
+  {
+   "key": "安樂",
+   "value": "an1 le4"
+  },
+  {
+   "key": "导数",
+   "value": "dao3 shu4"
+  },
+  {
+   "key": "導數",
+   "value": "dao3 shu4"
+  },
+  {
+   "key": "放量",
+   "value": "fang4 liang4"
+  },
+  {
+   "key": "腔调",
+   "value": "qiang1 diao4"
+  },
+  {
+   "key": "腔調",
+   "value": "qiang1 diao4"
+  },
+  {
+   "key": "铝合金",
+   "value": "lv3 he2 jin1"
+  },
+  {
+   "key": "鋁合金",
+   "value": "lv3 he2 jin1"
+  },
+  {
+   "key": "作别",
+   "value": "zuo4 bie2"
+  },
+  {
+   "key": "作別",
+   "value": "zuo4 bie2"
+  },
+  {
+   "key": "分毫不差",
+   "value": "fen1 hao2 bu4 cha1"
+  },
+  {
+   "key": "扬长而去",
+   "value": "yang2 chang2 er2 qu4"
+  },
+  {
+   "key": "揚長而去",
+   "value": "yang2 chang2 er2 qu4"
+  },
+  {
+   "key": "椅背",
+   "value": "yi3 bei4"
+  },
+  {
+   "key": "片长",
+   "value": "pian4 chang2"
+  },
+  {
+   "key": "片長",
+   "value": "pian4 chang2"
+  },
+  {
+   "key": "背囊",
+   "value": "bei4 nang2"
+  },
+  {
+   "key": "藏品",
+   "value": "cang2 pin3"
+  },
+  {
+   "key": "车载",
+   "value": "che1 zai4"
+  },
+  {
+   "key": "車載",
+   "value": "che1 zai4"
+  },
+  {
+   "key": "长沙市",
+   "value": "chang2 sha1 shi4"
+  },
+  {
+   "key": "長沙市",
+   "value": "chang2 sha1 shi4"
+  },
+  {
+   "key": "假扮",
+   "value": "jia3 ban4"
+  },
+  {
+   "key": "发毛",
+   "value": "fa1 mao2"
+  },
+  {
+   "key": "發毛",
+   "value": "fa1 mao2"
+  },
+  {
+   "key": "差事",
+   "value": "chai1 shi4"
+  },
+  {
+   "key": "转口",
+   "value": "zhuan3 kou3"
+  },
+  {
+   "key": "轉口",
+   "value": "zhuan3 kou3"
+  },
+  {
+   "key": "长进",
+   "value": "zhang3 jin4"
+  },
+  {
+   "key": "長進",
+   "value": "zhang3 jin4"
+  },
+  {
+   "key": "刊行",
+   "value": "kan1 xing2"
+  },
+  {
+   "key": "发红",
+   "value": "fa1 hong2"
+  },
+  {
+   "key": "發紅",
+   "value": "fa1 hong2"
+  },
+  {
+   "key": "朝向",
+   "value": "chao2 xiang4"
+  },
+  {
+   "key": "稽查",
+   "value": "ji1 cha2"
+  },
+  {
+   "key": "转回",
+   "value": "zhuan3 hui2"
+  },
+  {
+   "key": "轉回",
+   "value": "zhuan3 hui2"
+  },
+  {
+   "key": "非同寻常",
+   "value": "fei1 tong2 xun2 chang2"
+  },
+  {
+   "key": "非同尋常",
+   "value": "fei1 tong2 xun2 chang2"
+  },
+  {
+   "key": "发黑",
+   "value": "fa1 hei1"
+  },
+  {
+   "key": "發黑",
+   "value": "fa1 hei1"
+  },
+  {
+   "key": "当量",
+   "value": "dang1 liang4"
+  },
+  {
+   "key": "當量",
+   "value": "dang1 liang4"
+  },
+  {
+   "key": "恶作剧",
+   "value": "e4 zuo4 ju4"
+  },
+  {
+   "key": "惡作劇",
+   "value": "e4 zuo4 ju4"
+  },
+  {
+   "key": "恶性循环",
+   "value": "e4 xing4 xun2 huan2"
+  },
+  {
+   "key": "惡性循環",
+   "value": "e4 xing4 xun2 huan2"
+  },
+  {
+   "key": "滋长",
+   "value": "zi1 zhang3"
+  },
+  {
+   "key": "滋長",
+   "value": "zi1 zhang3"
+  },
+  {
+   "key": "畅行",
+   "value": "chang4 xing2"
+  },
+  {
+   "key": "暢行",
+   "value": "chang4 xing2"
+  },
+  {
+   "key": "行凶",
+   "value": "xing2 xiong1"
+  },
+  {
+   "key": "行兇",
+   "value": "xing2 xiong1"
+  },
+  {
+   "key": "驼背",
+   "value": "tuo2 bei4"
+  },
+  {
+   "key": "駝背",
+   "value": "tuo2 bei4"
+  },
+  {
+   "key": "别出心裁",
+   "value": "bie2 chu1 xin1 cai2"
+  },
+  {
+   "key": "別出心裁",
+   "value": "bie2 chu1 xin1 cai2"
+  },
+  {
+   "key": "调入",
+   "value": "diao4 ru4"
+  },
+  {
+   "key": "調入",
+   "value": "diao4 ru4"
+  },
+  {
+   "key": "不足为奇",
+   "value": "bu4 zu2 wei2 qi2"
+  },
+  {
+   "key": "不足為奇",
+   "value": "bu4 zu2 wei2 qi2"
+  },
+  {
+   "key": "主仆",
+   "value": "zhu3 pu2"
+  },
+  {
+   "key": "主僕",
+   "value": "zhu3 pu2"
+  },
+  {
+   "key": "自然数",
+   "value": "zi4 ran2 shu4"
+  },
+  {
+   "key": "自然數",
+   "value": "zi4 ran2 shu4"
+  },
+  {
+   "key": "转转",
+   "value": "zhuan3 zhuan3"
+  },
+  {
+   "key": "轉轉",
+   "value": "zhuan3 zhuan3"
+  },
+  {
+   "key": "假货",
+   "value": "jia3 huo4"
+  },
+  {
+   "key": "假貨",
+   "value": "jia3 huo4"
+  },
+  {
+   "key": "发散",
+   "value": "fa1 san4"
+  },
+  {
+   "key": "發散",
+   "value": "fa1 san4"
+  },
+  {
+   "key": "调拨",
+   "value": "diao4 bo1"
+  },
+  {
+   "key": "調撥",
+   "value": "diao4 bo1"
+  },
+  {
+   "key": "长崎",
+   "value": "chang2 qi2"
+  },
+  {
+   "key": "長崎",
+   "value": "chang2 qi2"
+  },
+  {
+   "key": "风行",
+   "value": "feng1 xing2"
+  },
+  {
+   "key": "風行",
+   "value": "feng1 xing2"
+  },
+  {
+   "key": "今朝",
+   "value": "jin1 zhao1"
+  },
+  {
+   "key": "何曾",
+   "value": "he2 zeng1"
+  },
+  {
+   "key": "发情",
+   "value": "fa1 qing2"
+  },
+  {
+   "key": "發情",
+   "value": "fa1 qing2"
+  },
+  {
+   "key": "合群",
+   "value": "he2 qun2"
+  },
+  {
+   "key": "恶气",
+   "value": "e4 qi4"
+  },
+  {
+   "key": "惡氣",
+   "value": "e4 qi4"
+  },
+  {
+   "key": "恶臭",
+   "value": "e4 chou4"
+  },
+  {
+   "key": "惡臭",
+   "value": "e4 chou4"
+  },
+  {
+   "key": "数列",
+   "value": "shu4 lie4"
+  },
+  {
+   "key": "數列",
+   "value": "shu4 lie4"
+  },
+  {
+   "key": "未知数",
+   "value": "wei4 zhi1 shu4"
+  },
+  {
+   "key": "未知數",
+   "value": "wei4 zhi1 shu4"
+  },
+  {
+   "key": "种田",
+   "value": "zhong4 tian2"
+  },
+  {
+   "key": "種田",
+   "value": "zhong4 tian2"
+  },
+  {
+   "key": "迸发",
+   "value": "beng4 fa1"
+  },
+  {
+   "key": "迸發",
+   "value": "beng4 fa1"
+  },
+  {
+   "key": "参加者",
+   "value": "can1 jia1 zhe3"
+  },
+  {
+   "key": "參加者",
+   "value": "can1 jia1 zhe3"
+  },
+  {
+   "key": "同源",
+   "value": "tong2 yuan2"
+  },
+  {
+   "key": "同道",
+   "value": "tong2 dao4"
+  },
+  {
+   "key": "大同小异",
+   "value": "da4 tong2 xiao3 yi4"
+  },
+  {
+   "key": "大同小異",
+   "value": "da4 tong2 xiao3 yi4"
+  },
+  {
+   "key": "朝夕",
+   "value": "zhao1 xi1"
+  },
+  {
+   "key": "游乐",
+   "value": "you2 le4"
+  },
+  {
+   "key": "遊樂",
+   "value": "you2 le4"
+  },
+  {
+   "key": "省略",
+   "value": "sheng3 lve4"
+  },
+  {
+   "key": "背靠",
+   "value": "bei4 kao4"
+  },
+  {
+   "key": "自行火炮",
+   "value": "zi4 xing2 huo3 pao4"
+  },
+  {
+   "key": "藏文",
+   "value": "zang4 wen2"
+  },
+  {
+   "key": "行文",
+   "value": "xing2 wen2"
+  },
+  {
+   "key": "转行",
+   "value": "zhuan3 hang2"
+  },
+  {
+   "key": "轉行",
+   "value": "zhuan3 hang2"
+  },
+  {
+   "key": "重合",
+   "value": "chong2 he2"
+  },
+  {
+   "key": "长线",
+   "value": "chang2 xian4"
+  },
+  {
+   "key": "長線",
+   "value": "chang2 xian4"
+  },
+  {
+   "key": "五脏",
+   "value": "wu3 zang4"
+  },
+  {
+   "key": "五臟",
+   "value": "wu3 zang4"
+  },
+  {
+   "key": "变数",
+   "value": "bian4 shu4"
+  },
+  {
+   "key": "變數",
+   "value": "bian4 shu4"
+  },
+  {
+   "key": "合作化",
+   "value": "he2 zuo4 hua4"
+  },
+  {
+   "key": "合办",
+   "value": "he2 ban4"
+  },
+  {
+   "key": "合辦",
+   "value": "he2 ban4"
+  },
+  {
+   "key": "合谋",
+   "value": "he2 mou2"
+  },
+  {
+   "key": "合謀",
+   "value": "he2 mou2"
+  },
+  {
+   "key": "数落",
+   "value": "shu3 luo4"
+  },
+  {
+   "key": "數落",
+   "value": "shu3 luo4"
+  },
+  {
+   "key": "逆差",
+   "value": "ni4 cha4"
+  },
+  {
+   "key": "度假村",
+   "value": "du4 jia4 cun1"
+  },
+  {
+   "key": "拉长",
+   "value": "la1 chang2"
+  },
+  {
+   "key": "拉長",
+   "value": "la1 chang2"
+  },
+  {
+   "key": "权重",
+   "value": "quan2 zhong4"
+  },
+  {
+   "key": "權重",
+   "value": "quan2 zhong4"
+  },
+  {
+   "key": "甲壳",
+   "value": "jia3 qiao4"
+  },
+  {
+   "key": "甲殼",
+   "value": "jia3 qiao4"
+  },
+  {
+   "key": "重温",
+   "value": "chong2 wen1"
+  },
+  {
+   "key": "重溫",
+   "value": "chong2 wen1"
+  },
+  {
+   "key": "卷土重来",
+   "value": "juan3 tu3 chong2 lai2"
+  },
+  {
+   "key": "捲土重來",
+   "value": "juan3 tu3 chong2 lai2"
+  },
+  {
+   "key": "参考书",
+   "value": "can1 kao3 shu1"
+  },
+  {
+   "key": "參考書",
+   "value": "can1 kao3 shu1"
+  },
+  {
+   "key": "发炎",
+   "value": "fa1 yan2"
+  },
+  {
+   "key": "發炎",
+   "value": "fa1 yan2"
+  },
+  {
+   "key": "发生率",
+   "value": "fa1 sheng1 lv4"
+  },
+  {
+   "key": "發生率",
+   "value": "fa1 sheng1 lv4"
+  },
+  {
+   "key": "合宜",
+   "value": "he2 yi2"
+  },
+  {
+   "key": "基调",
+   "value": "ji1 diao4"
+  },
+  {
+   "key": "基調",
+   "value": "ji1 diao4"
+  },
+  {
+   "key": "奋发",
+   "value": "fen4 fa1"
+  },
+  {
+   "key": "奮發",
+   "value": "fen4 fa1"
+  },
+  {
+   "key": "德高望重",
+   "value": "de2 gao1 wang4 zhong4"
+  },
+  {
+   "key": "抑郁症",
+   "value": "yi4 yu4 zheng4"
+  },
+  {
+   "key": "抑鬱症",
+   "value": "yi4 yu4 zheng4"
+  },
+  {
+   "key": "返还",
+   "value": "fan3 huan2"
+  },
+  {
+   "key": "返還",
+   "value": "fan3 huan2"
+  },
+  {
+   "key": "还款",
+   "value": "huan2 kuan3"
+  },
+  {
+   "key": "還款",
+   "value": "huan2 kuan3"
+  },
+  {
+   "key": "一视同仁",
+   "value": "yi1 shi4 tong2 ren2"
+  },
+  {
+   "key": "一視同仁",
+   "value": "yi1 shi4 tong2 ren2"
+  },
+  {
+   "key": "交响乐",
+   "value": "jiao1 xiang3 yue4"
+  },
+  {
+   "key": "交響樂",
+   "value": "jiao1 xiang3 yue4"
+  },
+  {
+   "key": "交通银行",
+   "value": "jiao1 tong1 yin2 hang2"
+  },
+  {
+   "key": "交通銀行",
+   "value": "jiao1 tong1 yin2 hang2"
+  },
+  {
+   "key": "兴亡",
+   "value": "xing1 wang2"
+  },
+  {
+   "key": "興亡",
+   "value": "xing1 wang2"
+  },
+  {
+   "key": "参谋部",
+   "value": "can1 mou2 bu4"
+  },
+  {
+   "key": "參謀部",
+   "value": "can1 mou2 bu4"
+  },
+  {
+   "key": "同伙",
+   "value": "tong2 huo3"
+  },
+  {
+   "key": "同夥",
+   "value": "tong2 huo3"
+  },
+  {
+   "key": "查办",
+   "value": "cha2 ban4"
+  },
+  {
+   "key": "查辦",
+   "value": "cha2 ban4"
+  },
+  {
+   "key": "栽种",
+   "value": "zai1 zhong4"
+  },
+  {
+   "key": "栽種",
+   "value": "zai1 zhong4"
+  },
+  {
+   "key": "自传",
+   "value": "zi4 zhuan4"
+  },
+  {
+   "key": "自傳",
+   "value": "zi4 zhuan4"
+  },
+  {
+   "key": "原发性",
+   "value": "yuan2 fa1 xing4"
+  },
+  {
+   "key": "原發性",
+   "value": "yuan2 fa1 xing4"
+  },
+  {
+   "key": "发帖",
+   "value": "fa1 tie1"
+  },
+  {
+   "key": "發帖",
+   "value": "fa1 tie1"
+  },
+  {
+   "key": "朝拜",
+   "value": "chao2 bai4"
+  },
+  {
+   "key": "遗传物质",
+   "value": "yi2 chuan2 wu4 zhi4"
+  },
+  {
+   "key": "遺傳物質",
+   "value": "yi2 chuan2 wu4 zhi4"
+  },
+  {
+   "key": "高调",
+   "value": "gao1 diao4"
+  },
+  {
+   "key": "高調",
+   "value": "gao1 diao4"
+  },
+  {
+   "key": "东三省",
+   "value": "dong1 san1 sheng3"
+  },
+  {
+   "key": "東三省",
+   "value": "dong1 san1 sheng3"
+  },
+  {
+   "key": "含金量",
+   "value": "han2 jin1 liang4"
+  },
+  {
+   "key": "深恶痛绝",
+   "value": "shen1 wu4 tong4 jue2"
+  },
+  {
+   "key": "深惡痛絕",
+   "value": "shen1 wu4 tong4 jue2"
+  },
+  {
+   "key": "草率",
+   "value": "cao3 shuai4"
+  },
+  {
+   "key": "行销",
+   "value": "xing2 xiao1"
+  },
+  {
+   "key": "行銷",
+   "value": "xing2 xiao1"
+  },
+  {
+   "key": "调价",
+   "value": "tiao2 jia4"
+  },
+  {
+   "key": "調價",
+   "value": "tiao2 jia4"
+  },
+  {
+   "key": "长街",
+   "value": "chang2 jie1"
+  },
+  {
+   "key": "長街",
+   "value": "chang2 jie1"
+  },
+  {
+   "key": "全数",
+   "value": "quan2 shu4"
+  },
+  {
+   "key": "全數",
+   "value": "quan2 shu4"
+  },
+  {
+   "key": "兴头",
+   "value": "xing4 tou5"
+  },
+  {
+   "key": "興頭",
+   "value": "xing4 tou5"
+  },
+  {
+   "key": "单发",
+   "value": "dan1 fa1"
+  },
+  {
+   "key": "單發",
+   "value": "dan1 fa1"
+  },
+  {
+   "key": "合法化",
+   "value": "he2 fa3 hua4"
+  },
+  {
+   "key": "圆周率",
+   "value": "yuan2 zhou1 lv4"
+  },
+  {
+   "key": "圓周率",
+   "value": "yuan2 zhou1 lv4"
+  },
+  {
+   "key": "存量",
+   "value": "cun2 liang4"
+  },
+  {
+   "key": "差点儿",
+   "value": "cha4 dian3 er5"
+  },
+  {
+   "key": "差點兒",
+   "value": "cha4 dian3 er5"
+  },
+  {
+   "key": "数百万",
+   "value": "shu4 bai3 wan4"
+  },
+  {
+   "key": "數百萬",
+   "value": "shu4 bai3 wan4"
+  },
+  {
+   "key": "管弦乐",
+   "value": "guan3 xian2 yue4"
+  },
+  {
+   "key": "管絃樂",
+   "value": "guan3 xian2 yue4"
+  },
+  {
+   "key": "行止",
+   "value": "xing2 zhi3"
+  },
+  {
+   "key": "转脸",
+   "value": "zhuan3 lian3"
+  },
+  {
+   "key": "轉臉",
+   "value": "zhuan3 lian3"
+  },
+  {
+   "key": "降落伞",
+   "value": "jiang4 luo4 san3"
+  },
+  {
+   "key": "降落傘",
+   "value": "jiang4 luo4 san3"
+  },
+  {
+   "key": "颇为",
+   "value": "po1 wei2"
+  },
+  {
+   "key": "頗為",
+   "value": "po1 wei2"
+  },
+  {
+   "key": "万里长城",
+   "value": "wan4 li3 chang2 cheng2"
+  },
+  {
+   "key": "萬里長城",
+   "value": "wan4 li3 chang2 cheng2"
+  },
+  {
+   "key": "五脏六腑",
+   "value": "wu3 zang4 liu4 fu3"
+  },
+  {
+   "key": "五臟六腑",
+   "value": "wu3 zang4 liu4 fu3"
+  },
+  {
+   "key": "发话",
+   "value": "fa1 hua4"
+  },
+  {
+   "key": "發話",
+   "value": "fa1 hua4"
+  },
+  {
+   "key": "干细胞",
+   "value": "gan4 xi4 bao1"
+  },
+  {
+   "key": "幹細胞",
+   "value": "gan4 xi4 bao1"
+  },
+  {
+   "key": "改行",
+   "value": "gai3 hang2"
+  },
+  {
+   "key": "转嫁",
+   "value": "zhuan3 jia4"
+  },
+  {
+   "key": "轉嫁",
+   "value": "zhuan3 jia4"
+  },
+  {
+   "key": "集合体",
+   "value": "ji2 he2 ti3"
+  },
+  {
+   "key": "集合體",
+   "value": "ji2 he2 ti3"
+  },
+  {
+   "key": "仆妇",
+   "value": "pu2 fu4"
+  },
+  {
+   "key": "僕婦",
+   "value": "pu2 fu4"
+  },
+  {
+   "key": "光合",
+   "value": "guang1 he2"
+  },
+  {
+   "key": "千钧一发",
+   "value": "qian1 jun1 yi1 fa4"
+  },
+  {
+   "key": "千鈞一髮",
+   "value": "qian1 jun1 yi1 fa4"
+  },
+  {
+   "key": "发髻",
+   "value": "fa4 ji4"
+  },
+  {
+   "key": "髮髻",
+   "value": "fa4 ji4"
+  },
+  {
+   "key": "恶果",
+   "value": "e4 guo3"
+  },
+  {
+   "key": "惡果",
+   "value": "e4 guo3"
+  },
+  {
+   "key": "拖累",
+   "value": "tuo1 lei3"
+  },
+  {
+   "key": "理发师",
+   "value": "li3 fa4 shi1"
+  },
+  {
+   "key": "理髮師",
+   "value": "li3 fa4 shi1"
+  },
+  {
+   "key": "省去",
+   "value": "sheng3 qu4"
+  },
+  {
+   "key": "钻探",
+   "value": "zuan1 tan4"
+  },
+  {
+   "key": "鑽探",
+   "value": "zuan1 tan4"
+  },
+  {
+   "key": "降解",
+   "value": "jiang4 jie3"
+  },
+  {
+   "key": "充其量",
+   "value": "chong1 qi2 liang4"
+  },
+  {
+   "key": "原子序数",
+   "value": "yuan2 zi3 xu4 shu4"
+  },
+  {
+   "key": "原子序數",
+   "value": "yuan2 zi3 xu4 shu4"
+  },
+  {
+   "key": "塔什干",
+   "value": "ta3 shi2 gan4"
+  },
+  {
+   "key": "背风",
+   "value": "bei4 feng1"
+  },
+  {
+   "key": "背風",
+   "value": "bei4 feng1"
+  },
+  {
+   "key": "财政部长",
+   "value": "cai2 zheng4 bu4 zhang3"
+  },
+  {
+   "key": "財政部長",
+   "value": "cai2 zheng4 bu4 zhang3"
+  },
+  {
+   "key": "运量",
+   "value": "yun4 liang4"
+  },
+  {
+   "key": "運量",
+   "value": "yun4 liang4"
+  },
+  {
+   "key": "遗传性",
+   "value": "yi2 chuan2 xing4"
+  },
+  {
+   "key": "遺傳性",
+   "value": "yi2 chuan2 xing4"
+  },
+  {
+   "key": "高高兴兴",
+   "value": "gao1 gao1 xing4 xing4"
+  },
+  {
+   "key": "高高興興",
+   "value": "gao1 gao1 xing4 xing4"
+  },
+  {
+   "key": "兴安",
+   "value": "xing1 an1"
+  },
+  {
+   "key": "興安",
+   "value": "xing1 an1"
+  },
+  {
+   "key": "刊载",
+   "value": "kan1 zai3"
+  },
+  {
+   "key": "刊載",
+   "value": "kan1 zai3"
+  },
+  {
+   "key": "发电厂",
+   "value": "fa1 dian4 chang3"
+  },
+  {
+   "key": "發電廠",
+   "value": "fa1 dian4 chang3"
+  },
+  {
+   "key": "斡旋",
+   "value": "wo4 xuan2"
+  },
+  {
+   "key": "背离",
+   "value": "bei4 li2"
+  },
+  {
+   "key": "背離",
+   "value": "bei4 li2"
+  },
+  {
+   "key": "迥然不同",
+   "value": "jiong3 ran2 bu4 tong2"
+  },
+  {
+   "key": "钻孔",
+   "value": "zuan1 kong3"
+  },
+  {
+   "key": "鑽孔",
+   "value": "zuan1 kong3"
+  },
+  {
+   "key": "长毛",
+   "value": "chang2 mao2"
+  },
+  {
+   "key": "長毛",
+   "value": "chang2 mao2"
+  },
+  {
+   "key": "一触即发",
+   "value": "yi1 chu4 ji2 fa1"
+  },
+  {
+   "key": "一觸即發",
+   "value": "yi1 chu4 ji2 fa1"
+  },
+  {
+   "key": "倍数",
+   "value": "bei4 shu4"
+  },
+  {
+   "key": "倍數",
+   "value": "bei4 shu4"
+  },
+  {
+   "key": "合掌",
+   "value": "he2 zhang3"
+  },
+  {
+   "key": "埋头苦干",
+   "value": "mai2 tou2 ku3 gan4"
+  },
+  {
+   "key": "埋頭苦幹",
+   "value": "mai2 tou2 ku3 gan4"
+  },
+  {
+   "key": "干草",
+   "value": "gan1 cao3"
+  },
+  {
+   "key": "乾草",
+   "value": "gan1 cao3"
+  },
+  {
+   "key": "掉转",
+   "value": "diao4 zhuan3"
+  },
+  {
+   "key": "掉轉",
+   "value": "diao4 zhuan3"
+  },
+  {
+   "key": "数据处理",
+   "value": "shu4 ju4 chu3 li3"
+  },
+  {
+   "key": "數據處理",
+   "value": "shu4 ju4 chu3 li3"
+  },
+  {
+   "key": "查封",
+   "value": "cha2 feng1"
+  },
+  {
+   "key": "省事",
+   "value": "sheng3 shi4"
+  },
+  {
+   "key": "自以为是",
+   "value": "zi4 yi3 wei2 shi4"
+  },
+  {
+   "key": "自以為是",
+   "value": "zi4 yi3 wei2 shi4"
+  },
+  {
+   "key": "调养",
+   "value": "tiao2 yang3"
+  },
+  {
+   "key": "調養",
+   "value": "tiao2 yang3"
+  },
+  {
+   "key": "调匀",
+   "value": "tiao2 yun2"
+  },
+  {
+   "key": "調勻",
+   "value": "tiao2 yun2"
+  },
+  {
+   "key": "道行",
+   "value": "dao4 heng2"
+  },
+  {
+   "key": "量化",
+   "value": "liang4 hua4"
+  },
+  {
+   "key": "从天而降",
+   "value": "cong2 tian1 er2 jiang4"
+  },
+  {
+   "key": "從天而降",
+   "value": "cong2 tian1 er2 jiang4"
+  },
+  {
+   "key": "干支",
+   "value": "gan1 zhi1"
+  },
+  {
+   "key": "干爹",
+   "value": "gan1 die1"
+  },
+  {
+   "key": "乾爹",
+   "value": "gan1 die1"
+  },
+  {
+   "key": "曲率",
+   "value": "qu1 lv4"
+  },
+  {
+   "key": "混为一谈",
+   "value": "hun4 wei2 yi1 tan2"
+  },
+  {
+   "key": "混為一談",
+   "value": "hun4 wei2 yi1 tan2"
+  },
+  {
+   "key": "瘦长",
+   "value": "shou4 chang2"
+  },
+  {
+   "key": "瘦長",
+   "value": "shou4 chang2"
+  },
+  {
+   "key": "行囊",
+   "value": "xing2 nang2"
+  },
+  {
+   "key": "行装",
+   "value": "xing2 zhuang1"
+  },
+  {
+   "key": "行裝",
+   "value": "xing2 zhuang1"
+  },
+  {
+   "key": "转眼之间",
+   "value": "zhuan3 yan3 zhi1 jian1"
+  },
+  {
+   "key": "轉眼之間",
+   "value": "zhuan3 yan3 zhi1 jian1"
+  },
+  {
+   "key": "长尾",
+   "value": "chang2 wei3"
+  },
+  {
+   "key": "長尾",
+   "value": "chang2 wei3"
+  },
+  {
+   "key": "一干二净",
+   "value": "yi1 gan1 er4 jing4"
+  },
+  {
+   "key": "一乾二淨",
+   "value": "yi1 gan1 er4 jing4"
+  },
+  {
+   "key": "假冒伪劣",
+   "value": "jia3 mao4 wei3 lie4"
+  },
+  {
+   "key": "假冒偽劣",
+   "value": "jia3 mao4 wei3 lie4"
+  },
+  {
+   "key": "内行",
+   "value": "nei4 hang2"
+  },
+  {
+   "key": "內行",
+   "value": "nei4 hang2"
+  },
+  {
+   "key": "合格证",
+   "value": "he2 ge2 zheng4"
+  },
+  {
+   "key": "合格證",
+   "value": "he2 ge2 zheng4"
+  },
+  {
+   "key": "味觉",
+   "value": "wei4 jue2"
+  },
+  {
+   "key": "味覺",
+   "value": "wei4 jue2"
+  },
+  {
+   "key": "孙传芳",
+   "value": "sun1 chuan2 fang1"
+  },
+  {
+   "key": "孫傳芳",
+   "value": "sun1 chuan2 fang1"
+  },
+  {
+   "key": "工种",
+   "value": "gong1 zhong3"
+  },
+  {
+   "key": "工種",
+   "value": "gong1 zhong3"
+  },
+  {
+   "key": "恶霸",
+   "value": "e4 ba4"
+  },
+  {
+   "key": "惡霸",
+   "value": "e4 ba4"
+  },
+  {
+   "key": "粗重",
+   "value": "cu1 zhong4"
+  },
+  {
+   "key": "车行道",
+   "value": "che1 xing2 dao4"
+  },
+  {
+   "key": "車行道",
+   "value": "che1 xing2 dao4"
+  },
+  {
+   "key": "长夜",
+   "value": "chang2 ye4"
+  },
+  {
+   "key": "長夜",
+   "value": "chang2 ye4"
+  },
+  {
+   "key": "中外合资",
+   "value": "zhong1 wai4 he2 zi1"
+  },
+  {
+   "key": "中外合資",
+   "value": "zhong1 wai4 he2 zi1"
+  },
+  {
+   "key": "中藏",
+   "value": "zhong1 cang2"
+  },
+  {
+   "key": "修长",
+   "value": "xiu1 chang2"
+  },
+  {
+   "key": "修長",
+   "value": "xiu1 chang2"
+  },
+  {
+   "key": "到此为止",
+   "value": "dao4 ci3 wei2 zhi3"
+  },
+  {
+   "key": "到此為止",
+   "value": "dao4 ci3 wei2 zhi3"
+  },
+  {
+   "key": "受降",
+   "value": "shou4 xiang2"
+  },
+  {
+   "key": "合成纤维",
+   "value": "he2 cheng2 xian1 wei2"
+  },
+  {
+   "key": "合成纖維",
+   "value": "he2 cheng2 xian1 wei2"
+  },
+  {
+   "key": "恶习",
+   "value": "e4 xi2"
+  },
+  {
+   "key": "惡習",
+   "value": "e4 xi2"
+  },
+  {
+   "key": "汉藏语系",
+   "value": "han4 zang4 yu3 xi4"
+  },
+  {
+   "key": "漢藏語系",
+   "value": "han4 zang4 yu3 xi4"
+  },
+  {
+   "key": "荷尔蒙",
+   "value": "he2 er3 meng2"
+  },
+  {
+   "key": "荷爾蒙",
+   "value": "he2 er3 meng2"
+  },
+  {
+   "key": "触觉",
+   "value": "chu4 jue2"
+  },
+  {
+   "key": "觸覺",
+   "value": "chu4 jue2"
+  },
+  {
+   "key": "发稿",
+   "value": "fa1 gao3"
+  },
+  {
+   "key": "發稿",
+   "value": "fa1 gao3"
+  },
+  {
+   "key": "货运量",
+   "value": "huo4 yun4 liang4"
+  },
+  {
+   "key": "貨運量",
+   "value": "huo4 yun4 liang4"
+  },
+  {
+   "key": "长春市",
+   "value": "chang2 chun1 shi4"
+  },
+  {
+   "key": "長春市",
+   "value": "chang2 chun1 shi4"
+  },
+  {
+   "key": "长途电话",
+   "value": "chang2 tu2 dian4 hua4"
+  },
+  {
+   "key": "長途電話",
+   "value": "chang2 tu2 dian4 hua4"
+  },
+  {
+   "key": "为伍",
+   "value": "wei2 wu3"
+  },
+  {
+   "key": "為伍",
+   "value": "wei2 wu3"
+  },
+  {
+   "key": "代行",
+   "value": "dai4 xing2"
+  },
+  {
+   "key": "传诵",
+   "value": "chuan2 song4"
+  },
+  {
+   "key": "傳誦",
+   "value": "chuan2 song4"
+  },
+  {
+   "key": "加长",
+   "value": "jia1 chang2"
+  },
+  {
+   "key": "加長",
+   "value": "jia1 chang2"
+  },
+  {
+   "key": "卜辞",
+   "value": "bu3 ci2"
+  },
+  {
+   "key": "卜辭",
+   "value": "bu3 ci2"
+  },
+  {
+   "key": "参会",
+   "value": "can1 hui4"
+  },
+  {
+   "key": "參會",
+   "value": "can1 hui4"
+  },
+  {
+   "key": "同一性",
+   "value": "tong2 yi1 xing4"
+  },
+  {
+   "key": "回纥",
+   "value": "hui2 he2"
+  },
+  {
+   "key": "回紇",
+   "value": "hui2 he2"
+  },
+  {
+   "key": "如释重负",
+   "value": "ru2 shi4 zhong4 fu4"
+  },
+  {
+   "key": "如釋重負",
+   "value": "ru2 shi4 zhong4 fu4"
+  },
+  {
+   "key": "安居乐业",
+   "value": "an1 ju1 le4 ye4"
+  },
+  {
+   "key": "安居樂業",
+   "value": "an1 ju1 le4 ye4"
+  },
+  {
+   "key": "弄虚作假",
+   "value": "nong4 xu1 zuo4 jia3"
+  },
+  {
+   "key": "弄虛作假",
+   "value": "nong4 xu1 zuo4 jia3"
+  },
+  {
+   "key": "操行",
+   "value": "cao1 xing2"
+  },
+  {
+   "key": "背斜",
+   "value": "bei4 xie2"
+  },
+  {
+   "key": "重金属",
+   "value": "zhong4 jin1 shu3"
+  },
+  {
+   "key": "重金屬",
+   "value": "zhong4 jin1 shu3"
+  },
+  {
+   "key": "降压",
+   "value": "jiang4 ya1"
+  },
+  {
+   "key": "降壓",
+   "value": "jiang4 ya1"
+  },
+  {
+   "key": "降生",
+   "value": "jiang4 sheng1"
+  },
+  {
+   "key": "黑发",
+   "value": "hei1 fa4"
+  },
+  {
+   "key": "黑髮",
+   "value": "hei1 fa4"
+  },
+  {
+   "key": "倒行逆施",
+   "value": "dao4 xing2 ni4 shi1"
+  },
+  {
+   "key": "发黄",
+   "value": "fa1 huang2"
+  },
+  {
+   "key": "發黃",
+   "value": "fa1 huang2"
+  },
+  {
+   "key": "哄笑",
+   "value": "hong1 xiao4"
+  },
+  {
+   "key": "鬨笑",
+   "value": "hong1 xiao4"
+  },
+  {
+   "key": "干掉",
+   "value": "gan4 diao4"
+  },
+  {
+   "key": "幹掉",
+   "value": "gan4 diao4"
+  },
+  {
+   "key": "爬行动物",
+   "value": "pa2 xing2 dong4 wu4"
+  },
+  {
+   "key": "爬行動物",
+   "value": "pa2 xing2 dong4 wu4"
+  },
+  {
+   "key": "疲累",
+   "value": "pi2 lei4"
+  },
+  {
+   "key": "累赘",
+   "value": "lei2 zhui4"
+  },
+  {
+   "key": "累贅",
+   "value": "lei2 zhui4"
+  },
+  {
+   "key": "身体力行",
+   "value": "shen1 ti3 li4 xing2"
+  },
+  {
+   "key": "身體力行",
+   "value": "shen1 ti3 li4 xing2"
+  },
+  {
+   "key": "青藏铁路",
+   "value": "qing1 zang4 tie3 lu4"
+  },
+  {
+   "key": "青藏鐵路",
+   "value": "qing1 zang4 tie3 lu4"
+  },
+  {
+   "key": "下同",
+   "value": "xia4 tong2"
+  },
+  {
+   "key": "不亦乐乎",
+   "value": "bu4 yi4 le4 hu1"
+  },
+  {
+   "key": "不亦樂乎",
+   "value": "bu4 yi4 le4 hu1"
+  },
+  {
+   "key": "中转",
+   "value": "zhong1 zhuan3"
+  },
+  {
+   "key": "中轉",
+   "value": "zhong1 zhuan3"
+  },
+  {
+   "key": "发配",
+   "value": "fa1 pei4"
+  },
+  {
+   "key": "發配",
+   "value": "fa1 pei4"
+  },
+  {
+   "key": "咕噜",
+   "value": "gu1 lu5"
+  },
+  {
+   "key": "咕嚕",
+   "value": "gu1 lu5"
+  },
+  {
+   "key": "哗变",
+   "value": "hua2 bian4"
+  },
+  {
+   "key": "譁變",
+   "value": "hua2 bian4"
+  },
+  {
+   "key": "开行",
+   "value": "kai1 xing2"
+  },
+  {
+   "key": "開行",
+   "value": "kai1 xing2"
+  },
+  {
+   "key": "据传",
+   "value": "ju4 chuan2"
+  },
+  {
+   "key": "據傳",
+   "value": "ju4 chuan2"
+  },
+  {
+   "key": "角动量",
+   "value": "jiao3 dong4 liang4"
+  },
+  {
+   "key": "角動量",
+   "value": "jiao3 dong4 liang4"
+  },
+  {
+   "key": "阐发",
+   "value": "chan3 fa1"
+  },
+  {
+   "key": "闡發",
+   "value": "chan3 fa1"
+  },
+  {
+   "key": "不可逆转",
+   "value": "bu4 ke3 ni4 zhuan3"
+  },
+  {
+   "key": "不可逆轉",
+   "value": "bu4 ke3 ni4 zhuan3"
+  },
+  {
+   "key": "乌兹别克",
+   "value": "wu1 zi1 bie2 ke4"
+  },
+  {
+   "key": "烏茲別克",
+   "value": "wu1 zi1 bie2 ke4"
+  },
+  {
+   "key": "合同法",
+   "value": "he2 tong5 fa3"
+  },
+  {
+   "key": "合眼",
+   "value": "he2 yan3"
+  },
+  {
+   "key": "閤眼",
+   "value": "he2 yan3"
+  },
+  {
+   "key": "奇数",
+   "value": "ji1 shu4"
+  },
+  {
+   "key": "奇數",
+   "value": "ji1 shu4"
+  },
+  {
+   "key": "平均数",
+   "value": "ping2 jun1 shu4"
+  },
+  {
+   "key": "平均數",
+   "value": "ping2 jun1 shu4"
+  },
+  {
+   "key": "心率",
+   "value": "xin1 lv4"
+  },
+  {
+   "key": "收发",
+   "value": "shou1 fa1"
+  },
+  {
+   "key": "收發",
+   "value": "shou1 fa1"
+  },
+  {
+   "key": "生长激素",
+   "value": "sheng1 zhang3 ji1 su4"
+  },
+  {
+   "key": "生長激素",
+   "value": "sheng1 zhang3 ji1 su4"
+  },
+  {
+   "key": "秀发",
+   "value": "xiu4 fa4"
+  },
+  {
+   "key": "秀髮",
+   "value": "xiu4 fa4"
+  },
+  {
+   "key": "行营",
+   "value": "xing2 ying2"
+  },
+  {
+   "key": "行營",
+   "value": "xing2 ying2"
+  },
+  {
+   "key": "配发",
+   "value": "pei4 fa1"
+  },
+  {
+   "key": "配發",
+   "value": "pei4 fa1"
+  },
+  {
+   "key": "一分为二",
+   "value": "yi1 fen1 wei2 er4"
+  },
+  {
+   "key": "一分為二",
+   "value": "yi1 fen1 wei2 er4"
+  },
+  {
+   "key": "信以为真",
+   "value": "xin4 yi3 wei2 zhen1"
+  },
+  {
+   "key": "信以為真",
+   "value": "xin4 yi3 wei2 zhen1"
+  },
+  {
+   "key": "兴许",
+   "value": "xing1 xu3"
+  },
+  {
+   "key": "興許",
+   "value": "xing1 xu3"
+  },
+  {
+   "key": "切实可行",
+   "value": "qie4 shi2 ke3 xing2"
+  },
+  {
+   "key": "切實可行",
+   "value": "qie4 shi2 ke3 xing2"
+  },
+  {
+   "key": "别号",
+   "value": "bie2 hao4"
+  },
+  {
+   "key": "別號",
+   "value": "bie2 hao4"
+  },
+  {
+   "key": "北朝鲜",
+   "value": "bei3 chao2 xian3"
+  },
+  {
+   "key": "北朝鮮",
+   "value": "bei3 chao2 xian3"
+  },
+  {
+   "key": "呼噜",
+   "value": "hu1 lu1"
+  },
+  {
+   "key": "呼嚕",
+   "value": "hu1 lu1"
+  },
+  {
+   "key": "哗啦啦",
+   "value": "hua1 la1 la1"
+  },
+  {
+   "key": "嘩啦啦",
+   "value": "hua1 la1 la1"
+  },
+  {
+   "key": "奏乐",
+   "value": "zou4 yue4"
+  },
+  {
+   "key": "奏樂",
+   "value": "zou4 yue4"
+  },
+  {
+   "key": "市盈率",
+   "value": "shi4 ying2 lv4"
+  },
+  {
+   "key": "挂载",
+   "value": "gua4 zai4"
+  },
+  {
+   "key": "掛載",
+   "value": "gua4 zai4"
+  },
+  {
+   "key": "机种",
+   "value": "ji1 zhong3"
+  },
+  {
+   "key": "機種",
+   "value": "ji1 zhong3"
+  },
+  {
+   "key": "生还",
+   "value": "sheng1 huan2"
+  },
+  {
+   "key": "生還",
+   "value": "sheng1 huan2"
+  },
+  {
+   "key": "直率",
+   "value": "zhi2 shuai4"
+  },
+  {
+   "key": "短发",
+   "value": "duan3 fa4"
+  },
+  {
+   "key": "短髮",
+   "value": "duan3 fa4"
+  },
+  {
+   "key": "调戏",
+   "value": "tiao2 xi4"
+  },
+  {
+   "key": "調戲",
+   "value": "tiao2 xi4"
+  },
+  {
+   "key": "载客",
+   "value": "zai4 ke4"
+  },
+  {
+   "key": "載客",
+   "value": "zai4 ke4"
+  },
+  {
+   "key": "送别",
+   "value": "song4 bie2"
+  },
+  {
+   "key": "送別",
+   "value": "song4 bie2"
+  },
+  {
+   "key": "重度",
+   "value": "zhong4 du4"
+  },
+  {
+   "key": "复合型",
+   "value": "fu4 he2 xing2"
+  },
+  {
+   "key": "複合型",
+   "value": "fu4 he2 xing2"
+  },
+  {
+   "key": "盘查",
+   "value": "pan2 cha2"
+  },
+  {
+   "key": "盤查",
+   "value": "pan2 cha2"
+  },
+  {
+   "key": "重中之重",
+   "value": "zhong4 zhong1 zhi1 zhong4"
+  },
+  {
+   "key": "量级",
+   "value": "liang4 ji2"
+  },
+  {
+   "key": "量級",
+   "value": "liang4 ji2"
+  },
+  {
+   "key": "降幅",
+   "value": "jiang4 fu2"
+  },
+  {
+   "key": "饯行",
+   "value": "jian4 xing2"
+  },
+  {
+   "key": "餞行",
+   "value": "jian4 xing2"
+  },
+  {
+   "key": "乐山",
+   "value": "le4 shan1"
+  },
+  {
+   "key": "樂山",
+   "value": "le4 shan1"
+  },
+  {
+   "key": "无恶不作",
+   "value": "wu2 e4 bu4 zuo4"
+  },
+  {
+   "key": "無惡不作",
+   "value": "wu2 e4 bu4 zuo4"
+  },
+  {
+   "key": "藏匿",
+   "value": "cang2 ni4"
+  },
+  {
+   "key": "发电量",
+   "value": "fa1 dian4 liang4"
+  },
+  {
+   "key": "發電量",
+   "value": "fa1 dian4 liang4"
+  },
+  {
+   "key": "取乐",
+   "value": "qu3 le4"
+  },
+  {
+   "key": "取樂",
+   "value": "qu3 le4"
+  },
+  {
+   "key": "同感",
+   "value": "tong2 gan3"
+  },
+  {
+   "key": "哗啦",
+   "value": "hua1 la1"
+  },
+  {
+   "key": "嘩啦",
+   "value": "hua1 la1"
+  },
+  {
+   "key": "契合",
+   "value": "qi4 he2"
+  },
+  {
+   "key": "数以万计",
+   "value": "shu3 yi3 wan4 ji4"
+  },
+  {
+   "key": "數以萬計",
+   "value": "shu3 yi3 wan4 ji4"
+  },
+  {
+   "key": "朝日",
+   "value": "zhao1 ri4"
+  },
+  {
+   "key": "背对",
+   "value": "bei4 dui4"
+  },
+  {
+   "key": "背對",
+   "value": "bei4 dui4"
+  },
+  {
+   "key": "转来转去",
+   "value": "zhuan4 lai2 zhuan4 qu4"
+  },
+  {
+   "key": "轉來轉去",
+   "value": "zhuan4 lai2 zhuan4 qu4"
+  },
+  {
+   "key": "长袖",
+   "value": "chang2 xiu4"
+  },
+  {
+   "key": "長袖",
+   "value": "chang2 xiu4"
+  },
+  {
+   "key": "两重",
+   "value": "liang3 chong2"
+  },
+  {
+   "key": "兩重",
+   "value": "liang3 chong2"
+  },
+  {
+   "key": "使用量",
+   "value": "shi3 yong4 liang4"
+  },
+  {
+   "key": "兴中会",
+   "value": "xing1 zhong1 hui4"
+  },
+  {
+   "key": "興中會",
+   "value": "xing1 zhong1 hui4"
+  },
+  {
+   "key": "发扬光大",
+   "value": "fa1 yang2 guang1 da4"
+  },
+  {
+   "key": "發揚光大",
+   "value": "fa1 yang2 guang1 da4"
+  },
+  {
+   "key": "天数",
+   "value": "tian1 shu4"
+  },
+  {
+   "key": "天數",
+   "value": "tian1 shu4"
+  },
+  {
+   "key": "巡查",
+   "value": "xun2 cha2"
+  },
+  {
+   "key": "抗干扰",
+   "value": "kang4 gan1 rao3"
+  },
+  {
+   "key": "抗干擾",
+   "value": "kang4 gan1 rao3"
+  },
+  {
+   "key": "持重",
+   "value": "chi2 zhong4"
+  },
+  {
+   "key": "朝贡",
+   "value": "chao2 gong4"
+  },
+  {
+   "key": "朝貢",
+   "value": "chao2 gong4"
+  },
+  {
+   "key": "磨合",
+   "value": "mo2 he2"
+  },
+  {
+   "key": "累及",
+   "value": "lei3 ji2"
+  },
+  {
+   "key": "编著",
+   "value": "bian1 zhu4"
+  },
+  {
+   "key": "編著",
+   "value": "bian1 zhu4"
+  },
+  {
+   "key": "脱发",
+   "value": "tuo1 fa4"
+  },
+  {
+   "key": "脫髮",
+   "value": "tuo1 fa4"
+  },
+  {
+   "key": "薄片",
+   "value": "bao2 pian4"
+  },
+  {
+   "key": "薄雾",
+   "value": "bo2 wu4"
+  },
+  {
+   "key": "薄霧",
+   "value": "bo2 wu4"
+  },
+  {
+   "key": "调离",
+   "value": "diao4 li2"
+  },
+  {
+   "key": "調離",
+   "value": "diao4 li2"
+  },
+  {
+   "key": "转会",
+   "value": "zhuan3 hui4"
+  },
+  {
+   "key": "轉會",
+   "value": "zhuan3 hui4"
+  },
+  {
+   "key": "送还",
+   "value": "song4 huan2"
+  },
+  {
+   "key": "送還",
+   "value": "song4 huan2"
+  },
+  {
+   "key": "逆行",
+   "value": "ni4 xing2"
+  },
+  {
+   "key": "长生不老",
+   "value": "chang2 sheng1 bu4 lao3"
+  },
+  {
+   "key": "長生不老",
+   "value": "chang2 sheng1 bu4 lao3"
+  },
+  {
+   "key": "顿觉",
+   "value": "dun4 jue2"
+  },
+  {
+   "key": "頓覺",
+   "value": "dun4 jue2"
+  },
+  {
+   "key": "不合时宜",
+   "value": "bu4 he2 shi2 yi2"
+  },
+  {
+   "key": "不合時宜",
+   "value": "bu4 he2 shi2 yi2"
+  },
+  {
+   "key": "乱哄哄",
+   "value": "luan4 hong1 hong1"
+  },
+  {
+   "key": "亂哄哄",
+   "value": "luan4 hong1 hong1"
+  },
+  {
+   "key": "作恶多端",
+   "value": "zuo4 e4 duo1 duan1"
+  },
+  {
+   "key": "作惡多端",
+   "value": "zuo4 e4 duo1 duan1"
+  },
+  {
+   "key": "假药",
+   "value": "jia3 yao4"
+  },
+  {
+   "key": "假藥",
+   "value": "jia3 yao4"
+  },
+  {
+   "key": "偏转",
+   "value": "pian1 zhuan3"
+  },
+  {
+   "key": "偏轉",
+   "value": "pian1 zhuan3"
+  },
+  {
+   "key": "干热",
+   "value": "gan1 re4"
+  },
+  {
+   "key": "乾熱",
+   "value": "gan1 re4"
+  },
+  {
+   "key": "摄入量",
+   "value": "she4 ru4 liang4"
+  },
+  {
+   "key": "攝入量",
+   "value": "she4 ru4 liang4"
+  },
+  {
+   "key": "机长",
+   "value": "ji1 zhang3"
+  },
+  {
+   "key": "機長",
+   "value": "ji1 zhang3"
+  },
+  {
+   "key": "热火朝天",
+   "value": "re4 huo3 chao2 tian1"
+  },
+  {
+   "key": "熱火朝天",
+   "value": "re4 huo3 chao2 tian1"
+  },
+  {
+   "key": "相依为命",
+   "value": "xiang1 yi1 wei2 ming4"
+  },
+  {
+   "key": "相依為命",
+   "value": "xiang1 yi1 wei2 ming4"
+  },
+  {
+   "key": "背书",
+   "value": "bei4 shu1"
+  },
+  {
+   "key": "背書",
+   "value": "bei4 shu1"
+  },
+  {
+   "key": "语重心长",
+   "value": "yu3 zhong4 xin1 chang2"
+  },
+  {
+   "key": "語重心長",
+   "value": "yu3 zhong4 xin1 chang2"
+  },
+  {
+   "key": "长治",
+   "value": "chang2 zhi4"
+  },
+  {
+   "key": "長治",
+   "value": "chang2 zhi4"
+  },
+  {
+   "key": "齐发",
+   "value": "qi2 fa1"
+  },
+  {
+   "key": "齊發",
+   "value": "qi2 fa1"
+  },
+  {
+   "key": "乐天",
+   "value": "le4 tian1"
+  },
+  {
+   "key": "樂天",
+   "value": "le4 tian1"
+  },
+  {
+   "key": "传布",
+   "value": "chuan2 bu4"
+  },
+  {
+   "key": "傳佈",
+   "value": "chuan2 bu4"
+  },
+  {
+   "key": "参看",
+   "value": "can1 kan4"
+  },
+  {
+   "key": "參看",
+   "value": "can1 kan4"
+  },
+  {
+   "key": "合用",
+   "value": "he2 yong4"
+  },
+  {
+   "key": "屈指可数",
+   "value": "qu1 zhi3 ke3 shu3"
+  },
+  {
+   "key": "屈指可數",
+   "value": "qu1 zhi3 ke3 shu3"
+  },
+  {
+   "key": "急转",
+   "value": "ji2 zhuan3"
+  },
+  {
+   "key": "急轉",
+   "value": "ji2 zhuan3"
+  },
+  {
+   "key": "悉数",
+   "value": "xi1 shu3"
+  },
+  {
+   "key": "悉數",
+   "value": "xi1 shu3"
+  },
+  {
+   "key": "莫扎特",
+   "value": "mo4 zha1 te4"
+  },
+  {
+   "key": "行经",
+   "value": "xing2 jing1"
+  },
+  {
+   "key": "行經",
+   "value": "xing2 jing1"
+  },
+  {
+   "key": "道别",
+   "value": "dao4 bie2"
+  },
+  {
+   "key": "道別",
+   "value": "dao4 bie2"
+  },
+  {
+   "key": "长裙",
+   "value": "chang2 qun2"
+  },
+  {
+   "key": "長裙",
+   "value": "chang2 qun2"
+  },
+  {
+   "key": "驿传",
+   "value": "yi4 chuan2"
+  },
+  {
+   "key": "驛傳",
+   "value": "yi4 chuan2"
+  },
+  {
+   "key": "乐师",
+   "value": "yue4 shi1"
+  },
+  {
+   "key": "樂師",
+   "value": "yue4 shi1"
+  },
+  {
+   "key": "何干",
+   "value": "he2 gan1"
+  },
+  {
+   "key": "侧重点",
+   "value": "ce4 zhong4 dian3"
+  },
+  {
+   "key": "側重點",
+   "value": "ce4 zhong4 dian3"
+  },
+  {
+   "key": "刁钻",
+   "value": "diao1 zuan1"
+  },
+  {
+   "key": "刁鑽",
+   "value": "diao1 zuan1"
+  },
+  {
+   "key": "参差不齐",
+   "value": "cen1 ci1 bu4 qi2"
+  },
+  {
+   "key": "參差不齊",
+   "value": "cen1 ci1 bu4 qi2"
+  },
+  {
+   "key": "发明家",
+   "value": "fa1 ming2 jia1"
+  },
+  {
+   "key": "發明家",
+   "value": "fa1 ming2 jia1"
+  },
+  {
+   "key": "女仆",
+   "value": "nv3 pu2"
+  },
+  {
+   "key": "女僕",
+   "value": "nv3 pu2"
+  },
+  {
+   "key": "实干",
+   "value": "shi2 gan4"
+  },
+  {
+   "key": "實幹",
+   "value": "shi2 gan4"
+  },
+  {
+   "key": "异口同声",
+   "value": "yi4 kou3 tong2 sheng1"
+  },
+  {
+   "key": "異口同聲",
+   "value": "yi4 kou3 tong2 sheng1"
+  },
+  {
+   "key": "暴发",
+   "value": "bao4 fa1"
+  },
+  {
+   "key": "暴發",
+   "value": "bao4 fa1"
+  },
+  {
+   "key": "朝圣",
+   "value": "chao2 sheng4"
+  },
+  {
+   "key": "朝聖",
+   "value": "chao2 sheng4"
+  },
+  {
+   "key": "流行性",
+   "value": "liu2 xing2 xing4"
+  },
+  {
+   "key": "种族主义",
+   "value": "zhong3 zu2 zhu3 yi4"
+  },
+  {
+   "key": "種族主義",
+   "value": "zhong3 zu2 zhu3 yi4"
+  },
+  {
+   "key": "考量",
+   "value": "kao3 liang2"
+  },
+  {
+   "key": "黄兴",
+   "value": "huang2 xing1"
+  },
+  {
+   "key": "黃興",
+   "value": "huang2 xing1"
+  },
+  {
+   "key": "叽哩咕噜",
+   "value": "ji1 li3 gu1 lu1"
+  },
+  {
+   "key": "嘰哩咕嚕",
+   "value": "ji1 li3 gu1 lu1"
+  },
+  {
+   "key": "合理化",
+   "value": "he2 li3 hua4"
+  },
+  {
+   "key": "娱乐城",
+   "value": "yu2 le4 cheng2"
+  },
+  {
+   "key": "娛樂城",
+   "value": "yu2 le4 cheng2"
+  },
+  {
+   "key": "定量分析",
+   "value": "ding4 liang4 fen1 xi1"
+  },
+  {
+   "key": "悠长",
+   "value": "you1 chang2"
+  },
+  {
+   "key": "悠長",
+   "value": "you1 chang2"
+  },
+  {
+   "key": "旋翼",
+   "value": "xuan2 yi4"
+  },
+  {
+   "key": "无足轻重",
+   "value": "wu2 zu2 qing1 zhong4"
+  },
+  {
+   "key": "無足輕重",
+   "value": "wu2 zu2 qing1 zhong4"
+  },
+  {
+   "key": "查禁",
+   "value": "cha2 jin4"
+  },
+  {
+   "key": "淡薄",
+   "value": "dan4 bo2"
+  },
+  {
+   "key": "秦朝",
+   "value": "qin2 chao2"
+  },
+  {
+   "key": "蓄水量",
+   "value": "xu4 shui3 liang4"
+  },
+  {
+   "key": "诱降",
+   "value": "you4 xiang2"
+  },
+  {
+   "key": "誘降",
+   "value": "you4 xiang2"
+  },
+  {
+   "key": "转述",
+   "value": "zhuan3 shu4"
+  },
+  {
+   "key": "轉述",
+   "value": "zhuan3 shu4"
+  },
+  {
+   "key": "载重量",
+   "value": "zai4 zhong4 liang4"
+  },
+  {
+   "key": "載重量",
+   "value": "zai4 zhong4 liang4"
+  },
+  {
+   "key": "郑重其事",
+   "value": "zheng4 zhong4 qi2 shi4"
+  },
+  {
+   "key": "鄭重其事",
+   "value": "zheng4 zhong4 qi2 shi4"
+  },
+  {
+   "key": "量变",
+   "value": "liang4 bian4"
+  },
+  {
+   "key": "量變",
+   "value": "liang4 bian4"
+  },
+  {
+   "key": "长兴",
+   "value": "chang2 xing1"
+  },
+  {
+   "key": "長興",
+   "value": "chang2 xing1"
+  }
+ ]
+}

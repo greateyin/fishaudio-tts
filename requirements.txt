@@ -1,0 +1,6 @@
+# Used by scripts/pinyin_tag.py, scripts/build_zh_dict.py, scripts/build_zh_tw_dict.py,
+# and the builder tests in tests/test_fish_dict.py.
+# scripts/tts.py uses the Python standard library only (OpenCC is optional there).
+# Tested with Python 3.12; the scripts are written for Python 3.8+.
+pypinyin==0.55.0
+opencc-python-reimplemented==0.1.7

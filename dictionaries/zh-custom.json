@@ -1,0 +1,786 @@
+{
+ "_note": "Your own terms (both Simplified and Taiwan Traditional keys, tone-number pinyin with v for ü). Listed before zh-tw-readings.json and zh-polyphones.json so these win on duplicate keys.",
+ "items": [
+  {
+   "key": "调度",
+   "value": "diao4 du4"
+  },
+  {
+   "key": "調度",
+   "value": "diao4 du4"
+  },
+  {
+   "key": "干事",
+   "value": "gan4 shi4"
+  },
+  {
+   "key": "幹事",
+   "value": "gan4 shi4"
+  },
+  {
+   "key": "帐号",
+   "value": "zhang4 hao4"
+  },
+  {
+   "key": "帳號",
+   "value": "zhang4 hao4"
+  },
+  {
+   "key": "账号",
+   "value": "zhang4 hao4"
+  },
+  {
+   "key": "賬號",
+   "value": "zhang4 hao4"
+  },
+  {
+   "key": "说法",
+   "value": "shuo1 fa3"
+  },
+  {
+   "key": "說法",
+   "value": "shuo1 fa3"
+  },
+  {
+   "key": "宽限",
+   "value": "kuan1 xian4"
+  },
+  {
+   "key": "寬限",
+   "value": "kuan1 xian4"
+  },
+  {
+   "key": "研究所",
+   "value": "yan2 jiu4 suo3"
+  },
+  {
+   "key": "研究",
+   "value": "yan2 jiu4"
+  },
+  {
+   "key": "假设",
+   "value": "jia3 she4"
+  },
+  {
+   "key": "假設",
+   "value": "jia3 she4"
+  },
+  {
+   "key": "比较",
+   "value": "bi3 jiao4"
+  },
+  {
+   "key": "比較",
+   "value": "bi3 jiao4"
+  },
+  {
+   "key": "量子",
+   "value": "liang4 zi3"
+  },
+  {
+   "key": "数学",
+   "value": "shu4 xue2"
+  },
+  {
+   "key": "數學",
+   "value": "shu4 xue2"
+  },
+  {
+   "key": "危害",
+   "value": "wei2 hai4"
+  },
+  {
+   "key": "这种",
+   "value": "zhe4 zhong3"
+  },
+  {
+   "key": "這種",
+   "value": "zhe4 zhong3"
+  },
+  {
+   "key": "SpaceX",
+   "value": "Space X",
+   "type": "alias"
+  },
+  {
+   "key": "部署",
+   "value": "bu4 shu3"
+  },
+  {
+   "key": "转弯",
+   "value": "zhuan3 wan1"
+  },
+  {
+   "key": "轉彎",
+   "value": "zhuan3 wan1"
+  },
+  {
+   "key": "聪明",
+   "value": "cong1 ming2"
+  },
+  {
+   "key": "聰明",
+   "value": "cong1 ming2"
+  },
+  {
+   "key": "执行长",
+   "value": "zhi2 xing2 zhang3"
+  },
+  {
+   "key": "執行長",
+   "value": "zhi2 xing2 zhang3"
+  },
+  {
+   "key": "执行长期",
+   "value": "zhi2 xing2 chang2 qi1"
+  },
+  {
+   "key": "執行長期",
+   "value": "zhi2 xing2 chang2 qi1"
+  },
+  {
+   "key": "执行长远",
+   "value": "zhi2 xing2 chang2 yuan3"
+  },
+  {
+   "key": "執行長遠",
+   "value": "zhi2 xing2 chang2 yuan3"
+  },
+  {
+   "key": "执行长达",
+   "value": "zhi2 xing2 chang2 da2"
+  },
+  {
+   "key": "執行長達",
+   "value": "zhi2 xing2 chang2 da2"
+  },
+  {
+   "key": "执行长时间",
+   "value": "zhi2 xing2 chang2 shi2 jian1"
+  },
+  {
+   "key": "執行長時間",
+   "value": "zhi2 xing2 chang2 shi2 jian1"
+  },
+  {
+   "key": "执行长久",
+   "value": "zhi2 xing2 chang2 jiu3"
+  },
+  {
+   "key": "執行長久",
+   "value": "zhi2 xing2 chang2 jiu3"
+  },
+  {
+   "key": "报导",
+   "value": "bao4 dao3"
+  },
+  {
+   "key": "報導",
+   "value": "bao4 dao3"
+  },
+  {
+   "key": "会计",
+   "value": "kuai4 ji4"
+  },
+  {
+   "key": "會計",
+   "value": "kuai4 ji4"
+  },
+  {
+   "key": "会计划",
+   "value": "hui4 ji4 hua4"
+  },
+  {
+   "key": "會計劃",
+   "value": "hui4 ji4 hua4"
+  },
+  {
+   "key": "會計畫",
+   "value": "hui4 ji4 hua4"
+  },
+  {
+   "key": "会计较",
+   "value": "hui4 ji4 jiao4"
+  },
+  {
+   "key": "會計較",
+   "value": "hui4 ji4 jiao4"
+  },
+  {
+   "key": "会计算",
+   "value": "hui4 ji4 suan4"
+  },
+  {
+   "key": "會計算",
+   "value": "hui4 ji4 suan4"
+  },
+  {
+   "key": "豁免",
+   "value": "huo4 mian3"
+  },
+  {
+   "key": "心里有数",
+   "value": "xin1 li3 you3 shu3"
+  },
+  {
+   "key": "心裡有數",
+   "value": "xin1 li3 you3 shu3"
+  },
+  {
+   "key": "跌落",
+   "value": "die2 luo4"
+  },
+  {
+   "key": "跌",
+   "value": "die2"
+  },
+  {
+   "key": "交情",
+   "value": "jiao1 qing2"
+  },
+  {
+   "key": "比试",
+   "value": "bi3 shi4"
+  },
+  {
+   "key": "比試",
+   "value": "bi3 shi4"
+  },
+  {
+   "key": "打击",
+   "value": "da3 ji2"
+  },
+  {
+   "key": "打擊",
+   "value": "da3 ji2"
+  },
+  {
+   "key": "骇客",
+   "value": "hai4 ke4"
+  },
+  {
+   "key": "駭客",
+   "value": "hai4 ke4"
+  },
+  {
+   "key": "广播",
+   "value": "guang3 bo1"
+  },
+  {
+   "key": "廣播",
+   "value": "guang3 bo1"
+  },
+  {
+   "key": "参与",
+   "value": "can1 yu4"
+  },
+  {
+   "key": "參與",
+   "value": "can1 yu4"
+  },
+  {
+   "key": "因为",
+   "value": "yin1 wei4"
+  },
+  {
+   "key": "因為",
+   "value": "yin1 wei4"
+  },
+  {
+   "key": "数字",
+   "value": "shu4 zi4"
+  },
+  {
+   "key": "數字",
+   "value": "shu4 zi4"
+  },
+  {
+   "key": "效率",
+   "value": "xiao4 lv4"
+  },
+  {
+   "key": "值得",
+   "value": "zhi2 de2"
+  },
+  {
+   "key": "检查",
+   "value": "jian3 cha2"
+  },
+  {
+   "key": "檢查",
+   "value": "jian3 cha2"
+  },
+  {
+   "key": "垃圾",
+   "value": "le4 se4"
+  },
+  {
+   "key": "企业",
+   "value": "qi4 ye4"
+  },
+  {
+   "key": "企業",
+   "value": "qi4 ye4"
+  },
+  {
+   "key": "分数",
+   "value": "fen1 shu4"
+  },
+  {
+   "key": "分數",
+   "value": "fen1 shu4"
+  },
+  {
+   "key": "伺服器",
+   "value": "si4 fu2 qi4"
+  },
+  {
+   "key": "微软",
+   "value": "wei2 ruan3"
+  },
+  {
+   "key": "微軟",
+   "value": "wei2 ruan3"
+  },
+  {
+   "key": "演算法",
+   "value": "yan3 suan4 fa3"
+  },
+  {
+   "key": "资料夹",
+   "value": "zi1 liao4 jia2"
+  },
+  {
+   "key": "資料夾",
+   "value": "zi1 liao4 jia2"
+  },
+  {
+   "key": "压缩档",
+   "value": "ya1 suo1 dang3"
+  },
+  {
+   "key": "壓縮檔",
+   "value": "ya1 suo1 dang3"
+  },
+  {
+   "key": "音档",
+   "value": "yin1 dang3"
+  },
+  {
+   "key": "音檔",
+   "value": "yin1 dang3"
+  },
+  {
+   "key": "图档",
+   "value": "tu2 dang3"
+  },
+  {
+   "key": "圖檔",
+   "value": "tu2 dang3"
+  },
+  {
+   "key": "文字档",
+   "value": "wen2 zi4 dang3"
+  },
+  {
+   "key": "文字檔",
+   "value": "wen2 zi4 dang3"
+  },
+  {
+   "key": "数位",
+   "value": "shu4 wei4"
+  },
+  {
+   "key": "數位",
+   "value": "shu4 wei4"
+  },
+  {
+   "key": "机率",
+   "value": "ji1 lv4"
+  },
+  {
+   "key": "機率",
+   "value": "ji1 lv4"
+  },
+  {
+   "key": "浏览",
+   "value": "liu2 lan3"
+  },
+  {
+   "key": "瀏覽",
+   "value": "liu2 lan3"
+  },
+  {
+   "key": "浏览器",
+   "value": "liu2 lan3 qi4"
+  },
+  {
+   "key": "瀏覽器",
+   "value": "liu2 lan3 qi4"
+  },
+  {
+   "key": "供应",
+   "value": "gong1 ying4"
+  },
+  {
+   "key": "供應",
+   "value": "gong1 ying4"
+  },
+  {
+   "key": "供应链",
+   "value": "gong1 ying4 lian4"
+  },
+  {
+   "key": "供應鏈",
+   "value": "gong1 ying4 lian4"
+  },
+  {
+   "key": "成长率",
+   "value": "cheng2 zhang3 lv4"
+  },
+  {
+   "key": "成長率",
+   "value": "cheng2 zhang3 lv4"
+  },
+  {
+   "key": "胜率",
+   "value": "sheng4 lv4"
+  },
+  {
+   "key": "勝率",
+   "value": "sheng4 lv4"
+  },
+  {
+   "key": "费率",
+   "value": "fei4 lv4"
+  },
+  {
+   "key": "費率",
+   "value": "fei4 lv4"
+  },
+  {
+   "key": "倍率",
+   "value": "bei4 lv4"
+  },
+  {
+   "key": "良率",
+   "value": "liang2 lv4"
+  },
+  {
+   "key": "角色",
+   "value": "jue2 se4"
+  },
+  {
+   "key": "气氛",
+   "value": "qi4 fen1"
+  },
+  {
+   "key": "氣氛",
+   "value": "qi4 fen1"
+  },
+  {
+   "key": "氛围",
+   "value": "fen1 wei2"
+  },
+  {
+   "key": "氛圍",
+   "value": "fen1 wei2"
+  },
+  {
+   "key": "亚洲",
+   "value": "ya3 zhou1"
+  },
+  {
+   "key": "亞洲",
+   "value": "ya3 zhou1"
+  },
+  {
+   "key": "法国",
+   "value": "fa4 guo2"
+  },
+  {
+   "key": "法國",
+   "value": "fa4 guo2"
+  },
+  {
+   "key": "俄罗斯",
+   "value": "e4 luo2 si1"
+  },
+  {
+   "key": "俄羅斯",
+   "value": "e4 luo2 si1"
+  },
+  {
+   "key": "友谊",
+   "value": "you3 yi2"
+  },
+  {
+   "key": "友誼",
+   "value": "you3 yi2"
+  },
+  {
+   "key": "尽量",
+   "value": "jin4 liang4"
+  },
+  {
+   "key": "儘量",
+   "value": "jin4 liang4"
+  },
+  {
+   "key": "盡量",
+   "value": "jin4 liang4"
+  },
+  {
+   "key": "当下",
+   "value": "dang1 xia4"
+  },
+  {
+   "key": "當下",
+   "value": "dang1 xia4"
+  },
+  {
+   "key": "当时",
+   "value": "dang1 shi2"
+  },
+  {
+   "key": "當時",
+   "value": "dang1 shi2"
+  },
+  {
+   "key": "当年",
+   "value": "dang1 nian2"
+  },
+  {
+   "key": "當年",
+   "value": "dang1 nian2"
+  },
+  {
+   "key": "当天",
+   "value": "dang1 tian1"
+  },
+  {
+   "key": "當天",
+   "value": "dang1 tian1"
+  },
+  {
+   "key": "记得",
+   "value": "ji4 de2"
+  },
+  {
+   "key": "記得",
+   "value": "ji4 de2"
+  },
+  {
+   "key": "获得",
+   "value": "huo4 de2"
+  },
+  {
+   "key": "獲得",
+   "value": "huo4 de2"
+  },
+  {
+   "key": "觉得",
+   "value": "jue2 de2"
+  },
+  {
+   "key": "覺得",
+   "value": "jue2 de2"
+  },
+  {
+   "key": "取得",
+   "value": "qu3 de2"
+  },
+  {
+   "key": "赢得",
+   "value": "ying2 de2"
+  },
+  {
+   "key": "贏得",
+   "value": "ying2 de2"
+  },
+  {
+   "key": "使得",
+   "value": "shi3 de2"
+  },
+  {
+   "key": "告诉",
+   "value": "gao4 su4"
+  },
+  {
+   "key": "告訴",
+   "value": "gao4 su4"
+  },
+  {
+   "key": "可惜",
+   "value": "ke3 xi2"
+  },
+  {
+   "key": "液体",
+   "value": "ye4 ti3"
+  },
+  {
+   "key": "液體",
+   "value": "ye4 ti3"
+  },
+  {
+   "key": "接触",
+   "value": "jie1 chu4"
+  },
+  {
+   "key": "接觸",
+   "value": "jie1 chu4"
+  },
+  {
+   "key": "直播",
+   "value": "zhi2 bo1"
+  },
+  {
+   "key": "传播",
+   "value": "chuan2 bo1"
+  },
+  {
+   "key": "傳播",
+   "value": "chuan2 bo1"
+  },
+  {
+   "key": "转播",
+   "value": "zhuan3 bo1"
+  },
+  {
+   "key": "轉播",
+   "value": "zhuan3 bo1"
+  },
+  {
+   "key": "播放",
+   "value": "bo1 fang4"
+  },
+  {
+   "key": "播出",
+   "value": "bo1 chu1"
+  },
+  {
+   "key": "重播",
+   "value": "chong2 bo1"
+  },
+  {
+   "key": "首播",
+   "value": "shou3 bo1"
+  },
+  {
+   "key": "散播",
+   "value": "san4 bo1"
+  },
+  {
+   "key": "综艺",
+   "value": "zong1 yi4"
+  },
+  {
+   "key": "綜藝",
+   "value": "zong1 yi4"
+  },
+  {
+   "key": "综合",
+   "value": "zong1 he2"
+  },
+  {
+   "key": "綜合",
+   "value": "zong1 he2"
+  },
+  {
+   "key": "综上所述",
+   "value": "zong1 shang4 suo3 shu4"
+  },
+  {
+   "key": "綜上所述",
+   "value": "zong1 shang4 suo3 shu4"
+  },
+  {
+   "key": "综观",
+   "value": "zong1 guan1"
+  },
+  {
+   "key": "綜觀",
+   "value": "zong1 guan1"
+  },
+  {
+   "key": "综述",
+   "value": "zong1 shu4"
+  },
+  {
+   "key": "綜述",
+   "value": "zong1 shu4"
+  },
+  {
+   "key": "包括",
+   "value": "bao1 kuo4"
+  },
+  {
+   "key": "概括",
+   "value": "gai4 kuo4"
+  },
+  {
+   "key": "囊括",
+   "value": "nang2 kuo4"
+  },
+  {
+   "key": "蜗牛",
+   "value": "wo1 niu2"
+  },
+  {
+   "key": "蝸牛",
+   "value": "wo1 niu2"
+  },
+  {
+   "key": "数不清",
+   "value": "shu3 bu4 qing1"
+  },
+  {
+   "key": "數不清",
+   "value": "shu3 bu4 qing1"
+  },
+  {
+   "key": "屈指可数",
+   "value": "qu1 zhi3 ke3 shu3"
+  },
+  {
+   "key": "屈指可數",
+   "value": "qu1 zhi3 ke3 shu3"
+  },
+  {
+   "key": "心中有数",
+   "value": "xin1 zhong1 you3 shu4"
+  },
+  {
+   "key": "心中有數",
+   "value": "xin1 zhong1 you3 shu4"
+  },
+  {
+   "key": "多重要",
+   "value": "duo1 zhong4 yao4"
+  },
+  {
+   "key": "变成长期",
+   "value": "bian4 cheng2 chang2 qi2"
+  },
+  {
+   "key": "變成長期",
+   "value": "bian4 cheng2 chang2 qi2"
+  },
+  {
+   "key": "线上行销",
+   "value": "xian4 shang4 xing2 xiao1"
+  },
+  {
+   "key": "線上行銷",
+   "value": "xian4 shang4 xing2 xiao1"
+  },
+  {
+   "key": "马上行动",
+   "value": "ma3 shang4 xing2 dong4"
+  },
+  {
+   "key": "馬上行動",
+   "value": "ma3 shang4 xing2 dong4"
+  }
+ ]
+}
